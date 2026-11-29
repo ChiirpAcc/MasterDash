@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v86",
-  "builtAt": "2026-11-29T13:02:46.548Z",
+  "builtAt": "2026-11-29T13:07:51.865Z",
   "month": "2026-11",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,25 @@
   "month": "2026-11",
   "bomMonth": "2026-10",
   "bom": 732604.06,
-  "current": 733309.39,
-  "dataThrough": "2026-11-27",
+  "current": 732541.04,
+  "dataThrough": "2026-11-28",
   "churned": {
-   "count": 42,
-   "mrr": 38596,
+   "count": 43,
+   "mrr": 39531,
    "rows": [
+    {
+     "company": "Good Times Restoration LLC DBA Good Times Plumbing & Restoration",
+     "am": "Zeus Acosta",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2024-08-28, ends 2026-11-28 mid-term",
+     "mrr": 935,
+     "requested": "2026-11-04",
+     "ended": "2026-11-28",
+     "unexpected": false,
+     "customers": [
+      "cus_QkMPqelFnsVQlI"
+     ]
+    },
     {
      "company": "Royalty Carpet",
      "am": "Zeus Acosta",
@@ -624,14 +637,14 @@
    ]
   },
   "endingLater": {
-   "count": 33,
-   "mrr": 31146
+   "count": 32,
+   "mrr": 30211
   },
-  "lostSoFar": 38596,
-  "lostSigma": 39737,
-  "retainedSoFar": 0.947,
-  "retainedIfAllEnd": 0.944,
-  "eomMrr": 730710.39,
+  "lostSoFar": 39531,
+  "lostSigma": 40672,
+  "retainedSoFar": 0.946,
+  "retainedIfAllEnd": 0.942,
+  "eomMrr": 729942.04,
   "trailing": [
    {
     "month": "2026-09",
