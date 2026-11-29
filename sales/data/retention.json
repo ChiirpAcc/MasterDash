@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v86",
-  "builtAt": "2026-11-29T01:32:42.178Z",
+  "builtAt": "2026-11-29T10:29:31.657Z",
   "month": "2026-11",
   "periods": {
    "thisMonth": [
@@ -600,18 +600,9 @@
    "mrr": 4000
   },
   "endingThisMonth": {
-   "count": 3,
-   "mrr": 3849,
+   "count": 2,
+   "mrr": 2599,
    "rows": [
-    {
-     "company": "JW Heating and Air",
-     "am": "Korth Rushdi",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 1250,
-     "requested": "2026-11-03",
-     "endsAt": "2026-11-29"
-    },
     {
      "company": "Popsicle Air",
      "am": "Adonis Cermeno",
@@ -633,14 +624,14 @@
    ]
   },
   "endingLater": {
-   "count": 32,
-   "mrr": 29896
+   "count": 33,
+   "mrr": 31146
   },
   "lostSoFar": 38596,
   "lostSigma": 39737,
   "retainedSoFar": 0.947,
-  "retainedIfAllEnd": 0.942,
-  "eomMrr": 729460.39,
+  "retainedIfAllEnd": 0.944,
+  "eomMrr": 730710.39,
   "trailing": [
    {
     "month": "2026-09",
