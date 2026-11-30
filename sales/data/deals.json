@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "sk-v90",
-  "builtAt": "2026-11-30T20:19:18.856Z",
+  "version": "sk-v91",
+  "builtAt": "2026-11-30T20:22:18.698Z",
   "month": "2026-11",
   "periods": {
    "thisMonth": [
@@ -5877,6 +5877,19 @@
  ],
  "failedFirst": [
   {
+   "ae": "colton lingmann",
+   "company": "Nashville Seamless Gutters LLC ",
+   "type": "New Business",
+   "booked": 562.5,
+   "close": "2026-05-28",
+   "kind": "declined",
+   "failDay": "2026-11-28",
+   "lastFail": "2026-11-28",
+   "tries": 1,
+   "amount": 629.34,
+   "reason": "invalid account"
+  },
+  {
    "ae": "Ky Decker",
    "company": "Vanguard Plumbing Solutions",
    "type": "Expansion",
@@ -5887,6 +5900,19 @@
    "lastFail": "2026-11-27",
    "tries": 5,
    "amount": 1412,
+   "reason": "insufficient funds"
+  },
+  {
+   "ae": "Ky Decker",
+   "company": "Prolift Garage Doors of Elmhurst",
+   "type": "New Business",
+   "booked": 940,
+   "close": "2026-01-16",
+   "kind": "declined",
+   "failDay": "2026-11-10",
+   "lastFail": "2026-11-12",
+   "tries": 2,
+   "amount": 752,
    "reason": "insufficient funds"
   }
  ]
