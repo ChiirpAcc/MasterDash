@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "sk-v86",
-  "builtAt": "2026-11-30T18:18:21.846Z",
+  "version": "sk-v88",
+  "builtAt": "2026-11-30T18:22:49.761Z",
   "month": "2026-11",
   "periods": {
    "thisMonth": [
@@ -5854,5 +5854,19 @@
    "failDay": ""
   }
  ],
- "failedFirst": []
+ "failedFirst": [
+  {
+   "ae": "Ky Decker",
+   "company": "Vanguard Plumbing Solutions",
+   "type": "Expansion",
+   "booked": 650,
+   "close": "2026-08-06",
+   "kind": "declined",
+   "failDay": "2026-11-12",
+   "lastFail": "2026-11-12",
+   "tries": 5,
+   "amount": 1412,
+   "reason": "card declined"
+  }
+ ]
 }
