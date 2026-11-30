@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "sk-v88",
-  "builtAt": "2026-11-30T18:43:01.109Z",
+  "version": "sk-v89",
+  "builtAt": "2026-11-30T18:47:51.027Z",
   "month": "2026-11",
   "periods": {
    "thisMonth": [
@@ -603,5 +603,25 @@
    }
   }
  },
- "netMrr": null
+ "netMrr": {
+  "month": "2026-11",
+  "totals": {
+   "New": 26587.46,
+   "Reactivation": 10800,
+   "Upgrade": 22897.67,
+   "Downgrade": 20333.08,
+   "Cancellation": 40578,
+   "Pending cancellation": 1650,
+   "Lapsed": 36644.25
+  },
+  "counts": {
+   "Reactivation": 8,
+   "Downgrade": 31,
+   "Pending cancellation": 1,
+   "Lapsed": 36,
+   "Upgrade": 39,
+   "Cancellation": 42,
+   "New": 24
+  }
+ }
 }
