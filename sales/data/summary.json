@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v86",
-  "builtAt": "2026-11-30T13:18:02.029Z",
+  "builtAt": "2026-11-30T13:22:52.883Z",
   "month": "2026-11",
   "periods": {
    "thisMonth": [
@@ -494,32 +494,32 @@
   }
  ],
  "week": {
-  "start": "2026-11-22",
-  "end": "2026-11-28",
+  "start": "2026-11-23",
+  "end": "2026-11-29",
   "metrics": {
    "newMrr": 7125,
    "reactivated": 0,
-   "churned": 10934,
-   "net": -3809,
+   "churned": 11234,
+   "net": -4109,
    "newLogos": 6,
    "churnedAccounts": 12,
-   "atRisk": 11641.48,
-   "pending": 32660,
+   "atRisk": 13001.48,
+   "pending": 31410,
    "stale": 25868.5,
-   "active": 732541.04,
+   "active": 731291.04,
    "reactivations": 0
   },
   "prev": {
    "newMrr": 13675,
    "reactivated": 0,
-   "churned": 14755,
-   "net": -1080,
+   "churned": 15705,
+   "net": -2030,
    "newLogos": 13,
-   "churnedAccounts": 16,
-   "atRisk": 14727,
-   "pending": 38344,
+   "churnedAccounts": 17,
+   "atRisk": 13751,
+   "pending": 37394,
    "stale": 25568.5,
-   "active": 722224.39,
+   "active": 721099.39,
    "reactivations": 0
   },
   "rolling": {
