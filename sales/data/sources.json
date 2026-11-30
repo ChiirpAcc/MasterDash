@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v92",
-  "builtAt": "2026-11-30T21:47:55.857Z",
+  "builtAt": "2026-11-30T22:18:03.448Z",
   "month": "2026-11",
   "periods": {
    "thisMonth": [
@@ -38,7 +38,7 @@
  "sources": {
   "month": "2026-11",
   "thisMonth": {
-   "total": 35834.15,
+   "total": 32659.15,
    "mediums": [
     {
      "medium": "Events",
@@ -47,8 +47,8 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 15605,
-     "deals": 16
+     "credited": 12855,
+     "deals": 14
     },
     {
      "medium": "Webinars",
@@ -57,7 +57,7 @@
     },
     {
      "medium": "Digital",
-     "credited": 7950,
+     "credited": 7525,
      "deals": 9
     },
     {
@@ -75,13 +75,13 @@
     {
      "source": "FieldEdge",
      "medium": "Partners and referrals",
-     "credited": 6050,
-     "deals": 6
+     "credited": 5300,
+     "deals": 5
     },
     {
      "source": "Facebook",
      "medium": "Digital",
-     "credited": 5350,
+     "credited": 4925,
      "deals": 6
     },
     {
@@ -89,12 +89,6 @@
      "medium": "Partners and referrals",
      "credited": 2300,
      "deals": 3
-    },
-    {
-     "source": "Camp Digital",
-     "medium": "Partners and referrals",
-     "credited": 2000,
-     "deals": 1
     },
     {
      "source": "2026 - Qualified Remodeler Top 500",
@@ -119,11 +113,17 @@
      "medium": "Events",
      "credited": 1500,
      "deals": 1
+    },
+    {
+     "source": "Nexstar",
+     "medium": "Partners and referrals",
+     "credited": 1500,
+     "deals": 1
     }
    ]
   },
   "ytd": {
-   "total": 376755.51,
+   "total": 371830.51,
    "mediums": [
     {
      "medium": "Events",
@@ -132,8 +132,8 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 155105.25,
-     "deals": 168
+     "credited": 152355.25,
+     "deals": 166
     },
     {
      "medium": "Webinars",
@@ -142,8 +142,8 @@
     },
     {
      "medium": "Digital",
-     "credited": 118264.33,
-     "deals": 115
+     "credited": 116089.33,
+     "deals": 113
     },
     {
      "medium": "Account Manager",
@@ -160,13 +160,13 @@
     {
      "source": "Website",
      "medium": "Digital",
-     "credited": 50549,
-     "deals": 47
+     "credited": 49549,
+     "deals": 46
     },
     {
      "source": "Facebook",
      "medium": "Digital",
-     "credited": 27250,
+     "credited": 26825,
      "deals": 28
     },
     {
@@ -209,16 +209,12 @@
   },
   "daily": [
    {
-    "day": "2026-11-02",
-    "amount": 950
-   },
-   {
-    "day": "2026-11-04",
-    "amount": 750
+    "day": "2026-11-01",
+    "amount": 9971.65
    },
    {
     "day": "2026-11-05",
-    "amount": 2850
+    "amount": 2350
    },
    {
     "day": "2026-11-06",
@@ -229,20 +225,8 @@
     "amount": 1000
    },
    {
-    "day": "2026-11-08",
-    "amount": 1500
-   },
-   {
-    "day": "2026-11-14",
-    "amount": 500
-   },
-   {
-    "day": "2026-11-16",
-    "amount": 455
-   },
-   {
     "day": "2026-11-17",
-    "amount": 3300
+    "amount": 2125
    },
    {
     "day": "2026-11-18",
@@ -250,15 +234,11 @@
    },
    {
     "day": "2026-11-19",
-    "amount": 2350
+    "amount": 1850
    },
    {
     "day": "2026-11-20",
     "amount": 4437.5
-   },
-   {
-    "day": "2026-11-21",
-    "amount": 2400
    },
    {
     "day": "2026-11-23",
@@ -266,19 +246,11 @@
    },
    {
     "day": "2026-11-24",
-    "amount": 3375
+    "amount": 1875
    },
    {
     "day": "2026-11-25",
     "amount": 2250
-   },
-   {
-    "day": "2026-11-28",
-    "amount": 166.65
-   },
-   {
-    "day": "2026-11-30",
-    "amount": 2750
    }
   ]
  }
