@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v86",
-  "builtAt": "2026-11-30T13:12:57.727Z",
+  "builtAt": "2026-11-30T13:18:02.029Z",
   "month": "2026-11",
   "periods": {
    "thisMonth": [
@@ -40,11 +40,24 @@
   "bomMonth": "2026-10",
   "bom": 732604.06,
   "current": 732541.04,
-  "dataThrough": "2026-11-28",
+  "dataThrough": "2026-11-29",
   "churned": {
-   "count": 43,
-   "mrr": 39531,
+   "count": 44,
+   "mrr": 40781,
    "rows": [
+    {
+     "company": "JW Heating and Air",
+     "am": "Korth Rushdi",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 1250,
+     "requested": "2026-11-03",
+     "ended": "2026-11-29",
+     "unexpected": false,
+     "customers": [
+      "cus_Q0yzdwsugY1miH"
+     ]
+    },
     {
      "company": "Good Times Restoration LLC DBA Good Times Plumbing & Restoration",
      "am": "Zeus Acosta",
@@ -637,13 +650,13 @@
    ]
   },
   "endingLater": {
-   "count": 32,
-   "mrr": 30211
+   "count": 31,
+   "mrr": 28961
   },
-  "lostSoFar": 39531,
+  "lostSoFar": 40781,
   "lostSigma": 40672,
-  "retainedSoFar": 0.946,
-  "retainedIfAllEnd": 0.942,
+  "retainedSoFar": 0.944,
+  "retainedIfAllEnd": 0.941,
   "eomMrr": 729942.04,
   "trailing": [
    {
