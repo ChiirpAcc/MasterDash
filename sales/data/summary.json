@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v92",
-  "builtAt": "2026-12-01T18:03:21.066Z",
+  "builtAt": "2026-12-01T18:09:24.459Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -611,14 +611,14 @@
    "Upgrade": 10535,
    "Downgrade": 7313.04,
    "Cancellation": 0,
-   "Pending cancellation": 15973,
-   "Lapsed": 28980
+   "Pending cancellation": 15123,
+   "Lapsed": 29830
   },
   "counts": {
    "Downgrade": 15,
-   "Pending cancellation": 22,
+   "Pending cancellation": 21,
    "Upgrade": 16,
-   "Lapsed": 29,
+   "Lapsed": 30,
    "New": 3,
    "Reactivation": 2
   }
