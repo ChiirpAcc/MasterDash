@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v92",
-  "builtAt": "2026-12-01T16:08:26.031Z",
+  "builtAt": "2026-12-01T16:13:32.454Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -74,7 +74,7 @@
    "top": []
   },
   "ytd": {
-   "total": 375755.51,
+   "total": 376502.51,
    "mediums": [
     {
      "medium": "Events",
@@ -83,8 +83,8 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 155105.25,
-     "deals": 168
+     "credited": 155852.25,
+     "deals": 169
     },
     {
      "medium": "Webinars",
@@ -145,16 +145,16 @@
      "deals": 13
     },
     {
+     "source": "FieldEdge",
+     "medium": "Partners and referrals",
+     "credited": 10797,
+     "deals": 10
+    },
+    {
      "source": "Events/Trade Shows",
      "medium": "Events",
      "credited": 10436.5,
      "deals": 11
-    },
-    {
-     "source": "2026 - Tommy Mello Podcast",
-     "medium": "Events",
-     "credited": 10102.61,
-     "deals": 9
     }
    ]
   },
