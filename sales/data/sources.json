@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v92",
-  "builtAt": "2026-12-01T16:13:32.454Z",
+  "builtAt": "2026-12-01T16:17:58.317Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -74,17 +74,17 @@
    "top": []
   },
   "ytd": {
-   "total": 376502.51,
+   "total": 378499.51,
    "mediums": [
     {
      "medium": "Events",
-     "credited": 95719.32,
-     "deals": 87
+     "credited": 96969.32,
+     "deals": 88
     },
     {
      "medium": "Partners and referrals",
-     "credited": 155852.25,
-     "deals": 169
+     "credited": 156599.25,
+     "deals": 170
     },
     {
      "medium": "Webinars",
@@ -147,8 +147,8 @@
     {
      "source": "FieldEdge",
      "medium": "Partners and referrals",
-     "credited": 10797,
-     "deals": 10
+     "credited": 11544,
+     "deals": 11
     },
     {
      "source": "Events/Trade Shows",
