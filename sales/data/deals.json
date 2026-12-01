@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v92",
-  "builtAt": "2026-12-01T13:03:18.621Z",
+  "builtAt": "2026-12-01T13:09:25.371Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -5959,32 +5959,5 @@
    "failDay": ""
   }
  ],
- "failedFirst": [
-  {
-   "ae": "colton lingmann",
-   "company": "Nashville Seamless Gutters LLC ",
-   "type": "New Business",
-   "booked": 562.5,
-   "close": "2026-05-28",
-   "kind": "declined",
-   "failDay": "2026-11-28",
-   "lastFail": "2026-11-28",
-   "tries": 1,
-   "amount": 629.34,
-   "reason": "invalid account"
-  },
-  {
-   "ae": "Ky Decker",
-   "company": "Vanguard Plumbing Solutions",
-   "type": "Expansion",
-   "booked": 650,
-   "close": "2026-08-06",
-   "kind": "declined",
-   "failDay": "2026-11-12",
-   "lastFail": "2026-11-27",
-   "tries": 5,
-   "amount": 1412,
-   "reason": "insufficient funds"
-  }
- ]
+ "failedFirst": []
 }
