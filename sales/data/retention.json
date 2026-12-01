@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v92",
-  "builtAt": "2026-12-01T18:57:42.310Z",
+  "builtAt": "2026-12-01T19:48:04.483Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -57,8 +57,8 @@
     {
      "company": "Roy's Plumbing, Heating, Cooling, & Electrical",
      "am": "Zeus Acosta",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2026-07-01, ends 2026-12-01 mid-term",
+     "kind": "",
+     "kindWhy": "",
      "mrr": 850,
      "requested": "2026-11-03",
      "endsAt": "2026-12-01"
@@ -66,8 +66,8 @@
     {
      "company": "DynaMech Solutions",
      "am": "Luciana Flores",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2026-02-02, ends 2026-12-02 mid-term",
+     "kind": "",
+     "kindWhy": "",
      "mrr": 1050,
      "requested": "2026-11-25",
      "endsAt": "2026-12-02"
@@ -75,8 +75,8 @@
     {
      "company": "Innovative Air Solutions Inc.",
      "am": "Adonis Cermeno",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2025-09-03, ends 2026-12-02 mid-term",
+     "kind": "",
+     "kindWhy": "",
      "mrr": 1000,
      "requested": "2026-11-03",
      "endsAt": "2026-12-02"
@@ -84,8 +84,8 @@
     {
      "company": "Champion Exteriors",
      "am": "Luciana Flores",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2026-02-02, ends 2026-12-03 mid-term",
+     "kind": "",
+     "kindWhy": "",
      "mrr": 1250,
      "requested": "2026-11-11",
      "endsAt": "2026-12-03"
@@ -93,8 +93,8 @@
     {
      "company": "Advanced garage doors",
      "am": "Zeus Acosta",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2025-02-05, ends 2026-12-05 mid-term",
+     "kind": "",
+     "kindWhy": "",
      "mrr": 550,
      "requested": "2026-11-19",
      "endsAt": "2026-12-05"
@@ -120,8 +120,8 @@
     {
      "company": "Premier Heating and Air",
      "am": "Josh Smart",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2025-04-08, ends 2026-12-07 mid-term",
+     "kind": "",
+     "kindWhy": "",
      "mrr": 1750,
      "requested": "2026-11-17",
      "endsAt": "2026-12-07"
@@ -129,8 +129,8 @@
     {
      "company": "Eco Electric and Plumbing",
      "am": "Zeus Acosta",
-     "kind": "Month-to-month",
-     "kindWhy": "contract term 1 month",
+     "kind": "",
+     "kindWhy": "",
      "mrr": 700,
      "requested": "2026-11-17",
      "endsAt": "2026-12-07"
@@ -156,8 +156,8 @@
     {
      "company": "Austin Meek",
      "am": "Adonis Cermeno",
-     "kind": "Opt-out",
-     "kindWhy": "asked 2026-10-08, within the 12-month opt-out from 2026-05-08",
+     "kind": "",
+     "kindWhy": "",
      "mrr": 500,
      "requested": "2026-10-08",
      "endsAt": "2026-12-12"
@@ -165,8 +165,8 @@
     {
      "company": "Guardian Plumbing and Heating LTD.",
      "am": "Zeus Acosta",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2025-10-13, ends 2026-12-13 mid-term",
+     "kind": "",
+     "kindWhy": "",
      "mrr": 649,
      "requested": "2026-11-10",
      "endsAt": "2026-12-13"
@@ -183,8 +183,8 @@
     {
      "company": "ProSeal Asphalt Maintenance Inc.",
      "am": "Zeus Acosta",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2025-02-17, ends 2026-12-16 mid-term",
+     "kind": "",
+     "kindWhy": "",
      "mrr": 850,
      "requested": "2026-11-19",
      "endsAt": "2026-12-16"
@@ -192,8 +192,8 @@
     {
      "company": "Pioneer Heating, Cooling, Electrical, and Plumbing (Knoxville)",
      "am": "Korth Rushdi",
-     "kind": "Non-renewal",
-     "kindWhy": "ends 2026-12-17, renewal date 2026-12-18",
+     "kind": "",
+     "kindWhy": "",
      "mrr": 1100,
      "requested": "2026-11-12",
      "endsAt": "2026-12-17"
@@ -201,8 +201,8 @@
     {
      "company": "ABC Plumbing, Sewer, Heating, Cooling & Electric",
      "am": "Adonis Cermeno",
-     "kind": "Non-renewal",
-     "kindWhy": "ends 2026-12-18, renewal date 2026-12-18",
+     "kind": "",
+     "kindWhy": "",
      "mrr": 1999,
      "requested": "2026-10-27",
      "endsAt": "2026-12-18"
@@ -210,8 +210,8 @@
     {
      "company": "Zen Air",
      "am": "Zeus Acosta",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2025-09-19, ends 2026-12-19 mid-term",
+     "kind": "",
+     "kindWhy": "",
      "mrr": 749,
      "requested": "2026-11-10",
      "endsAt": "2026-12-19"
@@ -237,8 +237,8 @@
     {
      "company": "All-Temp Heating & Cooling LLC",
      "am": "Zeus Acosta",
-     "kind": "Month-to-month",
-     "kindWhy": "contract term 1 month",
+     "kind": "",
+     "kindWhy": "",
      "mrr": 550,
      "requested": "2026-11-03",
      "endsAt": "2026-12-21"
