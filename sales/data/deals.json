@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v92",
-  "builtAt": "2026-12-01T17:22:45.459Z",
+  "builtAt": "2026-12-01T17:27:55.116Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -5956,6 +5956,27 @@
    "waitWhy": "",
    "expect": null,
    "cash": 1250,
+   "failDay": ""
+  },
+  {
+   "id": "374097450716",
+   "ae": "Blake Fenn",
+   "company": "Hancock Refrigeration Company",
+   "type": "New Business",
+   "close": "2026-12-01",
+   "booked": 750,
+   "status": "No Stripe link",
+   "creditedMonth": "",
+   "collectedDate": "",
+   "credited": 0,
+   "daysToCollect": "",
+   "waitingDays": null,
+   "billsThisMonth": false,
+   "issue": "No Stripe link in HubSpot",
+   "issueDays": 0,
+   "waitWhy": "",
+   "expect": null,
+   "cash": 0,
    "failDay": ""
   }
  ],
