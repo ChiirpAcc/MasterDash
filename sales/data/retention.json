@@ -1,24 +1,24 @@
 {
  "meta": {
   "version": "sk-v92",
-  "builtAt": "2026-11-30T22:53:11.890Z",
-  "month": "2026-11",
+  "builtAt": "2026-12-01T10:28:43.630Z",
+  "month": "2026-12",
   "periods": {
    "thisMonth": [
+    "2026-12",
+    "2026-12"
+   ],
+   "lastMonth": [
     "2026-11",
     "2026-11"
    ],
-   "lastMonth": [
-    "2026-10",
-    "2026-10"
-   ],
    "qtd": [
     "2026-10",
-    "2026-11"
+    "2026-12"
    ],
    "ytd": [
     "2026-01",
-    "2026-11"
+    "2026-12"
    ]
   },
   "roster": [
@@ -36,640 +36,245 @@
   "rule": "A rep is credited with the first month’s MRR of each New Business or Expansion deal they close, in the month the customer first pays."
  },
  "retention": {
-  "month": "2026-11",
-  "bomMonth": "2026-10",
-  "bom": 732604.06,
+  "month": "2026-12",
+  "bomMonth": "2026-11",
+  "bom": 731291.04,
   "current": 731291.04,
   "dataThrough": "2026-11-29",
   "churned": {
-   "count": 44,
-   "mrr": 40781,
+   "count": 0,
+   "mrr": 0,
+   "rows": []
+  },
+  "unexpected": {
+   "count": 0,
+   "mrr": 0
+  },
+  "endingThisMonth": {
+   "count": 22,
+   "mrr": 18762,
    "rows": [
     {
-     "company": "JW Heating and Air",
-     "am": "Korth Rushdi",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 1250,
-     "requested": "2026-11-03",
-     "ended": "2026-11-29",
-     "unexpected": false,
-     "customers": [
-      "cus_Q0yzdwsugY1miH"
-     ]
-    },
-    {
-     "company": "Good Times Restoration LLC DBA Good Times Plumbing & Restoration",
+     "company": "Roy's Plumbing, Heating, Cooling, & Electrical",
      "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 935,
-     "requested": "2026-11-04",
-     "ended": "2026-11-28",
-     "unexpected": false,
-     "customers": [
-      "cus_QkMPqelFnsVQlI"
-     ]
-    },
-    {
-     "company": "Royalty Carpet",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 200,
-     "requested": "2026-10-29",
-     "ended": "2026-11-27",
-     "unexpected": false,
-     "customers": [
-      "cus_NR0IQd34RD3EBZ"
-     ]
-    },
-    {
-     "company": "American Trade Partners LLC",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2026-07-01, ends 2026-12-01 mid-term",
      "mrr": 850,
-     "requested": "2026-10-31",
-     "ended": "2026-11-27",
-     "unexpected": false,
-     "customers": [
-      "cus_SwjERWsxGN5cUu"
-     ]
+     "requested": "2026-11-03",
+     "endsAt": "2026-12-01"
     },
     {
-     "company": "Service Star Inc",
-     "am": "Korth Rushdi",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 3950,
-     "requested": "2026-11-12",
-     "ended": "2026-11-27",
-     "unexpected": false,
-     "customers": [
-      "cus_NbUtDZSbWl2Fpy"
-     ]
+     "company": "DynaMech Solutions",
+     "am": "Luciana Flores",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2026-02-02, ends 2026-12-02 mid-term",
+     "mrr": 1050,
+     "requested": "2026-11-25",
+     "endsAt": "2026-12-02"
     },
     {
-     "company": "City Wide Chem-Dry",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 75,
-     "requested": "2026-10-28",
-     "ended": "2026-11-26",
-     "unexpected": false,
-     "customers": [
-      "cus_OKtCvIOolZHZcv"
-     ]
-    },
-    {
-     "company": "Homestead Home Services",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 800,
-     "requested": "2026-11-04",
-     "ended": "2026-11-25",
-     "unexpected": false,
-     "customers": [
-      "cus_T7VRPZOLAAzd9e"
-     ]
-    },
-    {
-     "company": "Chem-Dry of Nebraska",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 75,
-     "requested": "2026-11-04",
-     "ended": "2026-11-24",
-     "unexpected": false,
-     "customers": [
-      "cus_NPeqjKR6PXrGPs"
-     ]
-    },
-    {
-     "company": "Famously Clean",
+     "company": "Innovative Air Solutions Inc.",
      "am": "Adonis Cermeno",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-09-03, ends 2026-12-02 mid-term",
+     "mrr": 1000,
+     "requested": "2026-11-03",
+     "endsAt": "2026-12-02"
+    },
+    {
+     "company": "Champion Exteriors",
+     "am": "Luciana Flores",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2026-02-02, ends 2026-12-03 mid-term",
+     "mrr": 1250,
+     "requested": "2026-11-11",
+     "endsAt": "2026-12-03"
+    },
+    {
+     "company": "Advanced garage doors",
+     "am": "Zeus Acosta",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-02-05, ends 2026-12-05 mid-term",
+     "mrr": 550,
+     "requested": "2026-11-19",
+     "endsAt": "2026-12-05"
+    },
+    {
+     "company": "One Hour Heating and Cooling",
+     "am": "Logun Williamson",
      "kind": "",
      "kindWhy": "",
      "mrr": 1000,
-     "requested": "2026-11-10",
-     "ended": "2026-11-24",
-     "unexpected": false,
-     "customers": [
-      "cus_U2WlOXC4tDC88C"
-     ]
+     "requested": "2026-11-09",
+     "endsAt": "2026-12-05"
     },
     {
-     "company": "Gering Valley Plumbing and Heating",
+     "company": "LocalPro Carpet Cleaning",
      "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 550,
-     "requested": "2026-11-04",
-     "ended": "2026-11-23",
-     "unexpected": false,
-     "customers": [
-      "cus_PQiFSidOO1DVwb"
-     ]
-    },
-    {
-     "company": "West Houston Electric",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 700,
-     "requested": "2026-10-27",
-     "ended": "2026-11-23",
-     "unexpected": false,
-     "customers": [
-      "cus_PQiQ6FikxoINIX",
-      "cus_UTromZ0VY3KQvC"
-     ]
-    },
-    {
-     "company": "DT Electric LLC",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 849,
-     "requested": "2026-11-04",
-     "ended": "2026-11-23",
-     "unexpected": false,
-     "customers": [
-      "cus_TI2gRDofeoQQUb"
-     ]
-    },
-    {
-     "company": "Crisafulli Bros",
-     "am": "Korth Rushdi",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 950,
-     "requested": "2026-11-12",
-     "ended": "2026-11-22",
-     "unexpected": false,
-     "customers": [
-      "cus_SMNoD61Gr9p2vb"
-     ]
-    },
-    {
-     "company": "Service Now Home Services",
-     "am": "Korth Rushdi",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 1050,
-     "requested": "2026-10-30",
-     "ended": "2026-11-21",
-     "unexpected": false,
-     "customers": [
-      "cus_THFY3BTjJJiasE",
-      "cus_QUYyaibLB2ny8T"
-     ]
-    },
-    {
-     "company": "CONCIERGE HOME REMODELING",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 450,
-     "requested": "2026-11-04",
-     "ended": "2026-11-20",
-     "unexpected": false,
-     "customers": [
-      "cus_TGsJY224yndfUO"
-     ]
-    },
-    {
-     "company": "Oleada Electrical",
-     "am": "Luciana Flores",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 1050,
-     "requested": "2026-10-29",
-     "ended": "2026-11-20",
-     "unexpected": false,
-     "customers": [
-      "cus_TpSBILyupBYZlb"
-     ]
-    },
-    {
-     "company": "Luxor Garage Door",
-     "am": "Adonis Cermeno",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 8,
-     "requested": "2026-10-27",
-     "ended": "2026-11-19",
-     "unexpected": false,
-     "customers": [
-      "cus_UjUuKNG1w93E81"
-     ]
-    },
-    {
-     "company": "Jeoah Electric",
-     "am": "Adonis Cermeno",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 949,
-     "requested": "2026-10-27",
-     "ended": "2026-11-19",
-     "unexpected": false,
-     "customers": [
-      "cus_TdRDjl8yGKjoam"
-     ]
-    },
-    {
-     "company": "Access Heating Air and Plumbing",
-     "am": "Luciana Flores",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 1299,
-     "requested": "2026-10-29",
-     "ended": "2026-11-19",
-     "unexpected": false,
-     "customers": [
-      "cus_Tp1ERCJC5RH2gp"
-     ]
-    },
-    {
-     "company": "Five Star Pressure Washing",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 200,
-     "requested": "2026-11-04",
-     "ended": "2026-11-18",
-     "unexpected": false,
-     "customers": [
-      "cus_LiFj1HBZSdLQEy"
-     ]
-    },
-    {
-     "company": "DC ROOFING FL",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 650,
-     "requested": "2026-11-04",
-     "ended": "2026-11-18",
-     "unexpected": false,
-     "customers": [
-      "cus_RQFssGloVoIJF7"
-     ]
-    },
-    {
-     "company": "BEPO LLC",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 650,
-     "requested": "2026-11-04",
-     "ended": "2026-11-18",
-     "unexpected": false,
-     "customers": [
-      "cus_QsEZY3JExuxjeS"
-     ]
-    },
-    {
-     "company": "Salt Lake Plumbing",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 749,
-     "requested": "2026-11-04",
-     "ended": "2026-11-18",
-     "unexpected": false,
-     "customers": [
-      "cus_T4zmlJQW2SMcKO"
-     ]
-    },
-    {
-     "company": "Best Virginia HVAC",
-     "am": "Luciana Flores",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 950,
-     "requested": "2026-10-28",
-     "ended": "2026-11-17",
-     "unexpected": false,
-     "customers": [
-      "cus_RPtEvJgH0jQHWx"
-     ]
-    },
-    {
-     "company": "Albiero Plumbing & HVAC",
-     "am": "Korth Rushdi",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 1050,
-     "requested": "2026-10-30",
-     "ended": "2026-11-17",
-     "unexpected": false,
-     "customers": [
-      "cus_TRNdrlysFnOnv5"
-     ]
-    },
-    {
-     "company": "Briggs Mechanical",
-     "am": "Adonis Cermeno",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 2250,
-     "requested": "2026-11-10",
-     "ended": "2026-11-17",
-     "unexpected": false,
-     "customers": [
-      "cus_UANDUnS6jO4XrE"
-     ]
-    },
-    {
-     "company": "Curran Plumbing, Electrical, Heating & Air",
-     "am": "Josh Smart",
      "kind": "",
      "kindWhy": "",
      "mrr": 500,
-     "requested": "2026-10-30",
-     "ended": "2026-11-16",
-     "unexpected": false,
-     "customers": [
-      "cus_UA4aEtdtH4JYGp"
-     ]
-    },
-    {
-     "company": "Family Heating and Air",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 650,
-     "requested": "2026-11-04",
-     "ended": "2026-11-16",
-     "unexpected": false,
-     "customers": [
-      "cus_Pw6GpMy7O4DVQ8"
-     ]
-    },
-    {
-     "company": "Austin Electric",
-     "am": "Adonis Cermeno",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 2300,
      "requested": "2026-10-28",
-     "ended": "2026-11-16",
-     "unexpected": false,
-     "customers": [
-      "cus_U9x27tNG0xSank"
-     ]
+     "endsAt": "2026-12-05"
     },
     {
-     "company": "Bert Black",
-     "am": "Adonis Cermeno",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 900,
-     "requested": "2026-11-09",
-     "ended": "2026-11-14",
-     "unexpected": false,
-     "customers": [
-      "cus_R1ujsRZ1eUhwvo"
-     ]
+     "company": "Premier Heating and Air",
+     "am": "Josh Smart",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-04-08, ends 2026-12-07 mid-term",
+     "mrr": 1750,
+     "requested": "2026-11-17",
+     "endsAt": "2026-12-07"
     },
     {
-     "company": "TemperaturePro San Antonio",
+     "company": "Eco Electric and Plumbing",
      "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 450,
-     "requested": "2026-10-27",
-     "ended": "2026-11-13",
-     "unexpected": false,
-     "customers": [
-      "cus_PYU6fGL6qeiAv6"
-     ]
-    },
-    {
-     "company": "Mallard Air LLC",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
+     "kind": "Month-to-month",
+     "kindWhy": "contract term 1 month",
      "mrr": 700,
-     "requested": "2026-11-04",
-     "ended": "2026-11-13",
-     "unexpected": false,
-     "customers": [
-      "cus_Rw9rNRaHwD25kV"
-     ]
+     "requested": "2026-11-17",
+     "endsAt": "2026-12-07"
     },
     {
-     "company": "Phoenix Home Comfort LLC",
-     "am": "Luciana Flores",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 735,
-     "requested": "2026-10-27",
-     "ended": "2026-11-13",
-     "unexpected": false,
-     "customers": [
-      "cus_RD94AmNAEmIbbP"
-     ]
-    },
-    {
-     "company": "Saffer Plumbing and Electric",
-     "am": "Adonis Cermeno",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 1100,
-     "requested": "2026-10-27",
-     "ended": "2026-11-11",
-     "unexpected": false,
-     "customers": [
-      "cus_RCPP46eH4PA92v"
-     ]
-    },
-    {
-     "company": "Sutton Brothers",
+     "company": "Home Design and Repair",
      "am": "Zeus Acosta",
      "kind": "",
      "kindWhy": "",
-     "mrr": 749,
-     "requested": "2026-11-04",
-     "ended": "2026-11-10",
-     "unexpected": false,
-     "customers": [
-      "cus_PLnOXqCACfTsbF"
-     ]
+     "mrr": 250,
+     "requested": "2026-11-11",
+     "endsAt": "2026-12-10"
     },
     {
-     "company": "Apex Heating and Cooling",
-     "am": "Logun Williamson",
+     "company": "Arndt Heating and Cooling LLC",
+     "am": "Zeus Acosta",
      "kind": "",
      "kindWhy": "",
-     "mrr": 2500,
+     "mrr": 350,
      "requested": "2026-11-10",
-     "ended": "2026-11-10",
-     "unexpected": true,
-     "customers": [
-      "cus_VDqa11PcvhMG9U"
-     ]
+     "endsAt": "2026-12-10"
     },
     {
-     "company": "Service Specialties Inc.",
+     "company": "Austin Meek",
+     "am": "Adonis Cermeno",
+     "kind": "Opt-out",
+     "kindWhy": "asked 2026-10-08, within the 12-month opt-out from 2026-05-08",
+     "mrr": 500,
+     "requested": "2026-10-08",
+     "endsAt": "2026-12-12"
+    },
+    {
+     "company": "Guardian Plumbing and Heating LTD.",
+     "am": "Zeus Acosta",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-10-13, ends 2026-12-13 mid-term",
+     "mrr": 649,
+     "requested": "2026-11-10",
+     "endsAt": "2026-12-13"
+    },
+    {
+     "company": "Jake’s heating air and plumbing",
      "am": "Zeus Acosta",
      "kind": "",
      "kindWhy": "",
-     "mrr": 550,
-     "requested": "2026-11-04",
-     "ended": "2026-11-08",
-     "unexpected": false,
-     "customers": [
-      "cus_NUOJySvROL0pyB"
-     ]
+     "mrr": 765,
+     "requested": "2026-10-29",
+     "endsAt": "2026-12-13"
     },
     {
-     "company": "Prime Plumbing",
+     "company": "ProSeal Asphalt Maintenance Inc.",
+     "am": "Zeus Acosta",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-02-17, ends 2026-12-16 mid-term",
+     "mrr": 850,
+     "requested": "2026-11-19",
+     "endsAt": "2026-12-16"
+    },
+    {
+     "company": "Pioneer Heating, Cooling, Electrical, and Plumbing (Knoxville)",
+     "am": "Korth Rushdi",
+     "kind": "Non-renewal",
+     "kindWhy": "ends 2026-12-17, renewal date 2026-12-18",
+     "mrr": 1100,
+     "requested": "2026-11-12",
+     "endsAt": "2026-12-17"
+    },
+    {
+     "company": "ABC Plumbing, Sewer, Heating, Cooling & Electric",
      "am": "Adonis Cermeno",
+     "kind": "Non-renewal",
+     "kindWhy": "ends 2026-12-18, renewal date 2026-12-18",
+     "mrr": 1999,
+     "requested": "2026-10-27",
+     "endsAt": "2026-12-18"
+    },
+    {
+     "company": "Zen Air",
+     "am": "Zeus Acosta",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-09-19, ends 2026-12-19 mid-term",
+     "mrr": 749,
+     "requested": "2026-11-10",
+     "endsAt": "2026-12-19"
+    },
+    {
+     "company": "Discount Plumbing Rooter Inc.",
+     "am": "Korth Rushdi",
      "kind": "",
      "kindWhy": "",
      "mrr": 700,
-     "requested": "2026-10-06",
-     "ended": "2026-11-05",
-     "unexpected": false,
-     "customers": [
-      "cus_Q3bv4FNcpUcWdC"
-     ]
+     "requested": "2026-10-29",
+     "endsAt": "2026-12-19"
     },
     {
-     "company": "Contemporary Plumbing Services",
+     "company": "FOREST FRESH HOME SOLUTION",
+     "am": "",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 1000,
+     "requested": "2026-11-23",
+     "endsAt": "2026-12-21"
+    },
+    {
+     "company": "All-Temp Heating & Cooling LLC",
+     "am": "Zeus Acosta",
+     "kind": "Month-to-month",
+     "kindWhy": "contract term 1 month",
+     "mrr": 550,
+     "requested": "2026-11-03",
+     "endsAt": "2026-12-21"
+    },
+    {
+     "company": "Handyman Heroes HH Plumbing & Electric",
      "am": "Zeus Acosta",
      "kind": "",
      "kindWhy": "",
      "mrr": 650,
-     "requested": "2026-11-02",
-     "ended": "2026-11-04",
-     "unexpected": false,
-     "customers": [
-      "cus_TXpbkpCpk1GGnT"
-     ]
-    },
-    {
-     "company": "Davis Heating & Air LLC",
-     "am": "Logun Williamson",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 1500,
-     "requested": "2026-11-04",
-     "ended": "2026-11-04",
-     "unexpected": true,
-     "customers": [
-      "cus_VO1mjljUkih8O0"
-     ]
-    },
-    {
-     "company": "Bill Fry the Plumbing Guy",
-     "am": "Adonis Cermeno",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 700,
-     "requested": "2026-10-31",
-     "ended": "2026-11-03",
-     "unexpected": false,
-     "customers": [
-      "cus_QE8G5A26h4TzYW"
-     ]
-    },
-    {
-     "company": "Accurate Home Services",
-     "am": "Adonis Cermeno",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 700,
-     "requested": "2026-10-31",
-     "ended": "2026-11-02",
-     "unexpected": false,
-     "customers": [
-      "cus_PqrUvwHKuXxspF"
-     ]
-    },
-    {
-     "company": "Matthew Palmieri",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 1020.5,
-     "requested": "2026-10-31",
-     "ended": "2026-11-02",
-     "unexpected": false,
-     "customers": [
-      "cus_QaXvzjXeCgoQUp"
-     ]
-    },
-    {
-     "company": "Southern Air",
-     "am": "Luciana Flores",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 887.5,
-     "requested": "2026-10-27",
-     "ended": "2026-11-01",
-     "unexpected": false,
-     "customers": [
-      "cus_O0Fp2K2YWkno4b"
-     ]
-    }
-   ]
-  },
-  "unexpected": {
-   "count": 2,
-   "mrr": 4000
-  },
-  "endingThisMonth": {
-   "count": 2,
-   "mrr": 2599,
-   "rows": [
-    {
-     "company": "Popsicle Air",
-     "am": "Adonis Cermeno",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 1650,
-     "requested": "2026-11-12",
-     "endsAt": "2026-11-30"
-    },
-    {
-     "company": "R&R Plumbing Services Inc.",
-     "am": "Luciana Flores",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 949,
-     "requested": "2026-10-27",
-     "endsAt": "2026-11-30"
+     "requested": "2026-11-25",
+     "endsAt": "2026-12-28"
     }
    ]
   },
   "endingLater": {
-   "count": 31,
-   "mrr": 28961
+   "count": 11,
+   "mrr": 12798
   },
-  "lostSoFar": 40781,
-  "lostSigma": 41922,
-  "retainedSoFar": 0.944,
-  "retainedIfAllEnd": 0.941,
-  "eomMrr": 728692.04,
+  "lostSoFar": 0,
+  "lostSigma": null,
+  "retainedSoFar": 1,
+  "retainedIfAllEnd": 0.974,
+  "eomMrr": 712529.04,
   "trailing": [
-   {
-    "month": "2026-09",
-    "kept": 0.939,
-    "bom": 792572.38,
-    "lost": 48081.5
-   },
    {
     "month": "2026-10",
     "kept": 0.934,
     "bom": 760881.43,
     "lost": 50065.51
+   },
+   {
+    "month": "2026-11",
+    "kept": 0.943,
+    "bom": 732604.06,
+    "lost": 41922
    }
   ]
  }

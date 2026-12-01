@@ -1,24 +1,24 @@
 {
  "meta": {
   "version": "sk-v92",
-  "builtAt": "2026-11-30T22:53:11.890Z",
-  "month": "2026-11",
+  "builtAt": "2026-12-01T10:28:43.630Z",
+  "month": "2026-12",
   "periods": {
    "thisMonth": [
+    "2026-12",
+    "2026-12"
+   ],
+   "lastMonth": [
     "2026-11",
     "2026-11"
    ],
-   "lastMonth": [
-    "2026-10",
-    "2026-10"
-   ],
    "qtd": [
     "2026-10",
-    "2026-11"
+    "2026-12"
    ],
    "ytd": [
     "2026-01",
-    "2026-11"
+    "2026-12"
    ]
   },
   "roster": [
@@ -36,34 +36,34 @@
   "rule": "A rep is credited with the first month’s MRR of each New Business or Expansion deal they close, in the month the customer first pays."
  },
  "sources": {
-  "month": "2026-11",
+  "month": "2026-12",
   "thisMonth": {
-   "total": 35834.15,
+   "total": 0,
    "mediums": [
     {
      "medium": "Events",
-     "credited": 10312.5,
-     "deals": 9
+     "credited": 0,
+     "deals": 0
     },
     {
      "medium": "Partners and referrals",
-     "credited": 15605,
-     "deals": 16
+     "credited": 0,
+     "deals": 0
     },
     {
      "medium": "Webinars",
-     "credited": 1800,
-     "deals": 2
+     "credited": 0,
+     "deals": 0
     },
     {
      "medium": "Digital",
-     "credited": 7950,
-     "deals": 9
+     "credited": 0,
+     "deals": 0
     },
     {
      "medium": "Account Manager",
-     "credited": 166.65,
-     "deals": 1
+     "credited": 0,
+     "deals": 0
     },
     {
      "medium": "Untagged",
@@ -71,59 +71,10 @@
      "deals": 0
     }
    ],
-   "top": [
-    {
-     "source": "FieldEdge",
-     "medium": "Partners and referrals",
-     "credited": 6050,
-     "deals": 6
-    },
-    {
-     "source": "Facebook",
-     "medium": "Digital",
-     "credited": 5350,
-     "deals": 6
-    },
-    {
-     "source": "One-offs",
-     "medium": "Partners and referrals",
-     "credited": 2300,
-     "deals": 3
-    },
-    {
-     "source": "Camp Digital",
-     "medium": "Partners and referrals",
-     "credited": 2000,
-     "deals": 1
-    },
-    {
-     "source": "2026 - Qualified Remodeler Top 500",
-     "medium": "Events",
-     "credited": 2000,
-     "deals": 1
-    },
-    {
-     "source": "2026 - HSF Freedom",
-     "medium": "Events",
-     "credited": 1750,
-     "deals": 2
-    },
-    {
-     "source": "2026 - Home Service Freedom",
-     "medium": "Events",
-     "credited": 1750,
-     "deals": 2
-    },
-    {
-     "source": "2026 - Home Service Hoorah",
-     "medium": "Events",
-     "credited": 1500,
-     "deals": 1
-    }
-   ]
+   "top": []
   },
   "ytd": {
-   "total": 376755.51,
+   "total": 375755.51,
    "mediums": [
     {
      "medium": "Events",
@@ -142,8 +93,8 @@
     },
     {
      "medium": "Digital",
-     "credited": 118264.33,
-     "deals": 115
+     "credited": 117264.33,
+     "deals": 114
     },
     {
      "medium": "Account Manager",
@@ -160,8 +111,8 @@
     {
      "source": "Website",
      "medium": "Digital",
-     "credited": 50549,
-     "deals": 47
+     "credited": 49549,
+     "deals": 46
     },
     {
      "source": "Facebook",
@@ -207,51 +158,6 @@
     }
    ]
   },
-  "daily": [
-   {
-    "day": "2026-11-01",
-    "amount": 12721.65
-   },
-   {
-    "day": "2026-11-05",
-    "amount": 2350
-   },
-   {
-    "day": "2026-11-06",
-    "amount": 500
-   },
-   {
-    "day": "2026-11-07",
-    "amount": 1000
-   },
-   {
-    "day": "2026-11-17",
-    "amount": 2550
-   },
-   {
-    "day": "2026-11-18",
-    "amount": 3300
-   },
-   {
-    "day": "2026-11-19",
-    "amount": 1850
-   },
-   {
-    "day": "2026-11-20",
-    "amount": 4437.5
-   },
-   {
-    "day": "2026-11-23",
-    "amount": 3000
-   },
-   {
-    "day": "2026-11-24",
-    "amount": 1875
-   },
-   {
-    "day": "2026-11-25",
-    "amount": 2250
-   }
-  ]
+  "daily": []
  }
 }

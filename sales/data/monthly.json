@@ -1,24 +1,24 @@
 {
  "meta": {
   "version": "sk-v92",
-  "builtAt": "2026-11-30T22:53:11.890Z",
-  "month": "2026-11",
+  "builtAt": "2026-12-01T10:28:43.630Z",
+  "month": "2026-12",
   "periods": {
    "thisMonth": [
+    "2026-12",
+    "2026-12"
+   ],
+   "lastMonth": [
     "2026-11",
     "2026-11"
    ],
-   "lastMonth": [
-    "2026-10",
-    "2026-10"
-   ],
    "qtd": [
     "2026-10",
-    "2026-11"
+    "2026-12"
    ],
    "ytd": [
     "2026-01",
-    "2026-11"
+    "2026-12"
    ]
   },
   "roster": [
@@ -605,9 +605,9 @@
    "month": "2026-10",
    "won": 7,
    "booked": 8200,
-   "collectedDeals": 6,
-   "credited": 5683.33,
-   "newCredited": 5083.33,
+   "collectedDeals": 4,
+   "credited": 3933.33,
+   "newCredited": 3333.33,
    "expCredited": 600,
    "dlcCredited": 0,
    "dlcCount": 0
@@ -630,20 +630,20 @@
    "won": 0,
    "booked": 0,
    "collectedDeals": 0,
-   "credited": 2088,
+   "credited": 2160,
    "newCredited": 0,
    "expCredited": 0,
-   "dlcCredited": 2088,
-   "dlcCount": 173
+   "dlcCredited": 2160,
+   "dlcCount": 179
   },
   {
    "ae": "Ky Decker",
    "month": "2026-11",
-   "won": 13,
-   "booked": 16700,
-   "collectedDeals": 16,
-   "credited": 14830,
-   "newCredited": 11775,
+   "won": 14,
+   "booked": 19200,
+   "collectedDeals": 17,
+   "credited": 15580,
+   "newCredited": 12525,
    "expCredited": 3055,
    "dlcCredited": 0,
    "dlcCount": 0
@@ -663,14 +663,26 @@
   {
    "ae": "colton lingmann",
    "month": "2026-11",
-   "won": 8,
-   "booked": 9766.65,
+   "won": 10,
+   "booked": 11766.65,
    "collectedDeals": 7,
    "credited": 5704.15,
    "newCredited": 4954.15,
    "expCredited": 750,
    "dlcCredited": 0,
    "dlcCount": 0
+  },
+  {
+   "ae": "Josh Anderson",
+   "month": "2026-12",
+   "won": 0,
+   "booked": 0,
+   "collectedDeals": 0,
+   "credited": 12,
+   "newCredited": 0,
+   "expCredited": 0,
+   "dlcCredited": 12,
+   "dlcCount": 1
   }
  ]
 }
