@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "sk-v97",
-  "builtAt": "2026-12-02T18:52:44.215Z",
+  "version": "sk-v98",
+  "builtAt": "2026-12-02T18:58:03.150Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7026,6 +7026,27 @@
    "issueDays": 0,
    "waitWhy": "",
    "expect": null,
+   "cash": 0,
+   "failDay": ""
+  },
+  {
+   "id": "378202298062",
+   "ae": "Ky Decker",
+   "company": "Udderly Gutters",
+   "type": "Expansion",
+   "close": "2026-12-02",
+   "booked": 600,
+   "status": "Awaiting first payment",
+   "creditedMonth": "",
+   "collectedDate": "",
+   "credited": 0,
+   "daysToCollect": "",
+   "waitingDays": null,
+   "billsThisMonth": true,
+   "issue": "",
+   "issueDays": null,
+   "waitWhy": "Stripe charge before month end",
+   "expect": 400,
    "cash": 0,
    "failDay": ""
   }
