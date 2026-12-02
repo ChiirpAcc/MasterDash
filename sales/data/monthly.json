@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v98",
-  "builtAt": "2026-12-02T19:53:14.239Z",
+  "builtAt": "2026-12-02T21:52:50.100Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -579,8 +579,8 @@
   {
    "ae": "Blake Fenn",
    "month": "2026-12",
-   "won": 1,
-   "booked": 750,
+   "won": 2,
+   "booked": 2750,
    "collectedDeals": 2,
    "credited": 2000,
    "newCredited": 2000,
@@ -605,9 +605,9 @@
    "month": "2026-12",
    "won": 2,
    "booked": 1100,
-   "collectedDeals": 0,
-   "credited": 0,
-   "newCredited": 0,
+   "collectedDeals": 1,
+   "credited": 500,
+   "newCredited": 500,
    "expCredited": 0,
    "dlcCredited": 0,
    "dlcCount": 0

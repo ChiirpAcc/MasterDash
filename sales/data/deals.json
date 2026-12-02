@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v98",
-  "builtAt": "2026-12-02T19:53:14.239Z",
+  "builtAt": "2026-12-02T21:52:50.100Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7015,18 +7015,18 @@
    "type": "New Business",
    "close": "2026-12-02",
    "booked": 500,
-   "status": "No Stripe link",
-   "creditedMonth": "",
-   "collectedDate": "",
-   "credited": 0,
-   "daysToCollect": "",
+   "status": "Collected",
+   "creditedMonth": "2026-12",
+   "collectedDate": "2026-12-02",
+   "credited": 500,
+   "daysToCollect": 0,
    "waitingDays": null,
    "billsThisMonth": false,
-   "issue": "No Stripe link in HubSpot",
-   "issueDays": 0,
+   "issue": "",
+   "issueDays": null,
    "waitWhy": "",
    "expect": null,
-   "cash": 0,
+   "cash": 500,
    "failDay": ""
   },
   {
@@ -7047,6 +7047,27 @@
    "issueDays": null,
    "waitWhy": "Stripe charge before month end",
    "expect": 400,
+   "cash": 0,
+   "failDay": ""
+  },
+  {
+   "id": "377237869243",
+   "ae": "Blake Fenn",
+   "company": "Central Heating Consultants",
+   "type": "New Business",
+   "close": "2026-12-02",
+   "booked": 2000,
+   "status": "No Stripe link",
+   "creditedMonth": "",
+   "collectedDate": "",
+   "credited": 0,
+   "daysToCollect": "",
+   "waitingDays": null,
+   "billsThisMonth": false,
+   "issue": "No Stripe link in HubSpot",
+   "issueDays": 0,
+   "waitWhy": "",
+   "expect": null,
    "cash": 0,
    "failDay": ""
   }
