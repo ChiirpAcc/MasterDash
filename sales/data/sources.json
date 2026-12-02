@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "sk-v95",
-  "builtAt": "2026-12-02T17:52:45.059Z",
+  "version": "sk-v97",
+  "builtAt": "2026-12-02T18:23:03.250Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -73,31 +73,37 @@
    ],
    "top": [
     {
-     "source": "Website",
+     "source": "Web Search",
      "medium": "Digital",
-     "credited": 2000,
-     "deals": 2
+     "credited": 1250,
+     "deals": 1
     },
     {
      "source": "FieldEdge",
      "medium": "Partners and referrals",
      "credited": 750,
      "deals": 1
+    },
+    {
+     "source": "Website",
+     "medium": "Digital",
+     "credited": 750,
+     "deals": 1
     }
    ]
   },
   "ytd": {
-   "total": 382255.51,
+   "total": 387155.51,
    "mediums": [
     {
      "medium": "Events",
-     "credited": 96969.32,
-     "deals": 88
+     "credited": 98219.32,
+     "deals": 89
     },
     {
      "medium": "Partners and referrals",
-     "credited": 157355.25,
-     "deals": 171
+     "credited": 159505.25,
+     "deals": 173
     },
     {
      "medium": "Webinars",
@@ -106,8 +112,8 @@
     },
     {
      "medium": "Digital",
-     "credited": 120264.33,
-     "deals": 117
+     "credited": 121764.33,
+     "deals": 118
     },
     {
      "medium": "Account Manager",
@@ -124,14 +130,14 @@
     {
      "source": "Website",
      "medium": "Digital",
-     "credited": 51549,
-     "deals": 48
+     "credited": 50299,
+     "deals": 47
     },
     {
      "source": "Facebook",
      "medium": "Digital",
-     "credited": 27250,
-     "deals": 28
+     "credited": 28750,
+     "deals": 29
     },
     {
      "source": "Partnerships",
@@ -142,8 +148,8 @@
     {
      "source": "LAB",
      "medium": "Partners and referrals",
-     "credited": 12555.25,
-     "deals": 18
+     "credited": 13455.25,
+     "deals": 19
     },
     {
      "source": "FieldEdge",
@@ -158,16 +164,16 @@
      "deals": 13
     },
     {
+     "source": "Events/Trade Shows",
+     "medium": "Events",
+     "credited": 11686.5,
+     "deals": 12
+    },
+    {
      "source": "Meta",
      "medium": "Digital",
      "credited": 11630.33,
      "deals": 13
-    },
-    {
-     "source": "Events/Trade Shows",
-     "medium": "Events",
-     "credited": 10436.5,
-     "deals": 11
     }
    ]
   },
