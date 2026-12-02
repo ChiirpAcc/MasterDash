@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v95",
-  "builtAt": "2026-12-02T12:52:29.622Z",
+  "builtAt": "2026-12-02T13:52:59.006Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -38,7 +38,7 @@
  "sources": {
   "month": "2026-12",
   "thisMonth": {
-   "total": 1500,
+   "total": 2750,
    "mediums": [
     {
      "medium": "Events",
@@ -57,8 +57,8 @@
     },
     {
      "medium": "Digital",
-     "credited": 750,
-     "deals": 1
+     "credited": 2000,
+     "deals": 2
     },
     {
      "medium": "Account Manager",
@@ -73,21 +73,21 @@
    ],
    "top": [
     {
-     "source": "FieldEdge",
-     "medium": "Partners and referrals",
-     "credited": 750,
-     "deals": 1
-    },
-    {
      "source": "Website",
      "medium": "Digital",
+     "credited": 2000,
+     "deals": 2
+    },
+    {
+     "source": "FieldEdge",
+     "medium": "Partners and referrals",
      "credited": 750,
      "deals": 1
     }
    ]
   },
   "ytd": {
-   "total": 381005.51,
+   "total": 382255.51,
    "mediums": [
     {
      "medium": "Events",
@@ -106,8 +106,8 @@
     },
     {
      "medium": "Digital",
-     "credited": 119014.33,
-     "deals": 116
+     "credited": 120264.33,
+     "deals": 117
     },
     {
      "medium": "Account Manager",
@@ -124,8 +124,8 @@
     {
      "source": "Website",
      "medium": "Digital",
-     "credited": 50299,
-     "deals": 47
+     "credited": 51549,
+     "deals": 48
     },
     {
      "source": "Facebook",
@@ -175,6 +175,10 @@
    {
     "day": "2026-12-01",
     "amount": 1500
+   },
+   {
+    "day": "2026-12-02",
+    "amount": 1250
    }
   ]
  }
