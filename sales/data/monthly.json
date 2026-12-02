@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v95",
-  "builtAt": "2026-12-02T16:53:09.195Z",
+  "builtAt": "2026-12-02T17:52:45.059Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -690,11 +690,11 @@
    "won": 0,
    "booked": 0,
    "collectedDeals": 0,
-   "credited": 156,
+   "credited": 240,
    "newCredited": 0,
    "expCredited": 0,
-   "dlcCredited": 156,
-   "dlcCount": 13
+   "dlcCredited": 240,
+   "dlcCount": 20
   },
   {
    "ae": "colton lingmann",
