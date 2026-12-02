@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "sk-v92",
-  "builtAt": "2026-12-01T19:48:04.483Z",
+  "version": "sk-v95",
+  "builtAt": "2026-12-02T10:53:33.790Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -665,9 +665,9 @@
    "month": "2026-11",
    "won": 10,
    "booked": 11766.65,
-   "collectedDeals": 9,
-   "credited": 7198.15,
-   "newCredited": 6448.15,
+   "collectedDeals": 10,
+   "credited": 8204.15,
+   "newCredited": 7454.15,
    "expCredited": 750,
    "dlcCredited": 0,
    "dlcCount": 0
@@ -677,9 +677,9 @@
    "month": "2026-12",
    "won": 1,
    "booked": 750,
-   "collectedDeals": 0,
-   "credited": 0,
-   "newCredited": 0,
+   "collectedDeals": 1,
+   "credited": 750,
+   "newCredited": 750,
    "expCredited": 0,
    "dlcCredited": 0,
    "dlcCount": 0
@@ -690,20 +690,20 @@
    "won": 0,
    "booked": 0,
    "collectedDeals": 0,
-   "credited": 48,
+   "credited": 156,
    "newCredited": 0,
    "expCredited": 0,
-   "dlcCredited": 48,
-   "dlcCount": 4
+   "dlcCredited": 156,
+   "dlcCount": 13
   },
   {
    "ae": "colton lingmann",
    "month": "2026-12",
    "won": 1,
    "booked": 1500,
-   "collectedDeals": 0,
-   "credited": 0,
-   "newCredited": 0,
+   "collectedDeals": 1,
+   "credited": 750,
+   "newCredited": 750,
    "expCredited": 0,
    "dlcCredited": 0,
    "dlcCount": 0

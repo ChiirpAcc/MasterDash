@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "sk-v92",
-  "builtAt": "2026-12-01T19:48:04.483Z",
+  "version": "sk-v95",
+  "builtAt": "2026-12-02T10:53:33.790Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -38,7 +38,7 @@
  "sources": {
   "month": "2026-12",
   "thisMonth": {
-   "total": 0,
+   "total": 1500,
    "mediums": [
     {
      "medium": "Events",
@@ -47,8 +47,8 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 0,
-     "deals": 0
+     "credited": 750,
+     "deals": 1
     },
     {
      "medium": "Webinars",
@@ -57,8 +57,8 @@
     },
     {
      "medium": "Digital",
-     "credited": 0,
-     "deals": 0
+     "credited": 750,
+     "deals": 1
     },
     {
      "medium": "Account Manager",
@@ -71,10 +71,23 @@
      "deals": 0
     }
    ],
-   "top": []
+   "top": [
+    {
+     "source": "FieldEdge",
+     "medium": "Partners and referrals",
+     "credited": 750,
+     "deals": 1
+    },
+    {
+     "source": "Website",
+     "medium": "Digital",
+     "credited": 750,
+     "deals": 1
+    }
+   ]
   },
   "ytd": {
-   "total": 378499.51,
+   "total": 381005.51,
    "mediums": [
     {
      "medium": "Events",
@@ -83,8 +96,8 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 156599.25,
-     "deals": 170
+     "credited": 157355.25,
+     "deals": 171
     },
     {
      "medium": "Webinars",
@@ -93,8 +106,8 @@
     },
     {
      "medium": "Digital",
-     "credited": 117264.33,
-     "deals": 114
+     "credited": 119014.33,
+     "deals": 116
     },
     {
      "medium": "Account Manager",
@@ -111,8 +124,8 @@
     {
      "source": "Website",
      "medium": "Digital",
-     "credited": 49549,
-     "deals": 46
+     "credited": 50299,
+     "deals": 47
     },
     {
      "source": "Facebook",
@@ -133,6 +146,12 @@
      "deals": 18
     },
     {
+     "source": "FieldEdge",
+     "medium": "Partners and referrals",
+     "credited": 12300,
+     "deals": 12
+    },
+    {
      "source": "Referrals",
      "medium": "Partners and referrals",
      "credited": 11980,
@@ -145,12 +164,6 @@
      "deals": 13
     },
     {
-     "source": "FieldEdge",
-     "medium": "Partners and referrals",
-     "credited": 11544,
-     "deals": 11
-    },
-    {
      "source": "Events/Trade Shows",
      "medium": "Events",
      "credited": 10436.5,
@@ -158,6 +171,11 @@
     }
    ]
   },
-  "daily": []
+  "daily": [
+   {
+    "day": "2026-12-01",
+    "amount": 1500
+   }
+  ]
  }
 }
