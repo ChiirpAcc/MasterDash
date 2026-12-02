@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v98",
-  "builtAt": "2026-12-02T21:52:50.100Z",
+  "builtAt": "2026-12-02T23:38:09.171Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7057,18 +7057,18 @@
    "type": "New Business",
    "close": "2026-12-02",
    "booked": 2000,
-   "status": "No Stripe link",
-   "creditedMonth": "",
-   "collectedDate": "",
-   "credited": 0,
-   "daysToCollect": "",
+   "status": "Collected",
+   "creditedMonth": "2026-12",
+   "collectedDate": "2026-12-02",
+   "credited": 2000,
+   "daysToCollect": 0,
    "waitingDays": null,
    "billsThisMonth": false,
-   "issue": "No Stripe link in HubSpot",
-   "issueDays": 0,
+   "issue": "",
+   "issueDays": null,
    "waitWhy": "",
    "expect": null,
-   "cash": 0,
+   "cash": 2000,
    "failDay": ""
   }
  ],
