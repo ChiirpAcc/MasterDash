@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v95",
-  "builtAt": "2026-12-02T11:52:32.633Z",
+  "builtAt": "2026-12-02T12:52:29.622Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -5236,10 +5236,10 @@
    "credited": 0,
    "daysToCollect": "",
    "waitingDays": 29,
-   "billsThisMonth": true,
+   "billsThisMonth": false,
    "issue": "",
    "issueDays": null,
-   "waitWhy": "Stripe charge before month end",
+   "waitWhy": "Stripe shows the first charge after month end",
    "expect": null,
    "cash": 0,
    "failDay": ""
