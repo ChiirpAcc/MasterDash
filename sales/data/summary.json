@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v98",
-  "builtAt": "2026-12-03T06:48:21.989Z",
+  "builtAt": "2026-12-03T07:49:01.670Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -87,16 +87,16 @@
   "pending": {
    "deals": 2,
    "dealAmount": 2650,
-   "dlcCount": 84,
-   "dlcAmount": 1032,
-   "amount": 3682
+   "dlcCount": 82,
+   "dlcAmount": 1008,
+   "amount": 3658
   },
   "awaiting": {
    "deals": 56,
    "booked": 66480.54,
    "stale": 50
   },
-  "collectionRate": 0.872,
+  "collectionRate": 0.868,
   "ae": "Team total"
  },
  "reps": [
@@ -226,7 +226,7 @@
     "booked": 19862.5,
     "stale": 13
    },
-   "collectionRate": 0.866,
+   "collectionRate": 0.857,
    "ae": "colton lingmann",
    "onRoster": true
   },
@@ -291,7 +291,7 @@
     "booked": 25493.04,
     "stale": 17
    },
-   "collectionRate": 0.835,
+   "collectionRate": 0.827,
    "ae": "Ky Decker",
    "onRoster": true
   },
@@ -347,11 +347,11 @@
    "pending": {
     "deals": 0,
     "dealAmount": 0,
-    "dlcCount": 84,
-    "dlcAmount": 1032,
-    "dlcLaterCount": 5,
-    "dlcLaterAmount": 60,
-    "amount": 1032
+    "dlcCount": 82,
+    "dlcAmount": 1008,
+    "dlcLaterCount": 6,
+    "dlcLaterAmount": 72,
+    "amount": 1008
    },
    "awaiting": {
     "deals": 0,
@@ -574,30 +574,30 @@
    }
   },
   "sales": {
-   "from": "2026-11-26",
-   "to": "2026-12-02",
+   "from": "2026-11-27",
+   "to": "2026-12-03",
    "now": {
     "dealsWon": 10,
     "bookedMrr": 12100,
-    "dlcPaid": 67,
-    "dlcAmount": 816
+    "dlcPaid": 61,
+    "dlcAmount": 744
    },
    "prev": {
-    "dealsWon": 14,
-    "bookedMrr": 18400,
-    "dlcPaid": 57,
-    "dlcAmount": 684
+    "dealsWon": 13,
+    "bookedMrr": 17650,
+    "dlcPaid": 55,
+    "dlcAmount": 660
    },
-   "from30": "2026-11-03",
+   "from30": "2026-11-04",
    "now30": {
-    "dealsWon": 41,
-    "bookedMrr": 50116.65,
+    "dealsWon": 40,
+    "bookedMrr": 48866.65,
     "dlcPaid": 206,
     "dlcAmount": 2484
    },
    "prev30": {
-    "dealsWon": 18,
-    "bookedMrr": 27350,
+    "dealsWon": 19,
+    "bookedMrr": 28600,
     "dlcPaid": 3,
     "dlcAmount": 36
    }
