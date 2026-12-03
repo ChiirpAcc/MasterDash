@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v98",
-  "builtAt": "2026-12-02T23:49:02.722Z",
+  "builtAt": "2026-12-03T00:48:28.780Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -6956,7 +6956,7 @@
    "creditedMonth": "2026-11",
    "collectedDate": "2026-11-30",
    "credited": 1250,
-   "daysToCollect": 0,
+   "daysToCollect": 1,
    "waitingDays": null,
    "billsThisMonth": false,
    "issue": "",
