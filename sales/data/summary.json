@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v98",
-  "builtAt": "2026-12-03T19:48:18.922Z",
+  "builtAt": "2026-12-03T20:48:05.358Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -87,9 +87,9 @@
   "pending": {
    "deals": 2,
    "dealAmount": 2650,
-   "dlcCount": 79,
-   "dlcAmount": 972,
-   "amount": 3622
+   "dlcCount": 78,
+   "dlcAmount": 960,
+   "amount": 3610
   },
   "awaiting": {
    "deals": 56,
@@ -347,11 +347,11 @@
    "pending": {
     "deals": 0,
     "dealAmount": 0,
-    "dlcCount": 79,
-    "dlcAmount": 972,
-    "dlcLaterCount": 5,
-    "dlcLaterAmount": 60,
-    "amount": 972
+    "dlcCount": 78,
+    "dlcAmount": 960,
+    "dlcLaterCount": 6,
+    "dlcLaterAmount": 72,
+    "amount": 960
    },
    "awaiting": {
     "deals": 0,
