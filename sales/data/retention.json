@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v98",
-  "builtAt": "2026-12-03T12:48:15.366Z",
+  "builtAt": "2026-12-03T13:49:37.665Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -38,9 +38,9 @@
  "retention": {
   "month": "2026-12",
   "bomMonth": "2026-11",
-  "bom": 734276.04,
-  "current": 736076.04,
-  "dataThrough": "2026-12-01",
+  "bom": 734426.04,
+  "current": 740489.04,
+  "dataThrough": "2026-12-02",
   "churned": {
    "count": 2,
    "mrr": 2100,
@@ -78,18 +78,9 @@
    "mrr": 1250
   },
   "endingThisMonth": {
-   "count": 22,
-   "mrr": 19612,
+   "count": 24,
+   "mrr": 20562,
    "rows": [
-    {
-     "company": "DynaMech Solutions",
-     "am": "Luciana Flores",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2026-02-02, ends 2026-12-02 mid-term",
-     "mrr": 1050,
-     "requested": "2026-11-25",
-     "endsAt": "2026-12-02"
-    },
     {
      "company": "Innovative Air Solutions Inc.",
      "am": "Adonis Cermeno",
@@ -107,6 +98,15 @@
      "mrr": 1250,
      "requested": "2026-11-11",
      "endsAt": "2026-12-03"
+    },
+    {
+     "company": "Georgia Air",
+     "am": "Zeus Acosta",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 750,
+     "requested": "2026-12-02",
+     "endsAt": "2026-12-05"
     },
     {
      "company": "Advanced garage doors",
@@ -134,6 +134,15 @@
      "mrr": 500,
      "requested": "2026-10-28",
      "endsAt": "2026-12-05"
+    },
+    {
+     "company": "Home Comfort Services",
+     "am": "Zeus Acosta",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 550,
+     "requested": "2026-12-02",
+     "endsAt": "2026-12-07"
     },
     {
      "company": "Premier Heating and Air",
@@ -226,6 +235,15 @@
      "endsAt": "2026-12-18"
     },
     {
+     "company": "Captain Cool Cooling & Heating",
+     "am": "Zeus Acosta",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 700,
+     "requested": "2026-12-02",
+     "endsAt": "2026-12-19"
+    },
+    {
      "company": "Mechanical Technologies",
      "am": "Luciana Flores",
      "kind": "",
@@ -282,14 +300,14 @@
    ]
   },
   "endingLater": {
-   "count": 10,
-   "mrr": 10209
+   "count": 11,
+   "mrr": 10947
   },
   "lostSoFar": 2100,
   "lostSigma": 2599,
   "retainedSoFar": 0.997,
-  "retainedIfAllEnd": 0.97,
-  "eomMrr": 716464.04,
+  "retainedIfAllEnd": 0.969,
+  "eomMrr": 719927.04,
   "trailing": [
    {
     "month": "2026-10",
@@ -299,9 +317,9 @@
    },
    {
     "month": "2026-11",
-    "kept": 0.91,
+    "kept": 0.915,
     "bom": 732604.06,
-    "lost": 65873
+    "lost": 62023
    }
   ]
  }
