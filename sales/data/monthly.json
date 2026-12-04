@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v99",
-  "builtAt": "2026-12-04T21:47:57.983Z",
+  "builtAt": "2026-12-04T22:32:55.798Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -425,9 +425,9 @@
    "month": "2026-08",
    "won": 16,
    "booked": 21250,
-   "collectedDeals": 13,
-   "credited": 11302.5,
-   "newCredited": 10775,
+   "collectedDeals": 14,
+   "credited": 12052.5,
+   "newCredited": 11525,
    "expCredited": 527.5,
    "dlcCredited": 0,
    "dlcCount": 0
@@ -581,9 +581,9 @@
    "month": "2026-12",
    "won": 3,
    "booked": 3750,
-   "collectedDeals": 3,
-   "credited": 4000,
-   "newCredited": 4000,
+   "collectedDeals": 4,
+   "credited": 4750,
+   "newCredited": 4750,
    "expCredited": 0,
    "dlcCredited": 0,
    "dlcCount": 0
