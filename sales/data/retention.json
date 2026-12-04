@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v99",
-  "builtAt": "2026-12-04T12:48:14.431Z",
+  "builtAt": "2026-12-04T13:48:32.990Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,51 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 740489.04,
-  "dataThrough": "2026-12-02",
+  "current": 737279.04,
+  "dataThrough": "2026-12-03",
   "churned": {
-   "count": 2,
-   "mrr": 2100,
+   "count": 5,
+   "mrr": 4410,
    "rows": [
+    {
+     "company": "Denver Pros Cleaning Services",
+     "am": "Zeus Acosta",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 60,
+     "requested": "2026-12-03",
+     "ended": "2026-12-03",
+     "unexpected": true,
+     "customers": [
+      "cus_JwZOu6f1cg3Ujt"
+     ]
+    },
+    {
+     "company": "Innovative Air Solutions Inc.",
+     "am": "Adonis Cermeno",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-09-03, ends 2026-12-03 mid-term",
+     "mrr": 1000,
+     "requested": "2026-11-03",
+     "ended": "2026-12-03",
+     "unexpected": false,
+     "customers": [
+      "cus_SzMyKhVHSHupPa"
+     ]
+    },
+    {
+     "company": "Champion Exteriors",
+     "am": "Luciana Flores",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2026-02-02, ends 2026-12-03 mid-term",
+     "mrr": 1250,
+     "requested": "2026-11-11",
+     "ended": "2026-12-03",
+     "unexpected": false,
+     "customers": [
+      "cus_TuGIoZpuMOsnxw"
+     ]
+    },
     {
      "company": "Roy's Plumbing, Heating, Cooling, & Electrical",
      "am": "Zeus Acosta",
@@ -74,31 +113,13 @@
    ]
   },
   "unexpected": {
-   "count": 1,
-   "mrr": 1250
+   "count": 2,
+   "mrr": 1310
   },
   "endingThisMonth": {
    "count": 24,
-   "mrr": 20562,
+   "mrr": 21612,
    "rows": [
-    {
-     "company": "Innovative Air Solutions Inc.",
-     "am": "Adonis Cermeno",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2025-09-03, ends 2026-12-02 mid-term",
-     "mrr": 1000,
-     "requested": "2026-11-03",
-     "endsAt": "2026-12-02"
-    },
-    {
-     "company": "Champion Exteriors",
-     "am": "Luciana Flores",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2026-02-02, ends 2026-12-03 mid-term",
-     "mrr": 1250,
-     "requested": "2026-11-11",
-     "endsAt": "2026-12-03"
-    },
     {
      "company": "Georgia Air",
      "am": "Zeus Acosta",
@@ -289,6 +310,24 @@
      "endsAt": "2026-12-21"
     },
     {
+     "company": "Gillette Services",
+     "am": "Luciana Flores",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 2000,
+     "requested": "2026-12-03",
+     "endsAt": "2026-12-27"
+    },
+    {
+     "company": "Straight Shooters",
+     "am": "Luciana Flores",
+     "kind": "Early cancellation",
+     "kindWhy": "13-month term from 2026-02-26, ends 2026-12-27 mid-term",
+     "mrr": 1300,
+     "requested": "2026-12-03",
+     "endsAt": "2026-12-27"
+    },
+    {
      "company": "Handyman Heroes HH Plumbing & Electric",
      "am": "Zeus Acosta",
      "kind": "",
@@ -303,11 +342,11 @@
    "count": 11,
    "mrr": 10947
   },
-  "lostSoFar": 2100,
-  "lostSigma": 2599,
-  "retainedSoFar": 0.997,
-  "retainedIfAllEnd": 0.969,
-  "eomMrr": 719927.04,
+  "lostSoFar": 4410,
+  "lostSigma": 3599,
+  "retainedSoFar": 0.994,
+  "retainedIfAllEnd": 0.965,
+  "eomMrr": 715667.04,
   "trailing": [
    {
     "month": "2026-10",
@@ -317,9 +356,9 @@
    },
    {
     "month": "2026-11",
-    "kept": 0.915,
+    "kept": 0.917,
     "bom": 732604.06,
-    "lost": 62023
+    "lost": 60823
    }
   ]
  }
