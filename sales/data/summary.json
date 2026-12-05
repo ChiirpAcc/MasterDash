@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v99",
-  "builtAt": "2026-12-05T06:48:10.509Z",
+  "builtAt": "2026-12-05T07:48:03.571Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -574,32 +574,32 @@
    }
   },
   "sales": {
-   "from": "2026-11-28",
-   "to": "2026-12-04",
+   "from": "2026-11-29",
+   "to": "2026-12-05",
    "now": {
     "dealsWon": 11,
     "bookedMrr": 13100,
-    "dlcPaid": 70,
-    "dlcAmount": 852
+    "dlcPaid": 65,
+    "dlcAmount": 780
    },
    "prev": {
     "dealsWon": 8,
     "bookedMrr": 9250,
-    "dlcPaid": 57,
-    "dlcAmount": 684
+    "dlcPaid": 51,
+    "dlcAmount": 624
    },
-   "from30": "2026-11-05",
+   "from30": "2026-11-06",
    "now30": {
-    "dealsWon": 40,
-    "bookedMrr": 49366.65,
-    "dlcPaid": 220,
-    "dlcAmount": 2652
+    "dealsWon": 38,
+    "bookedMrr": 47016.65,
+    "dlcPaid": 219,
+    "dlcAmount": 2640
    },
    "prev30": {
-    "dealsWon": 18,
-    "bookedMrr": 26800,
-    "dlcPaid": 5,
-    "dlcAmount": 60
+    "dealsWon": 20,
+    "bookedMrr": 29150,
+    "dlcPaid": 6,
+    "dlcAmount": 72
    }
   }
  },
@@ -611,14 +611,14 @@
    "Upgrade": 12510,
    "Downgrade": 7663.04,
    "Cancellation": 3160,
-   "Pending cancellation": 16053,
-   "Lapsed": 28980
+   "Pending cancellation": 15503,
+   "Lapsed": 29530
   },
   "counts": {
    "Downgrade": 16,
-   "Pending cancellation": 24,
+   "Pending cancellation": 23,
    "Upgrade": 18,
-   "Lapsed": 29,
+   "Lapsed": 30,
    "Cancellation": 4,
    "New": 8,
    "Reactivation": 2
