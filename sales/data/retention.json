@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v99",
-  "builtAt": "2026-12-05T12:47:59.963Z",
+  "builtAt": "2026-12-05T13:48:17.472Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,8 +39,8 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 737279.04,
-  "dataThrough": "2026-12-03",
+  "current": 738329.04,
+  "dataThrough": "2026-12-04",
   "churned": {
    "count": 5,
    "mrr": 4410,
@@ -117,8 +117,8 @@
    "mrr": 1310
   },
   "endingThisMonth": {
-   "count": 24,
-   "mrr": 21612,
+   "count": 26,
+   "mrr": 22442,
    "rows": [
     {
      "company": "Georgia Air",
@@ -200,6 +200,15 @@
      "mrr": 350,
      "requested": "2026-11-10",
      "endsAt": "2026-12-10"
+    },
+    {
+     "company": "Carpet Cleaning Bros",
+     "am": "Zeus Acosta",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2026-03-03, ends 2026-12-12 mid-term",
+     "mrr": 330,
+     "requested": "2026-12-04",
+     "endsAt": "2026-12-12"
     },
     {
      "company": "Austin Meek",
@@ -292,6 +301,15 @@
      "endsAt": "2026-12-19"
     },
     {
+     "company": "All County Plumbing and Leak",
+     "am": "",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 500,
+     "requested": "2026-12-04",
+     "endsAt": "2026-12-21"
+    },
+    {
      "company": "FOREST FRESH HOME SOLUTION",
      "am": "Logun Williamson",
      "kind": "Opt-out",
@@ -345,8 +363,8 @@
   "lostSoFar": 4410,
   "lostSigma": 3599,
   "retainedSoFar": 0.994,
-  "retainedIfAllEnd": 0.965,
-  "eomMrr": 715667.04,
+  "retainedIfAllEnd": 0.963,
+  "eomMrr": 715887.04,
   "trailing": [
    {
     "month": "2026-10",
@@ -356,9 +374,9 @@
    },
    {
     "month": "2026-11",
-    "kept": 0.917,
+    "kept": 0.918,
     "bom": 732604.06,
-    "lost": 60823
+    "lost": 60223
    }
   ]
  }
