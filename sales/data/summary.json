@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v99",
-  "builtAt": "2026-12-06T06:48:05.064Z",
+  "builtAt": "2026-12-06T07:48:08.531Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -37,10 +37,10 @@
  },
  "team": {
   "thisMonth": {
-   "credited": 6624,
+   "credited": 6636,
    "newCredited": 6000,
-   "dlcCredited": 624,
-   "dlcCount": 52,
+   "dlcCredited": 636,
+   "dlcCount": 53,
    "expCredited": 0,
    "dealsCollected": 6,
    "dealsWon": 6,
@@ -61,10 +61,10 @@
    "avgDaysToCollect": 15
   },
   "qtd": {
-   "credited": 74101.44,
+   "credited": 74113.44,
    "newCredited": 62650.48,
-   "dlcCredited": 2796,
-   "dlcCount": 232,
+   "dlcCredited": 2808,
+   "dlcCount": 233,
    "expCredited": 8654.96,
    "dealsCollected": 66,
    "dealsWon": 61,
@@ -73,10 +73,10 @@
    "avgDaysToCollect": 18
   },
   "ytd": {
-   "credited": 393951.51,
+   "credited": 393963.51,
    "newCredited": 370958.05,
-   "dlcCredited": 2796,
-   "dlcCount": 232,
+   "dlcCredited": 2808,
+   "dlcCount": 233,
    "expCredited": 20197.46,
    "dealsCollected": 396,
    "dealsWon": 456,
@@ -87,14 +87,14 @@
   "pending": {
    "deals": 2,
    "dealAmount": 2650,
-   "dlcCount": 61,
-   "dlcAmount": 744,
-   "amount": 3394
+   "dlcCount": 60,
+   "dlcAmount": 732,
+   "amount": 3382
   },
   "awaiting": {
    "deals": 56,
    "booked": 66480.54,
-   "stale": 50
+   "stale": 51
   },
   "collectionRate": 0.868,
   "ae": "Team total"
@@ -161,7 +161,7 @@
     "booked": 13399,
     "stale": 11
    },
-   "collectionRate": 0.866,
+   "collectionRate": 0.867,
    "ae": "Blake Fenn",
    "onRoster": true
   },
@@ -232,10 +232,10 @@
   },
   {
    "thisMonth": {
-    "credited": 624,
+    "credited": 636,
     "newCredited": 0,
-    "dlcCredited": 624,
-    "dlcCount": 52,
+    "dlcCredited": 636,
+    "dlcCount": 53,
     "expCredited": 0,
     "dealsCollected": 0,
     "dealsWon": 0,
@@ -256,10 +256,10 @@
     "avgDaysToCollect": null
    },
    "qtd": {
-    "credited": 2796,
+    "credited": 2808,
     "newCredited": 0,
-    "dlcCredited": 2796,
-    "dlcCount": 232,
+    "dlcCredited": 2808,
+    "dlcCount": 233,
     "expCredited": 0,
     "dealsCollected": 0,
     "dealsWon": 0,
@@ -268,10 +268,10 @@
     "avgDaysToCollect": null
    },
    "ytd": {
-    "credited": 2796,
+    "credited": 2808,
     "newCredited": 0,
-    "dlcCredited": 2796,
-    "dlcCount": 232,
+    "dlcCredited": 2808,
+    "dlcCount": 233,
     "expCredited": 0,
     "dealsCollected": 0,
     "dealsWon": 0,
@@ -282,11 +282,11 @@
    "pending": {
     "deals": 0,
     "dealAmount": 0,
-    "dlcCount": 61,
-    "dlcAmount": 744,
+    "dlcCount": 60,
+    "dlcAmount": 732,
     "dlcLaterCount": 3,
     "dlcLaterAmount": 36,
-    "amount": 744
+    "amount": 732
    },
    "awaiting": {
     "deals": 0,
@@ -356,7 +356,7 @@
    "awaiting": {
     "deals": 21,
     "booked": 25493.04,
-    "stale": 17
+    "stale": 18
    },
    "collectionRate": 0.827,
    "ae": "Ky Decker",
@@ -574,32 +574,32 @@
    }
   },
   "sales": {
-   "from": "2026-11-29",
-   "to": "2026-12-05",
+   "from": "2026-11-30",
+   "to": "2026-12-06",
    "now": {
     "dealsWon": 11,
     "bookedMrr": 13100,
-    "dlcPaid": 72,
-    "dlcAmount": 864
+    "dlcPaid": 66,
+    "dlcAmount": 792
    },
    "prev": {
     "dealsWon": 8,
     "bookedMrr": 9250,
-    "dlcPaid": 51,
-    "dlcAmount": 624
+    "dlcPaid": 47,
+    "dlcAmount": 576
    },
-   "from30": "2026-11-06",
+   "from30": "2026-11-07",
    "now30": {
-    "dealsWon": 38,
-    "bookedMrr": 47016.65,
+    "dealsWon": 37,
+    "bookedMrr": 46016.65,
     "dlcPaid": 226,
     "dlcAmount": 2724
    },
    "prev30": {
-    "dealsWon": 20,
-    "bookedMrr": 29150,
-    "dlcPaid": 6,
-    "dlcAmount": 72
+    "dealsWon": 21,
+    "bookedMrr": 30150,
+    "dlcPaid": 7,
+    "dlcAmount": 84
    }
   }
  },
