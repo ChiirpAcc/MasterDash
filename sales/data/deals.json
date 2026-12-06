@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v99",
-  "builtAt": "2026-12-06T05:48:17.431Z",
+  "builtAt": "2026-12-06T06:48:05.064Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7115,10 +7115,10 @@
    "close": "2026-08-06",
    "kind": "declined",
    "failDay": "2026-11-12",
-   "lastFail": "2026-12-02",
-   "tries": 6,
+   "lastFail": "2026-12-05",
+   "tries": 7,
    "amount": 1412,
-   "reason": "insufficient funds"
+   "reason": "card velocity exceeded"
   },
   {
    "ae": "colton lingmann",
