@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v99",
-  "builtAt": "2026-12-06T12:47:51.224Z",
+  "builtAt": "2026-12-06T13:49:15.675Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,38 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 738329.04,
-  "dataThrough": "2026-12-04",
+  "current": 737279.04,
+  "dataThrough": "2026-12-05",
   "churned": {
-   "count": 5,
-   "mrr": 4410,
+   "count": 7,
+   "mrr": 5460,
    "rows": [
+    {
+     "company": "LocalPro Carpet Cleaning",
+     "am": "Zeus Acosta",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 500,
+     "requested": "2026-10-28",
+     "ended": "2026-12-05",
+     "unexpected": false,
+     "customers": [
+      "cus_U5rC44hgFpPVsR"
+     ]
+    },
+    {
+     "company": "Advanced garage doors",
+     "am": "Zeus Acosta",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-02-05, ends 2026-12-05 mid-term",
+     "mrr": 550,
+     "requested": "2026-11-19",
+     "ended": "2026-12-05",
+     "unexpected": false,
+     "customers": [
+      "cus_RijEXIwPmWF9sV"
+     ]
+    },
     {
      "company": "Denver Pros Cleaning Services",
      "am": "Zeus Acosta",
@@ -117,8 +143,8 @@
    "mrr": 1310
   },
   "endingThisMonth": {
-   "count": 26,
-   "mrr": 22442,
+   "count": 24,
+   "mrr": 21392,
    "rows": [
     {
      "company": "Georgia Air",
@@ -130,30 +156,12 @@
      "endsAt": "2026-12-05"
     },
     {
-     "company": "Advanced garage doors",
-     "am": "Zeus Acosta",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2025-02-05, ends 2026-12-05 mid-term",
-     "mrr": 550,
-     "requested": "2026-11-19",
-     "endsAt": "2026-12-05"
-    },
-    {
      "company": "One Hour Heating and Cooling",
      "am": "Logun Williamson",
      "kind": "",
      "kindWhy": "",
      "mrr": 1000,
      "requested": "2026-11-09",
-     "endsAt": "2026-12-05"
-    },
-    {
-     "company": "LocalPro Carpet Cleaning",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 500,
-     "requested": "2026-10-28",
      "endsAt": "2026-12-05"
     },
     {
@@ -360,9 +368,9 @@
    "count": 11,
    "mrr": 10947
   },
-  "lostSoFar": 4410,
-  "lostSigma": 3599,
-  "retainedSoFar": 0.994,
+  "lostSoFar": 5460,
+  "lostSigma": 4649,
+  "retainedSoFar": 0.993,
   "retainedIfAllEnd": 0.963,
   "eomMrr": 715887.04,
   "trailing": [
