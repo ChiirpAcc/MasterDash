@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v99",
-  "builtAt": "2026-12-07T12:48:22.134Z",
+  "builtAt": "2026-12-07T14:48:17.820Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,51 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 737279.04,
-  "dataThrough": "2026-12-05",
+  "current": 736379.04,
+  "dataThrough": "2026-12-06",
   "churned": {
-   "count": 7,
-   "mrr": 5460,
+   "count": 10,
+   "mrr": 8760,
    "rows": [
+    {
+     "company": "Georgia Air",
+     "am": "Zeus Acosta",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 750,
+     "requested": "2026-12-02",
+     "ended": "2026-12-06",
+     "unexpected": false,
+     "customers": [
+      "cus_Mvi10xEgukEAcc"
+     ]
+    },
+    {
+     "company": "One Hour Heating and Cooling",
+     "am": "Logun Williamson",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 1000,
+     "requested": "2026-11-09",
+     "ended": "2026-12-06",
+     "unexpected": false,
+     "customers": [
+      "cus_UlPW1ZsCtp4OEv"
+     ]
+    },
+    {
+     "company": "American AC Heat Plumbing",
+     "am": "Josh Smart",
+     "kind": "Non-renewal",
+     "kindWhy": "ends 2026-12-06, renewal date 2026-11-06",
+     "mrr": 1550,
+     "requested": "2026-11-09",
+     "ended": "2026-12-06",
+     "unexpected": false,
+     "customers": [
+      "cus_RAHbNMR1G0JtSk"
+     ]
+    },
     {
      "company": "LocalPro Carpet Cleaning",
      "am": "Zeus Acosta",
@@ -143,27 +182,9 @@
    "mrr": 1310
   },
   "endingThisMonth": {
-   "count": 24,
-   "mrr": 21392,
+   "count": 22,
+   "mrr": 19642,
    "rows": [
-    {
-     "company": "Georgia Air",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 750,
-     "requested": "2026-12-02",
-     "endsAt": "2026-12-05"
-    },
-    {
-     "company": "One Hour Heating and Cooling",
-     "am": "Logun Williamson",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 1000,
-     "requested": "2026-11-09",
-     "endsAt": "2026-12-05"
-    },
     {
      "company": "Home Comfort Services",
      "am": "Zeus Acosta",
@@ -368,11 +389,11 @@
    "count": 11,
    "mrr": 10947
   },
-  "lostSoFar": 5460,
-  "lostSigma": 4649,
-  "retainedSoFar": 0.993,
-  "retainedIfAllEnd": 0.963,
-  "eomMrr": 715887.04,
+  "lostSoFar": 8760,
+  "lostSigma": 5399,
+  "retainedSoFar": 0.988,
+  "retainedIfAllEnd": 0.961,
+  "eomMrr": 716737.04,
   "trailing": [
    {
     "month": "2026-10",
@@ -384,7 +405,7 @@
     "month": "2026-11",
     "kept": 0.918,
     "bom": 732604.06,
-    "lost": 60223
+    "lost": 59928
    }
   ]
  }
