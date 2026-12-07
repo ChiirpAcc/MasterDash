@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v99",
-  "builtAt": "2026-12-07T17:49:05.296Z",
+  "builtAt": "2026-12-07T18:48:12.237Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7102,10 +7102,10 @@
    "close": "2026-09-25",
    "kind": "declined",
    "failDay": "2026-12-02",
-   "lastFail": "2026-12-05",
-   "tries": 2,
+   "lastFail": "2026-12-07",
+   "tries": 3,
    "amount": 2512,
-   "reason": "previously declined do not retry"
+   "reason": "pickup card"
   },
   {
    "ae": "Ky Decker",
