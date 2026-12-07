@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v99",
-  "builtAt": "2026-12-07T08:48:16.631Z",
+  "builtAt": "2026-12-07T09:47:55.663Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -37,10 +37,10 @@
  },
  "team": {
   "thisMonth": {
-   "credited": 6744,
+   "credited": 6756,
    "newCredited": 6000,
-   "dlcCredited": 744,
-   "dlcCount": 62,
+   "dlcCredited": 756,
+   "dlcCount": 63,
    "expCredited": 0,
    "dealsCollected": 6,
    "dealsWon": 6,
@@ -61,10 +61,10 @@
    "avgDaysToCollect": 15
   },
   "qtd": {
-   "credited": 74221.44,
+   "credited": 74233.44,
    "newCredited": 62650.48,
-   "dlcCredited": 2916,
-   "dlcCount": 242,
+   "dlcCredited": 2928,
+   "dlcCount": 243,
    "expCredited": 8654.96,
    "dealsCollected": 66,
    "dealsWon": 61,
@@ -73,10 +73,10 @@
    "avgDaysToCollect": 18
   },
   "ytd": {
-   "credited": 394071.51,
+   "credited": 394083.51,
    "newCredited": 370958.05,
-   "dlcCredited": 2916,
-   "dlcCount": 242,
+   "dlcCredited": 2928,
+   "dlcCount": 243,
    "expCredited": 20197.46,
    "dealsCollected": 396,
    "dealsWon": 456,
@@ -87,9 +87,9 @@
   "pending": {
    "deals": 2,
    "dealAmount": 2650,
-   "dlcCount": 49,
-   "dlcAmount": 600,
-   "amount": 3250
+   "dlcCount": 48,
+   "dlcAmount": 588,
+   "amount": 3238
   },
   "awaiting": {
    "deals": 56,
@@ -167,6 +167,73 @@
   },
   {
    "thisMonth": {
+    "credited": 756,
+    "newCredited": 0,
+    "dlcCredited": 756,
+    "dlcCount": 63,
+    "expCredited": 0,
+    "dealsCollected": 0,
+    "dealsWon": 0,
+    "inPeriodCredited": 0,
+    "booked": 0,
+    "avgDaysToCollect": null
+   },
+   "lastMonth": {
+    "credited": 2172,
+    "newCredited": 0,
+    "dlcCredited": 2172,
+    "dlcCount": 180,
+    "expCredited": 0,
+    "dealsCollected": 0,
+    "dealsWon": 0,
+    "inPeriodCredited": 0,
+    "booked": 0,
+    "avgDaysToCollect": null
+   },
+   "qtd": {
+    "credited": 2928,
+    "newCredited": 0,
+    "dlcCredited": 2928,
+    "dlcCount": 243,
+    "expCredited": 0,
+    "dealsCollected": 0,
+    "dealsWon": 0,
+    "inPeriodCredited": 0,
+    "booked": 0,
+    "avgDaysToCollect": null
+   },
+   "ytd": {
+    "credited": 2928,
+    "newCredited": 0,
+    "dlcCredited": 2928,
+    "dlcCount": 243,
+    "expCredited": 0,
+    "dealsCollected": 0,
+    "dealsWon": 0,
+    "inPeriodCredited": 0,
+    "booked": 0,
+    "avgDaysToCollect": null
+   },
+   "pending": {
+    "deals": 0,
+    "dealAmount": 0,
+    "dlcCount": 48,
+    "dlcAmount": 588,
+    "dlcLaterCount": 4,
+    "dlcLaterAmount": 48,
+    "amount": 588
+   },
+   "awaiting": {
+    "deals": 0,
+    "booked": 0,
+    "stale": 0
+   },
+   "collectionRate": null,
+   "ae": "Josh Anderson",
+   "onRoster": true
+  },
+  {
+   "thisMonth": {
     "credited": 750,
     "newCredited": 750,
     "dlcCredited": 0,
@@ -228,73 +295,6 @@
    },
    "collectionRate": 0.86,
    "ae": "colton lingmann",
-   "onRoster": true
-  },
-  {
-   "thisMonth": {
-    "credited": 744,
-    "newCredited": 0,
-    "dlcCredited": 744,
-    "dlcCount": 62,
-    "expCredited": 0,
-    "dealsCollected": 0,
-    "dealsWon": 0,
-    "inPeriodCredited": 0,
-    "booked": 0,
-    "avgDaysToCollect": null
-   },
-   "lastMonth": {
-    "credited": 2172,
-    "newCredited": 0,
-    "dlcCredited": 2172,
-    "dlcCount": 180,
-    "expCredited": 0,
-    "dealsCollected": 0,
-    "dealsWon": 0,
-    "inPeriodCredited": 0,
-    "booked": 0,
-    "avgDaysToCollect": null
-   },
-   "qtd": {
-    "credited": 2916,
-    "newCredited": 0,
-    "dlcCredited": 2916,
-    "dlcCount": 242,
-    "expCredited": 0,
-    "dealsCollected": 0,
-    "dealsWon": 0,
-    "inPeriodCredited": 0,
-    "booked": 0,
-    "avgDaysToCollect": null
-   },
-   "ytd": {
-    "credited": 2916,
-    "newCredited": 0,
-    "dlcCredited": 2916,
-    "dlcCount": 242,
-    "expCredited": 0,
-    "dealsCollected": 0,
-    "dealsWon": 0,
-    "inPeriodCredited": 0,
-    "booked": 0,
-    "avgDaysToCollect": null
-   },
-   "pending": {
-    "deals": 0,
-    "dealAmount": 0,
-    "dlcCount": 49,
-    "dlcAmount": 600,
-    "dlcLaterCount": 4,
-    "dlcLaterAmount": 48,
-    "amount": 600
-   },
-   "awaiting": {
-    "deals": 0,
-    "booked": 0,
-    "stale": 0
-   },
-   "collectionRate": null,
-   "ae": "Josh Anderson",
    "onRoster": true
   },
   {
@@ -579,8 +579,8 @@
    "now": {
     "dealsWon": 6,
     "bookedMrr": 6350,
-    "dlcPaid": 62,
-    "dlcAmount": 744
+    "dlcPaid": 63,
+    "dlcAmount": 756
    },
    "prev": {
     "dealsWon": 9,
@@ -592,8 +592,8 @@
    "now30": {
     "dealsWon": 37,
     "bookedMrr": 46016.65,
-    "dlcPaid": 234,
-    "dlcAmount": 2820
+    "dlcPaid": 235,
+    "dlcAmount": 2832
    },
    "prev30": {
     "dealsWon": 21,
