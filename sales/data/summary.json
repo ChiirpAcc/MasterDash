@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v99",
-  "builtAt": "2026-12-07T06:48:09.970Z",
+  "builtAt": "2026-12-07T07:47:59.831Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -96,7 +96,7 @@
    "booked": 66480.54,
    "stale": 51
   },
-  "collectionRate": 0.868,
+  "collectionRate": 0.869,
   "ae": "Team total"
  },
  "reps": [
@@ -226,7 +226,7 @@
     "booked": 19862.5,
     "stale": 13
    },
-   "collectionRate": 0.859,
+   "collectionRate": 0.86,
    "ae": "colton lingmann",
    "onRoster": true
   },
@@ -574,32 +574,32 @@
    }
   },
   "sales": {
-   "from": "2026-11-30",
-   "to": "2026-12-06",
+   "from": "2026-12-01",
+   "to": "2026-12-07",
    "now": {
-    "dealsWon": 11,
-    "bookedMrr": 13100,
-    "dlcPaid": 74,
-    "dlcAmount": 888
+    "dealsWon": 6,
+    "bookedMrr": 6350,
+    "dlcPaid": 61,
+    "dlcAmount": 732
    },
    "prev": {
-    "dealsWon": 8,
-    "bookedMrr": 9250,
-    "dlcPaid": 47,
-    "dlcAmount": 576
+    "dealsWon": 9,
+    "bookedMrr": 10750,
+    "dlcPaid": 52,
+    "dlcAmount": 636
    },
-   "from30": "2026-11-07",
+   "from30": "2026-11-08",
    "now30": {
     "dealsWon": 37,
     "bookedMrr": 46016.65,
-    "dlcPaid": 234,
-    "dlcAmount": 2820
+    "dlcPaid": 233,
+    "dlcAmount": 2808
    },
    "prev30": {
     "dealsWon": 21,
     "bookedMrr": 30150,
-    "dlcPaid": 7,
-    "dlcAmount": 84
+    "dlcPaid": 8,
+    "dlcAmount": 96
    }
   }
  },
@@ -611,14 +611,14 @@
    "Upgrade": 13010,
    "Downgrade": 7663.04,
    "Cancellation": 4210,
-   "Pending cancellation": 13253,
-   "Lapsed": 30730
+   "Pending cancellation": 12553,
+   "Lapsed": 31430
   },
   "counts": {
    "Downgrade": 16,
-   "Pending cancellation": 20,
+   "Pending cancellation": 19,
    "Upgrade": 19,
-   "Lapsed": 31,
+   "Lapsed": 32,
    "Cancellation": 6,
    "New": 8,
    "Reactivation": 2
