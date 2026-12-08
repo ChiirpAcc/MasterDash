@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v99",
-  "builtAt": "2026-12-08T15:50:00.649Z",
+  "builtAt": "2026-12-08T16:48:08.511Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -38,12 +38,12 @@
  "sources": {
   "month": "2026-12",
   "thisMonth": {
-   "total": 7250,
+   "total": 7500,
    "mediums": [
     {
      "medium": "Events",
-     "credited": 1250,
-     "deals": 1
+     "credited": 0,
+     "deals": 0
     },
     {
      "medium": "Partners and referrals",
@@ -52,8 +52,8 @@
     },
     {
      "medium": "Webinars",
-     "credited": 0,
-     "deals": 0
+     "credited": 1500,
+     "deals": 1
     },
     {
      "medium": "Digital",
@@ -79,14 +79,14 @@
      "deals": 4
     },
     {
-     "source": "Web Search",
-     "medium": "Digital",
-     "credited": 1250,
+     "source": "Webinar - Chris Crew",
+     "medium": "Webinars",
+     "credited": 1500,
      "deals": 1
     },
     {
-     "source": "2026 - Pantheon",
-     "medium": "Events",
+     "source": "Web Search",
+     "medium": "Digital",
      "credited": 1250,
      "deals": 1
     },
@@ -99,7 +99,7 @@
    ]
   },
   "ytd": {
-   "total": 389824.51,
+   "total": 392655.51,
    "mediums": [
     {
      "medium": "Events",
@@ -108,17 +108,17 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 162599.25,
-     "deals": 176
+     "credited": 163505.25,
+     "deals": 177
     },
     {
      "medium": "Webinars",
-     "credited": 5000,
-     "deals": 6
+     "credited": 6500,
+     "deals": 7
     },
     {
      "medium": "Digital",
-     "credited": 121339.33,
+     "credited": 121764.33,
      "deals": 118
     },
     {
@@ -142,7 +142,7 @@
     {
      "source": "Facebook",
      "medium": "Digital",
-     "credited": 28325,
+     "credited": 28750,
      "deals": 29
     },
     {
@@ -154,14 +154,14 @@
     {
      "source": "FieldEdge",
      "medium": "Partners and referrals",
-     "credited": 15544,
+     "credited": 15550,
      "deals": 15
     },
     {
      "source": "LAB",
      "medium": "Partners and referrals",
-     "credited": 12555.25,
-     "deals": 18
+     "credited": 13455.25,
+     "deals": 19
     },
     {
      "source": "Referrals",
@@ -186,7 +186,7 @@
   "daily": [
    {
     "day": "2026-12-01",
-    "amount": 2750
+    "amount": 1500
    },
    {
     "day": "2026-12-02",
@@ -195,6 +195,10 @@
    {
     "day": "2026-12-04",
     "amount": 750
+   },
+   {
+    "day": "2026-12-07",
+    "amount": 1500
    }
   ]
  }
