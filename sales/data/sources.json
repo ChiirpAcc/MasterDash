@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v99",
-  "builtAt": "2026-12-08T17:48:01.192Z",
+  "builtAt": "2026-12-08T18:48:23.494Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -38,7 +38,7 @@
  "sources": {
   "month": "2026-12",
   "thisMonth": {
-   "total": 7500,
+   "total": 8437.5,
    "mediums": [
     {
      "medium": "Events",
@@ -47,8 +47,8 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 4000,
-     "deals": 4
+     "credited": 4937.5,
+     "deals": 5
     },
     {
      "medium": "Webinars",
@@ -75,8 +75,8 @@
     {
      "source": "FieldEdge",
      "medium": "Partners and referrals",
-     "credited": 4000,
-     "deals": 4
+     "credited": 4937.5,
+     "deals": 5
     },
     {
      "source": "Webinar - Chris Crew",
@@ -99,7 +99,7 @@
    ]
   },
   "ytd": {
-   "total": 392655.51,
+   "total": 393593.01,
    "mediums": [
     {
      "medium": "Events",
@@ -108,8 +108,8 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 163505.25,
-     "deals": 177
+     "credited": 164442.75,
+     "deals": 178
     },
     {
      "medium": "Webinars",
@@ -154,8 +154,8 @@
     {
      "source": "FieldEdge",
      "medium": "Partners and referrals",
-     "credited": 15550,
-     "deals": 15
+     "credited": 16487.5,
+     "deals": 16
     },
     {
      "source": "LAB",
@@ -199,6 +199,10 @@
    {
     "day": "2026-12-07",
     "amount": 1500
+   },
+   {
+    "day": "2026-12-08",
+    "amount": 937.5
    }
   ]
  }
