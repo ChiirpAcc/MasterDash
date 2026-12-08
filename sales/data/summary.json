@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v99",
-  "builtAt": "2026-12-08T05:47:57.145Z",
+  "builtAt": "2026-12-08T06:48:23.671Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -596,8 +596,8 @@
     "dlcAmount": 2880
    },
    "prev30": {
-    "dealsWon": 21,
-    "bookedMrr": 30150,
+    "dealsWon": 19,
+    "bookedMrr": 25150,
     "dlcPaid": 8,
     "dlcAmount": 96
    }
@@ -611,14 +611,14 @@
    "Upgrade": 13010,
    "Downgrade": 7663.04,
    "Cancellation": 5960,
-   "Pending cancellation": 12753,
-   "Lapsed": 29680
+   "Pending cancellation": 12203,
+   "Lapsed": 30230
   },
   "counts": {
-   "Pending cancellation": 19,
+   "Pending cancellation": 18,
    "Downgrade": 16,
    "Upgrade": 19,
-   "Lapsed": 30,
+   "Lapsed": 31,
    "Cancellation": 8,
    "New": 9,
    "Reactivation": 2
