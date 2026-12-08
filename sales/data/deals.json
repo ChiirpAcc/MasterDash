@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v99",
-  "builtAt": "2026-12-08T19:47:55.031Z",
+  "builtAt": "2026-12-08T20:47:51.883Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7111,6 +7111,27 @@
    "waitWhy": "",
    "expect": null,
    "cash": 937.5,
+   "failDay": ""
+  },
+  {
+   "id": "373056562903",
+   "ae": "Ky Decker",
+   "company": "Ryan F. Murphy Heating & Cooling LLC",
+   "type": "New Business",
+   "close": "2026-12-08",
+   "booked": 1492,
+   "status": "No Stripe link",
+   "creditedMonth": "",
+   "collectedDate": "",
+   "credited": 0,
+   "daysToCollect": "",
+   "waitingDays": null,
+   "billsThisMonth": false,
+   "issue": "No Stripe link in HubSpot",
+   "issueDays": 0,
+   "waitWhy": "",
+   "expect": null,
+   "cash": 0,
    "failDay": ""
   }
  ],
