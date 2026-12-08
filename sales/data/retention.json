@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v99",
-  "builtAt": "2026-12-08T12:49:12.509Z",
+  "builtAt": "2026-12-08T13:48:11.885Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,25 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 736379.04,
-  "dataThrough": "2026-12-06",
+  "current": 739129.04,
+  "dataThrough": "2026-12-08",
   "churned": {
-   "count": 10,
-   "mrr": 8760,
+   "count": 11,
+   "mrr": 9460,
    "rows": [
+    {
+     "company": "Eco Electric and Plumbing",
+     "am": "Zeus Acosta",
+     "kind": "Month-to-month",
+     "kindWhy": "contract term 1 month",
+     "mrr": 700,
+     "requested": "2026-11-17",
+     "ended": "2026-12-07",
+     "unexpected": false,
+     "customers": [
+      "cus_Ob0w1SLIczkxM5"
+     ]
+    },
     {
      "company": "Georgia Air",
      "am": "Zeus Acosta",
@@ -182,8 +195,8 @@
    "mrr": 1310
   },
   "endingThisMonth": {
-   "count": 22,
-   "mrr": 19642,
+   "count": 21,
+   "mrr": 19142,
    "rows": [
     {
      "company": "Home Comfort Services",
@@ -200,15 +213,6 @@
      "kind": "Early cancellation",
      "kindWhy": "12-month term from 2025-04-08, ends 2026-12-07 mid-term",
      "mrr": 1750,
-     "requested": "2026-11-17",
-     "endsAt": "2026-12-07"
-    },
-    {
-     "company": "Eco Electric and Plumbing",
-     "am": "Zeus Acosta",
-     "kind": "Month-to-month",
-     "kindWhy": "contract term 1 month",
-     "mrr": 700,
      "requested": "2026-11-17",
      "endsAt": "2026-12-07"
     },
@@ -375,13 +379,13 @@
      "endsAt": "2026-12-27"
     },
     {
-     "company": "Handyman Heroes HH Plumbing & Electric",
+     "company": "Air Dynamics Heating & Cooling",
      "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 650,
-     "requested": "2026-11-25",
-     "endsAt": "2026-12-28"
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-08-05, ends 2026-12-30 mid-term",
+     "mrr": 850,
+     "requested": "2026-12-07",
+     "endsAt": "2026-12-30"
     }
    ]
   },
@@ -389,11 +393,11 @@
    "count": 11,
    "mrr": 10947
   },
-  "lostSoFar": 8760,
-  "lostSigma": 5399,
-  "retainedSoFar": 0.988,
+  "lostSoFar": 9460,
+  "lostSigma": 6099,
+  "retainedSoFar": 0.987,
   "retainedIfAllEnd": 0.961,
-  "eomMrr": 716737.04,
+  "eomMrr": 719987.04,
   "trailing": [
    {
     "month": "2026-10",
