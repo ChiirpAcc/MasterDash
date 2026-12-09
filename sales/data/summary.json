@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v99",
-  "builtAt": "2026-12-09T12:47:57.849Z",
+  "builtAt": "2026-12-09T13:48:31.624Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -497,16 +497,16 @@
   "start": "2026-12-02",
   "end": "2026-12-08",
   "metrics": {
-   "newMrr": 7750,
+   "newMrr": 10176.5,
    "reactivated": 0,
-   "churned": 7360,
-   "net": 390,
-   "newLogos": 6,
-   "churnedAccounts": 9,
-   "atRisk": 9907,
-   "pending": 26789,
-   "stale": 25519.5,
-   "active": 739129.04,
+   "churned": 9660,
+   "net": 516.5,
+   "newLogos": 8,
+   "churnedAccounts": 11,
+   "atRisk": 12057,
+   "pending": 26437,
+   "stale": 23769.5,
+   "active": 740936.74,
    "reactivations": 0
   },
   "prev": {
@@ -526,14 +526,14 @@
    "d7": {
     "from": "2026-12-02",
     "to": "2026-12-08",
-    "newMrr": 7750,
-    "newLogos": 6,
+    "newMrr": 10176.5,
+    "newLogos": 8,
     "reactivated": 0,
     "reactivations": 0,
-    "churned": 7360,
-    "churnedAccounts": 9,
-    "net": 390,
-    "atRisk": 9907
+    "churned": 9660,
+    "churnedAccounts": 11,
+    "net": 516.5,
+    "atRisk": 12057
    },
    "through": "2026-12-08",
    "p7": {
@@ -551,14 +551,14 @@
    "d30": {
     "from": "2026-11-09",
     "to": "2026-12-08",
-    "newMrr": 41544,
-    "newLogos": 37,
+    "newMrr": 43970.5,
+    "newLogos": 39,
     "reactivated": 0,
     "reactivations": 0,
-    "churned": 46132,
-    "churnedAccounts": 49,
-    "net": -4588,
-    "atRisk": 43550.5
+    "churned": 48432,
+    "churnedAccounts": 51,
+    "net": -4461.5,
+    "atRisk": 45700.5
    },
    "p30": {
     "from": "2026-10-10",
@@ -610,16 +610,16 @@
    "Reactivation": 2650,
    "Upgrade": 13010,
    "Downgrade": 7663.04,
-   "Cancellation": 6660,
+   "Cancellation": 7210,
    "Pending cancellation": 13203,
-   "Lapsed": 29530
+   "Lapsed": 28980
   },
   "counts": {
    "Pending cancellation": 19,
    "Downgrade": 16,
    "Upgrade": 19,
-   "Lapsed": 30,
-   "Cancellation": 9,
+   "Lapsed": 29,
+   "Cancellation": 10,
    "New": 11,
    "Reactivation": 2
   }

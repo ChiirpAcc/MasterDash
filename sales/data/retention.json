@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v99",
-  "builtAt": "2026-12-09T12:47:57.849Z",
+  "builtAt": "2026-12-09T13:48:31.624Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,38 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 739129.04,
+  "current": 740936.74,
   "dataThrough": "2026-12-08",
   "churned": {
-   "count": 11,
-   "mrr": 9460,
+   "count": 13,
+   "mrr": 11760,
    "rows": [
+    {
+     "company": "Home Comfort Services",
+     "am": "Zeus Acosta",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 550,
+     "requested": "2026-12-02",
+     "ended": "2026-12-08",
+     "unexpected": false,
+     "customers": [
+      "cus_M1ShcBsEXiTUfS"
+     ]
+    },
+    {
+     "company": "Premier Heating and Air",
+     "am": "Josh Smart",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-04-08, ends 2026-12-08 mid-term",
+     "mrr": 1750,
+     "requested": "2026-11-17",
+     "ended": "2026-12-08",
+     "unexpected": false,
+     "customers": [
+      "cus_S5w5iVfSkovo6u"
+     ]
+    },
     {
      "company": "Eco Electric and Plumbing",
      "am": "Zeus Acosta",
@@ -195,27 +221,9 @@
    "mrr": 1310
   },
   "endingThisMonth": {
-   "count": 21,
-   "mrr": 19142,
+   "count": 19,
+   "mrr": 16842,
    "rows": [
-    {
-     "company": "Home Comfort Services",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 550,
-     "requested": "2026-12-02",
-     "endsAt": "2026-12-07"
-    },
-    {
-     "company": "Premier Heating and Air",
-     "am": "Josh Smart",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2025-04-08, ends 2026-12-07 mid-term",
-     "mrr": 1750,
-     "requested": "2026-11-17",
-     "endsAt": "2026-12-07"
-    },
     {
      "company": "Home Design and Repair",
      "am": "Zeus Acosta",
@@ -390,14 +398,14 @@
    ]
   },
   "endingLater": {
-   "count": 11,
-   "mrr": 10947
+   "count": 13,
+   "mrr": 12895
   },
-  "lostSoFar": 9460,
+  "lostSoFar": 11760,
   "lostSigma": 6099,
-  "retainedSoFar": 0.987,
+  "retainedSoFar": 0.984,
   "retainedIfAllEnd": 0.961,
-  "eomMrr": 719987.04,
+  "eomMrr": 724094.74,
   "trailing": [
    {
     "month": "2026-10",
