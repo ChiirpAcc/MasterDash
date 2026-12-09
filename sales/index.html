@@ -347,6 +347,10 @@
   .lane.cashed { background: rgba(127,209,163,.14); border-left-color: var(--good); box-shadow: inset 0 0 0 1px rgba(127,209,163,.6); transition: background .4s; }
   .lane.cashed .amt { color: var(--good); }
 
+  /* ---------- slide timer: a thin bar that fills over the time the current slide (or sales rep) stays up */
+  .slidebar { position: fixed; left: 0; right: 0; bottom: var(--tickh); height: calc(var(--u) * .32); background: rgba(255,255,255,.07); z-index: 6; pointer-events: none; }
+  .slidebar i { display: block; height: 100%; width: 0; background: var(--deal); opacity: .9; transition: width 1s linear; }
+  .slidebar i.snap { transition: none; }
   /* ---------- 7-day banner (both screens) */
   @keyframes tick { from{transform:translateX(0)} to{transform:translateX(-50%)} }
   .ticker { position: fixed; left: 0; right: 0; bottom: 0; height: var(--tickh); background: var(--raised); border-top: 1px solid var(--rule);
@@ -445,6 +449,7 @@
 </div>
 
 <div class="party" id="party" aria-live="polite"><div class="gflash"></div><div class="gring"></div><div class="gring r2"></div><div class="gring r3"></div><canvas id="confetti"></canvas><div class="pcard" id="pcard"></div></div>
+<div class="slidebar" id="slidebar" aria-hidden="true"><i id="slidefill"></i></div>
 <div class="ticker" id="ticker" aria-label="Deals sold in the last 7 days"><div class="track" id="tickTrack"></div></div>
 
 <script>
@@ -599,23 +604,13 @@
 
   // ======================================================= spotlight: one rep at a time, 20 seconds each
   var spot = { order: [], data: {}, idx: 0, current: null, mk: '', dwell: 20, elapsed: 0 };
-  // The rotation survives a page reload (a new page version, the nightly reload, a TV restart). Before, every
-  // reload started over at the top rep, and with long scrolling lists the third rep's turn came ~6 minutes in,
-  // so after a reload or two Colton (3rd) never got a turn. Saved in this browser only; older than 30 minutes = start over.
-  var SPOT_KEY = 'skSpot:v1';
-  function spotSaved() {
-    try { var v = JSON.parse(localStorage.getItem(SPOT_KEY) || 'null'); return v && Date.now() - v.at < 30 * 60000 ? v : null; } catch (e) { return null; }
-  }
-  function spotSave() {
-    try { if (spot.current) localStorage.setItem(SPOT_KEY, JSON.stringify({ ae: spot.current, elapsed: spot.elapsed, at: Date.now() })); } catch (e) {}
-  }
+  // Every time the sales screen comes round it starts at the first rep and shows every rep in turn
+  // (see the slide clock below), so no rep is ever skipped and nothing needs remembering across reloads.
+  function spotStart() { spot.idx = -1; spot.current = null; spot.elapsed = 0; if (spot.order.length) renderSpot(true); }
   function renderSpot(advance) {
     if (!spot.order.length) { $('spothead').replaceChildren(el('h2', 'wide', 'No deals yet')); return; }
     if (advance) spot.idx = (spot.idx + 1) % spot.order.length;
-    else if (spot.current === null) {                     // page just loaded: pick up the rotation where it left off
-      var sv = spotSaved(), at = sv ? spot.order.indexOf(sv.ae) : -1;
-      spot.idx = at > -1 ? at : 0; spot.elapsed = at > -1 ? (sv.elapsed || 0) : 0;
-    }
+    else if (spot.current === null) { spot.idx = 0; spot.elapsed = 0; }   // page just loaded: start at the first rep
     else { var keep = spot.order.indexOf(spot.current); spot.idx = keep > -1 ? keep : 0; }   // a data refresh keeps the same rep
     var ae = spot.order[spot.idx], S2 = spot.data[ae], r = S2.rep, x = r.thisMonth, pd = r.pending || {};
     var changing = spot.current !== null && spot.current !== ae; spot.current = ae;
@@ -658,7 +653,6 @@
       var longest = Math.max.apply(null, passes);
       spot.dwell = longest > 0 ? longest : Math.min(20, 8 + 2 * most);
       if (fresh) spot.elapsed = 0;
-      spotSave();
       // dots and the race highlight
       var dots = $('spotdots'); dots.replaceChildren(); spot.order.forEach(function (n, i) { dots.appendChild(el('i', i === spot.idx ? 'on' : '')); });
       [].forEach.call(document.querySelectorAll('#reps .lane'), function (l) { l.classList.toggle('on', l.dataset.ae === ae); });
@@ -667,19 +661,6 @@
     if (changing) { inn.classList.add('out'); setTimeout(function () { draw(); inn.classList.remove('out'); }, 450); }
     else draw();
   }
-  // Advance only while the sales screen is on. It was ticking while the other screens showed: with 3 reps
-  // at 20 s each (60 s) and the sales screen on 40 s of every 120 s, the same two reps always showed and the
-  // third (Colton) never did.
-  // The clock only runs while the sales screen is up; the lists pause with it, so a rep picks up where it
-  // left off when the screen comes back, and every rep gets its turn.
-  setInterval(function () {
-    var on = showing === 1, cols = $('spotcols');
-    if (cols) cols.classList.toggle('paused', !on);
-    if (!on) return;
-    spot.elapsed += 1;
-    if (spot.order.length > 1 && spot.elapsed >= spot.dwell) renderSpot(true); else if (spot.elapsed % 5 === 0) spotSave();
-  }, 1000);
-
   // ======================================================= last refreshed clock (Mountain time: MST, MDT in summer)
   var builtAt = null;
   function tickClock() {
@@ -975,10 +956,42 @@
       inc.style.transition = ''; inc.style.clipPath = '';
     }, WIPE_MS + 60);
   }
-  setInterval(function () {
+  // ---- slide clock (one tick a second)
+  // The other screens stay up 40 s each. The sales screen stays up until EVERY rep has had a full turn
+  // (each rep stays until their lists scroll through once), always starting from the first rep, and only
+  // then moves on. Before, the screens switched every 40 s no matter what, so a visit to the sales screen
+  // often showed only one rep. The lists only scroll while the sales screen is up.
+  // The bar along the bottom fills over the time the current slide (or, on the sales screen, the current rep) stays up.
+  var SCREEN_SECS = 40, screenElapsed = 0, barLast = 0;
+  function nextScreen() {
     var order = [1].concat(screen3 ? [3] : []).concat(screen2 ? [2] : []);
-    var i = order.indexOf(showing); showScreen(order[(i + 1) % order.length]);
-  }, 40000);
+    var i = order.indexOf(showing), n = order[(i + 1) % order.length];
+    if (n === showing) return false;
+    screenElapsed = 0;
+    if (n === 1) spotStart();
+    showScreen(n);
+    return true;
+  }
+  function drawSlideBar() {
+    var f = $('slidefill'); if (!f) return;
+    var p = showing === 1 ? spot.elapsed / Math.max(1, spot.dwell) : screenElapsed / SCREEN_SECS;
+    p = Math.max(0, Math.min(1, p));
+    f.classList.toggle('snap', p < barLast); f.style.width = (p * 100).toFixed(2) + '%'; barLast = p;
+  }
+  setInterval(function () {
+    var on = showing === 1, cols = $('spotcols');
+    if (cols) cols.classList.toggle('paused', !on);
+    if (on) {
+      spot.elapsed += 1;
+      if (spot.elapsed >= spot.dwell) {
+        var lastRep = spot.idx >= spot.order.length - 1;
+        if (lastRep && nextScreen()) { /* every rep has had a turn: on to the next screen */ }
+        else if (spot.order.length > 1) { spot.elapsed = 0; renderSpot(true); }
+        else spot.elapsed = 0;                                   // one rep and no other screens: just restart the bar
+      }
+    } else if (++screenElapsed >= SCREEN_SECS) nextScreen();
+    drawSlideBar();
+  }, 1000);
 
   // ======================================================= new sale celebration
   // A deal that shows up in deals.json for the first time (won in HubSpot, closed in the last 3 days)
