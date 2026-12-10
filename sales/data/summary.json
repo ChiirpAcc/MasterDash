@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-10T12:47:48.818Z",
+  "builtAt": "2026-12-10T13:48:13.520Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -494,63 +494,63 @@
   }
  ],
  "week": {
-  "start": "2026-12-02",
-  "end": "2026-12-08",
+  "start": "2026-12-03",
+  "end": "2026-12-09",
   "metrics": {
-   "newMrr": 10176.5,
+   "newMrr": 4676.5,
    "reactivated": 0,
    "churned": 9660,
-   "net": 516.5,
-   "newLogos": 8,
+   "net": -4983.5,
+   "newLogos": 4,
    "churnedAccounts": 11,
-   "atRisk": 12057,
+   "atRisk": 3349,
    "pending": 26437,
    "stale": 23769.5,
-   "active": 740936.74,
+   "active": 739436.74,
    "reactivations": 0
   },
   "prev": {
-   "newMrr": 12744,
+   "newMrr": 15994,
    "reactivated": 0,
-   "churned": 12759,
-   "net": -15,
-   "newLogos": 12,
-   "churnedAccounts": 11,
-   "atRisk": 13632.5,
-   "pending": 29671,
-   "stale": 30969.5,
-   "active": 736076.04,
+   "churned": 11959,
+   "net": 4035,
+   "newLogos": 14,
+   "churnedAccounts": 10,
+   "atRisk": 19410.5,
+   "pending": 31509,
+   "stale": 25769.5,
+   "active": 740489.04,
    "reactivations": 0
   },
   "rolling": {
    "d7": {
-    "from": "2026-12-02",
-    "to": "2026-12-08",
-    "newMrr": 10176.5,
-    "newLogos": 8,
+    "from": "2026-12-03",
+    "to": "2026-12-09",
+    "newMrr": 4676.5,
+    "newLogos": 4,
     "reactivated": 0,
     "reactivations": 0,
     "churned": 9660,
     "churnedAccounts": 11,
-    "net": 516.5,
-    "atRisk": 12057
+    "net": -4983.5,
+    "atRisk": 3349
    },
-   "through": "2026-12-08",
+   "through": "2026-12-09",
    "p7": {
-    "from": "2026-11-25",
-    "to": "2026-12-01",
-    "newMrr": 12744,
-    "newLogos": 12,
+    "from": "2026-11-26",
+    "to": "2026-12-02",
+    "newMrr": 15994,
+    "newLogos": 14,
     "reactivated": 0,
     "reactivations": 0,
-    "churned": 12759,
-    "churnedAccounts": 11,
-    "net": -15,
-    "atRisk": 13632.5
+    "churned": 11959,
+    "churnedAccounts": 10,
+    "net": 4035,
+    "atRisk": 19410.5
    },
    "d30": {
-    "from": "2026-11-09",
-    "to": "2026-12-08",
+    "from": "2026-11-10",
+    "to": "2026-12-09",
     "newMrr": 43970.5,
     "newLogos": 39,
     "reactivated": 0,
@@ -558,11 +558,11 @@
     "churned": 48432,
     "churnedAccounts": 51,
     "net": -4461.5,
-    "atRisk": 45700.5
+    "atRisk": 43670.5
    },
    "p30": {
-    "from": "2026-10-10",
-    "to": "2026-11-08",
+    "from": "2026-10-11",
+    "to": "2026-11-09",
     "newMrr": 17312,
     "newLogos": 12,
     "reactivated": 0,
@@ -570,7 +570,7 @@
     "churned": 39740.68,
     "churnedAccounts": 38,
     "net": -22428.68,
-    "atRisk": 48893.5
+    "atRisk": 45167.5
    }
   },
   "sales": {

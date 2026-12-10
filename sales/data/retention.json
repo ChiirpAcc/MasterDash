@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-10T12:47:48.818Z",
+  "builtAt": "2026-12-10T13:48:13.520Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,8 +39,8 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 740936.74,
-  "dataThrough": "2026-12-08",
+  "current": 739436.74,
+  "dataThrough": "2026-12-09",
   "churned": {
    "count": 13,
    "mrr": 11760,
@@ -221,8 +221,8 @@
    "mrr": 1310
   },
   "endingThisMonth": {
-   "count": 19,
-   "mrr": 16842,
+   "count": 21,
+   "mrr": 19342,
    "rows": [
     {
      "company": "Home Design and Repair",
@@ -286,6 +286,24 @@
      "mrr": 850,
      "requested": "2026-11-19",
      "endsAt": "2026-12-16"
+    },
+    {
+     "company": "OK HVAC",
+     "am": "Adonis Cermeno",
+     "kind": "Month-to-month",
+     "kindWhy": "contract term 1 month",
+     "mrr": 1500,
+     "requested": "2026-12-09",
+     "endsAt": "2026-12-17"
+    },
+    {
+     "company": "shwash",
+     "am": "Adonis Cermeno",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 1000,
+     "requested": "2026-12-09",
+     "endsAt": "2026-12-17"
     },
     {
      "company": "Pioneer Heating, Cooling, Electrical, and Plumbing (Knoxville)",
@@ -404,8 +422,8 @@
   "lostSoFar": 11760,
   "lostSigma": 6099,
   "retainedSoFar": 0.984,
-  "retainedIfAllEnd": 0.961,
-  "eomMrr": 724094.74,
+  "retainedIfAllEnd": 0.958,
+  "eomMrr": 720094.74,
   "trailing": [
    {
     "month": "2026-10",
