@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-10T20:48:20.217Z",
+  "builtAt": "2026-12-10T21:48:04.981Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7172,7 +7172,7 @@
    "issue": "",
    "issueDays": null,
    "waitWhy": "Stripe charge before month end",
-   "expect": null,
+   "expect": 355,
    "cash": 0,
    "failDay": ""
   },
