@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-10T21:48:04.981Z",
+  "builtAt": "2026-12-10T22:48:23.993Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -38,7 +38,7 @@
  "sources": {
   "month": "2026-12",
   "thisMonth": {
-   "total": 11429.5,
+   "total": 14679.5,
    "mediums": [
     {
      "medium": "Events",
@@ -47,8 +47,8 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 6429.5,
-     "deals": 6
+     "credited": 9679.5,
+     "deals": 8
     },
     {
      "medium": "Webinars",
@@ -75,8 +75,14 @@
     {
      "source": "FieldEdge",
      "medium": "Partners and referrals",
-     "credited": 6429.5,
-     "deals": 6
+     "credited": 7429.5,
+     "deals": 7
+    },
+    {
+     "source": "Leap Marketing",
+     "medium": "Partners and referrals",
+     "credited": 2250,
+     "deals": 1
     },
     {
      "source": "Webinar - Chris Crew",
@@ -105,7 +111,7 @@
    ]
   },
   "ytd": {
-   "total": 396585.01,
+   "total": 399835.01,
    "mediums": [
     {
      "medium": "Events",
@@ -114,8 +120,8 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 165934.75,
-     "deals": 179
+     "credited": 169184.75,
+     "deals": 181
     },
     {
      "medium": "Webinars",
@@ -160,8 +166,8 @@
     {
      "source": "FieldEdge",
      "medium": "Partners and referrals",
-     "credited": 17979.5,
-     "deals": 17
+     "credited": 18979.5,
+     "deals": 18
     },
     {
      "source": "LAB",
@@ -208,7 +214,7 @@
    },
    {
     "day": "2026-12-10",
-    "amount": 1500
+    "amount": 4750
    }
   ]
  }
