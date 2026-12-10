@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-10T03:52:21.835Z",
+  "builtAt": "2026-12-10T04:47:55.902Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7135,5 +7135,45 @@
    "failDay": ""
   }
  ],
- "failedFirst": []
+ "failedFirst": [
+  {
+   "ae": "Ky Decker",
+   "company": "Vanguard Plumbing Solutions",
+   "type": "Expansion",
+   "booked": 650,
+   "close": "2026-08-06",
+   "kind": "declined",
+   "failDay": "2026-11-12",
+   "lastFail": "2026-12-08",
+   "tries": 8,
+   "amount": 1412,
+   "reason": "insufficient funds"
+  },
+  {
+   "ae": "Ky Decker",
+   "company": "Gianni Electrical Service",
+   "type": "Expansion",
+   "booked": 1600,
+   "close": "2026-09-25",
+   "kind": "declined",
+   "failDay": "2026-12-02",
+   "lastFail": "2026-12-07",
+   "tries": 3,
+   "amount": 2512,
+   "reason": "pickup card"
+  },
+  {
+   "ae": "colton lingmann",
+   "company": "Nashville Seamless Gutters LLC ",
+   "type": "New Business",
+   "booked": 562.5,
+   "close": "2026-05-28",
+   "kind": "declined",
+   "failDay": "2026-11-28",
+   "lastFail": "2026-11-28",
+   "tries": 1,
+   "amount": 629.34,
+   "reason": "invalid account"
+  }
+ ]
 }
