@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-10T19:47:57.639Z",
+  "builtAt": "2026-12-10T20:48:20.217Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -38,7 +38,7 @@
  "sources": {
   "month": "2026-12",
   "thisMonth": {
-   "total": 9929.5,
+   "total": 11429.5,
    "mediums": [
     {
      "medium": "Events",
@@ -57,8 +57,8 @@
     },
     {
      "medium": "Digital",
-     "credited": 2000,
-     "deals": 2
+     "credited": 3500,
+     "deals": 3
     },
     {
      "medium": "Account Manager",
@@ -85,6 +85,12 @@
      "deals": 1
     },
     {
+     "source": "Direct Traffic",
+     "medium": "Digital",
+     "credited": 1500,
+     "deals": 1
+    },
+    {
      "source": "Web Search",
      "medium": "Digital",
      "credited": 1250,
@@ -99,7 +105,7 @@
    ]
   },
   "ytd": {
-   "total": 395085.01,
+   "total": 396585.01,
    "mediums": [
     {
      "medium": "Events",
@@ -118,8 +124,8 @@
     },
     {
      "medium": "Digital",
-     "credited": 121764.33,
-     "deals": 118
+     "credited": 123264.33,
+     "deals": 119
     },
     {
      "medium": "Account Manager",
@@ -199,6 +205,10 @@
    {
     "day": "2026-12-08",
     "amount": 3929.5
+   },
+   {
+    "day": "2026-12-10",
+    "amount": 1500
    }
   ]
  }
