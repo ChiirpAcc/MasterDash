@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-10T06:48:10.341Z",
+  "builtAt": "2026-12-10T07:47:51.635Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -574,32 +574,32 @@
    }
   },
   "sales": {
-   "from": "2026-12-03",
-   "to": "2026-12-09",
+   "from": "2026-12-04",
+   "to": "2026-12-10",
    "now": {
     "dealsWon": 4,
     "bookedMrr": 5242,
-    "dlcPaid": 51,
-    "dlcAmount": 624
+    "dlcPaid": 43,
+    "dlcAmount": 528
    },
    "prev": {
     "dealsWon": 10,
     "bookedMrr": 12100,
-    "dlcPaid": 67,
-    "dlcAmount": 816
+    "dlcPaid": 69,
+    "dlcAmount": 840
    },
-   "from30": "2026-11-10",
+   "from30": "2026-11-11",
    "now30": {
     "dealsWon": 38,
     "bookedMrr": 46842,
-    "dlcPaid": 250,
-    "dlcAmount": 3024
+    "dlcPaid": 249,
+    "dlcAmount": 3012
    },
    "prev30": {
     "dealsWon": 21,
     "bookedMrr": 28566.65,
-    "dlcPaid": 10,
-    "dlcAmount": 120
+    "dlcPaid": 11,
+    "dlcAmount": 132
    }
   }
  },
