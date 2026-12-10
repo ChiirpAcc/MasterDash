@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-10T17:47:56.069Z",
+  "builtAt": "2026-12-10T18:48:01.071Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7132,6 +7132,27 @@
    "waitWhy": "",
    "expect": null,
    "cash": 1492,
+   "failDay": ""
+  },
+  {
+   "id": "379999990493",
+   "ae": "Ky Decker",
+   "company": "Stay Cool Heating, Cooling & Plumbing",
+   "type": "New Business",
+   "close": "2026-12-10",
+   "booked": 1500,
+   "status": "No Stripe link",
+   "creditedMonth": "",
+   "collectedDate": "",
+   "credited": 0,
+   "daysToCollect": "",
+   "waitingDays": null,
+   "billsThisMonth": false,
+   "issue": "No Stripe link in HubSpot",
+   "issueDays": 0,
+   "waitWhy": "",
+   "expect": null,
+   "cash": 0,
    "failDay": ""
   }
  ],
