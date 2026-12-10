@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-10T16:48:01.666Z",
+  "builtAt": "2026-12-10T17:47:56.069Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -594,11 +594,11 @@
    "won": 0,
    "booked": 0,
    "collectedDeals": 0,
-   "credited": 972,
+   "credited": 984,
    "newCredited": 0,
    "expCredited": 0,
-   "dlcCredited": 972,
-   "dlcCount": 80
+   "dlcCredited": 984,
+   "dlcCount": 81
   },
   {
    "ae": "Ky Decker",
