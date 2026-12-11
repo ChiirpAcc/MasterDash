@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-11T12:47:50.050Z",
+  "builtAt": "2026-12-11T13:48:44.892Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,8 +39,8 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 739436.74,
-  "dataThrough": "2026-12-09",
+  "current": 742886.74,
+  "dataThrough": "2026-12-11",
   "churned": {
    "count": 13,
    "mrr": 11760,
@@ -221,8 +221,8 @@
    "mrr": 1310
   },
   "endingThisMonth": {
-   "count": 21,
-   "mrr": 19342,
+   "count": 23,
+   "mrr": 21187,
    "rows": [
     {
      "company": "Home Design and Repair",
@@ -255,9 +255,9 @@
      "company": "Austin Meek",
      "am": "Adonis Cermeno",
      "kind": "Opt-out",
-     "kindWhy": "asked 2026-10-08, within the 12-month opt-out from 2026-05-08",
+     "kindWhy": "asked 2026-11-17, within the 12-month opt-out from 2026-05-08",
      "mrr": 500,
-     "requested": "2026-10-08",
+     "requested": "2026-11-17",
      "endsAt": "2026-12-12"
     },
     {
@@ -277,6 +277,15 @@
      "mrr": 765,
      "requested": "2026-10-29",
      "endsAt": "2026-12-13"
+    },
+    {
+     "company": "Safe Electric LLC",
+     "am": "Luciana Flores",
+     "kind": "Opt-out",
+     "kindWhy": "asked 2026-12-10, within the 3-month opt-out from 2026-12-10",
+     "mrr": 945,
+     "requested": "2026-12-10",
+     "endsAt": "2026-12-15"
     },
     {
      "company": "ProSeal Asphalt Maintenance Inc.",
@@ -322,6 +331,15 @@
      "mrr": 1999,
      "requested": "2026-10-27",
      "endsAt": "2026-12-18"
+    },
+    {
+     "company": "Resicon Heating and Air, Plumbing & Electrical",
+     "am": "Adonis Cermeno",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-02-19, ends 2026-12-19 mid-term",
+     "mrr": 900,
+     "requested": "2026-12-10",
+     "endsAt": "2026-12-19"
     },
     {
      "company": "Captain Cool Cooling & Heating",
@@ -416,14 +434,14 @@
    ]
   },
   "endingLater": {
-   "count": 13,
-   "mrr": 12895
+   "count": 15,
+   "mrr": 14294
   },
   "lostSoFar": 11760,
   "lostSigma": 6099,
   "retainedSoFar": 0.984,
-  "retainedIfAllEnd": 0.958,
-  "eomMrr": 720094.74,
+  "retainedIfAllEnd": 0.955,
+  "eomMrr": 721699.74,
   "trailing": [
    {
     "month": "2026-10",
