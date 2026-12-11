@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-11T22:48:43.126Z",
+  "builtAt": "2026-12-11T23:47:53.440Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -43,9 +43,9 @@
    "dlcCount": 103,
    "expCredited": 0,
    "dealsCollected": 12,
-   "dealsWon": 12,
+   "dealsWon": 13,
    "inPeriodCredited": 11179.5,
-   "booked": 13447,
+   "booked": 14047,
    "avgDaysToCollect": 2
   },
   "lastMonth": {
@@ -67,9 +67,9 @@
    "dlcCount": 283,
    "expCredited": 8654.96,
    "dealsCollected": 72,
-   "dealsWon": 67,
+   "dealsWon": 68,
    "inPeriodCredited": 68234.98,
-   "booked": 87563.65,
+   "booked": 88163.65,
    "avgDaysToCollect": 16
   },
   "ytd": {
@@ -79,9 +79,9 @@
    "dlcCount": 283,
    "expCredited": 20197.46,
    "dealsCollected": 402,
-   "dealsWon": 462,
+   "dealsWon": 463,
    "inPeriodCredited": 399835.01,
-   "booked": 562181.94,
+   "booked": 562781.94,
    "avgDaysToCollect": 8
   },
   "pending": {
@@ -173,9 +173,9 @@
     "dlcCount": 0,
     "expCredited": 0,
     "dealsCollected": 3,
-    "dealsWon": 4,
+    "dealsWon": 5,
     "inPeriodCredited": 3492,
-    "booked": 4092,
+    "booked": 4692,
     "avgDaysToCollect": 0
    },
    "lastMonth": {
@@ -197,9 +197,9 @@
     "dlcCount": 0,
     "expCredited": 3955,
     "dealsCollected": 29,
-    "dealsWon": 25,
+    "dealsWon": 26,
     "inPeriodCredited": 27422,
-    "booked": 35892,
+    "booked": 36492,
     "avgDaysToCollect": 26
    },
    "ytd": {
@@ -209,9 +209,9 @@
     "dlcCount": 0,
     "expCredited": 3955,
     "dealsCollected": 108,
-    "dealsWon": 129,
+    "dealsWon": 130,
     "inPeriodCredited": 128011.82,
-    "booked": 176661.04,
+    "booked": 177261.04,
     "avgDaysToCollect": 13
    },
    "pending": {
@@ -577,8 +577,8 @@
    "from": "2026-12-05",
    "to": "2026-12-11",
    "now": {
-    "dealsWon": 6,
-    "bookedMrr": 7097,
+    "dealsWon": 7,
+    "bookedMrr": 7697,
     "dlcPaid": 58,
     "dlcAmount": 708
    },
@@ -590,8 +590,8 @@
    },
    "from30": "2026-11-12",
    "now30": {
-    "dealsWon": 41,
-    "bookedMrr": 49697,
+    "dealsWon": 42,
+    "bookedMrr": 50297,
     "dlcPaid": 272,
     "dlcAmount": 3288
    },
