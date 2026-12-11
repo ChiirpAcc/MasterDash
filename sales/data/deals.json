@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-11T20:48:03.695Z",
+  "builtAt": "2026-12-11T21:47:56.154Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7201,6 +7201,19 @@
  "failedFirst": [
   {
    "ae": "Ky Decker",
+   "company": "Gianni Electrical Service",
+   "type": "Expansion",
+   "booked": 1600,
+   "close": "2026-09-25",
+   "kind": "declined",
+   "failDay": "2026-12-02",
+   "lastFail": "2026-12-11",
+   "tries": 4,
+   "amount": 2512,
+   "reason": "insufficient funds"
+  },
+  {
+   "ae": "Ky Decker",
    "company": "Vanguard Plumbing Solutions",
    "type": "Expansion",
    "booked": 650,
@@ -7211,19 +7224,6 @@
    "tries": 9,
    "amount": 1412,
    "reason": "insufficient funds"
-  },
-  {
-   "ae": "Ky Decker",
-   "company": "Gianni Electrical Service",
-   "type": "Expansion",
-   "booked": 1600,
-   "close": "2026-09-25",
-   "kind": "declined",
-   "failDay": "2026-12-02",
-   "lastFail": "2026-12-07",
-   "tries": 3,
-   "amount": 2512,
-   "reason": "pickup card"
   },
   {
    "ae": "colton lingmann",
