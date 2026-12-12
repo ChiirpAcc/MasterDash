@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-11T23:47:53.440Z",
+  "builtAt": "2026-12-12T00:48:01.646Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -38,7 +38,7 @@
  "sources": {
   "month": "2026-12",
   "thisMonth": {
-   "total": 14679.5,
+   "total": 15279.5,
    "mediums": [
     {
      "medium": "Events",
@@ -47,8 +47,8 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 9679.5,
-     "deals": 8
+     "credited": 10279.5,
+     "deals": 9
     },
     {
      "medium": "Webinars",
@@ -75,8 +75,8 @@
     {
      "source": "FieldEdge",
      "medium": "Partners and referrals",
-     "credited": 7429.5,
-     "deals": 7
+     "credited": 8029.5,
+     "deals": 8
     },
     {
      "source": "Leap Marketing",
@@ -111,7 +111,7 @@
    ]
   },
   "ytd": {
-   "total": 399835.01,
+   "total": 400435.01,
    "mediums": [
     {
      "medium": "Events",
@@ -120,8 +120,8 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 169184.75,
-     "deals": 181
+     "credited": 169784.75,
+     "deals": 182
     },
     {
      "medium": "Webinars",
@@ -166,8 +166,8 @@
     {
      "source": "FieldEdge",
      "medium": "Partners and referrals",
-     "credited": 18979.5,
-     "deals": 18
+     "credited": 19579.5,
+     "deals": 19
     },
     {
      "source": "LAB",
@@ -215,6 +215,10 @@
    {
     "day": "2026-12-10",
     "amount": 4750
+   },
+   {
+    "day": "2026-12-11",
+    "amount": 600
    }
   ]
  }
