@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-12T00:48:01.646Z",
+  "builtAt": "2026-12-12T01:47:52.690Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7229,7 +7229,7 @@
    "kind": "declined",
    "failDay": "2026-12-02",
    "lastFail": "2026-12-11",
-   "tries": 4,
+   "tries": 5,
    "amount": 2512,
    "reason": "insufficient funds"
   },
