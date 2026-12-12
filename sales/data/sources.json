@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-12T12:47:55.337Z",
+  "builtAt": "2026-12-12T13:49:46.883Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -38,12 +38,12 @@
  "sources": {
   "month": "2026-12",
   "thisMonth": {
-   "total": 15279.5,
+   "total": 18079.5,
    "mediums": [
     {
      "medium": "Events",
-     "credited": 0,
-     "deals": 0
+     "credited": 1000,
+     "deals": 1
     },
     {
      "medium": "Partners and referrals",
@@ -57,8 +57,8 @@
     },
     {
      "medium": "Digital",
-     "credited": 3500,
-     "deals": 3
+     "credited": 5300,
+     "deals": 4
     },
     {
      "medium": "Account Manager",
@@ -77,6 +77,12 @@
      "medium": "Partners and referrals",
      "credited": 8029.5,
      "deals": 8
+    },
+    {
+     "source": "Website",
+     "medium": "Digital",
+     "credited": 2550,
+     "deals": 2
     },
     {
      "source": "Leap Marketing",
@@ -103,40 +109,40 @@
      "deals": 1
     },
     {
-     "source": "Website",
-     "medium": "Digital",
-     "credited": 750,
+     "source": "Events/Trade Shows",
+     "medium": "Events",
+     "credited": 1000,
      "deals": 1
     }
    ]
   },
   "ytd": {
-   "total": 400435.01,
+   "total": 355232.44,
    "mediums": [
     {
      "medium": "Events",
-     "credited": 98219.32,
-     "deals": 89
+     "credited": 91491.71,
+     "deals": 85
     },
     {
      "medium": "Partners and referrals",
-     "credited": 169784.75,
-     "deals": 182
+     "credited": 154051.75,
+     "deals": 170
     },
     {
      "medium": "Webinars",
-     "credited": 6500,
-     "deals": 7
+     "credited": 4700,
+     "deals": 5
     },
     {
      "medium": "Digital",
-     "credited": 123264.33,
-     "deals": 119
+     "credited": 102422.33,
+     "deals": 99
     },
     {
      "medium": "Account Manager",
-     "credited": 2016.61,
-     "deals": 5
+     "credited": 1916.65,
+     "deals": 4
     },
     {
      "medium": "Untagged",
@@ -148,26 +154,26 @@
     {
      "source": "Website",
      "medium": "Digital",
-     "credited": 50299,
-     "deals": 47
+     "credited": 40199,
+     "deals": 38
     },
     {
      "source": "Facebook",
      "medium": "Digital",
-     "credited": 28750,
-     "deals": 29
-    },
-    {
-     "source": "Partnerships",
-     "medium": "Partners and referrals",
-     "credited": 23347,
-     "deals": 26
+     "credited": 24650,
+     "deals": 24
     },
     {
      "source": "FieldEdge",
      "medium": "Partners and referrals",
-     "credited": 19579.5,
+     "credited": 20246.5,
      "deals": 19
+    },
+    {
+     "source": "Partnerships",
+     "medium": "Partners and referrals",
+     "credited": 19647,
+     "deals": 24
     },
     {
      "source": "LAB",
@@ -176,22 +182,22 @@
      "deals": 19
     },
     {
+     "source": "2026 - Tommy Mello Podcast",
+     "medium": "Events",
+     "credited": 11375,
+     "deals": 9
+    },
+    {
      "source": "Referrals",
      "medium": "Partners and referrals",
-     "credited": 11980,
-     "deals": 13
+     "credited": 10630,
+     "deals": 12
     },
     {
      "source": "Events/Trade Shows",
      "medium": "Events",
-     "credited": 11686.5,
-     "deals": 12
-    },
-    {
-     "source": "Meta",
-     "medium": "Digital",
-     "credited": 11630.33,
-     "deals": 13
+     "credited": 10186.5,
+     "deals": 11
     }
    ]
   },
@@ -202,11 +208,15 @@
    },
    {
     "day": "2026-12-02",
-    "amount": 3750
+    "amount": 4750
    },
    {
     "day": "2026-12-04",
     "amount": 750
+   },
+   {
+    "day": "2026-12-07",
+    "amount": 1800
    },
    {
     "day": "2026-12-08",

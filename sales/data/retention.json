@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-12T12:47:55.337Z",
+  "builtAt": "2026-12-12T13:49:46.883Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,77 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 742886.74,
+  "current": 738136.74,
   "dataThrough": "2026-12-11",
   "churned": {
-   "count": 13,
-   "mrr": 11760,
+   "count": 18,
+   "mrr": 16910,
    "rows": [
+    {
+     "company": "Home Design and Repair",
+     "am": "Zeus Acosta",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 250,
+     "requested": "2026-11-11",
+     "ended": "2026-12-11",
+     "unexpected": false,
+     "customers": [
+      "cus_OcSZr4zaOAx7xI"
+     ]
+    },
+    {
+     "company": "Arndt Heating and Cooling LLC",
+     "am": "Zeus Acosta",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 350,
+     "requested": "2026-11-10",
+     "ended": "2026-12-11",
+     "unexpected": false,
+     "customers": [
+      "cus_OFG268mGL2dWap"
+     ]
+    },
+    {
+     "company": "Tried & True Solutions LLC",
+     "am": "Adonis Cermeno",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-07-17, ends 2026-12-11 mid-term",
+     "mrr": 550,
+     "requested": "2026-12-11",
+     "ended": "2026-12-11",
+     "unexpected": true,
+     "customers": [
+      "cus_ShH2ZWSX1G2go5"
+     ]
+    },
+    {
+     "company": "Powerful Electrical LLC",
+     "am": "Logun Williamson",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2026-10-02, ends 2026-12-11 mid-term",
+     "mrr": 2000,
+     "requested": "2026-12-11",
+     "ended": "2026-12-11",
+     "unexpected": true,
+     "customers": [
+      "cus_VMuh6krMkSu7gR"
+     ]
+    },
+    {
+     "company": "A1 Plumbing, Pumps & Water Treatment Inc.",
+     "am": "Adonis Cermeno",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 2000,
+     "requested": "2026-12-11",
+     "ended": "2026-12-11",
+     "unexpected": true,
+     "customers": [
+      "cus_Uo41TcR0is4uK6"
+     ]
+    },
     {
      "company": "Home Comfort Services",
      "am": "Zeus Acosta",
@@ -217,31 +282,13 @@
    ]
   },
   "unexpected": {
-   "count": 2,
-   "mrr": 1310
+   "count": 5,
+   "mrr": 5860
   },
   "endingThisMonth": {
-   "count": 23,
-   "mrr": 21187,
+   "count": 22,
+   "mrr": 21687,
    "rows": [
-    {
-     "company": "Home Design and Repair",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 250,
-     "requested": "2026-11-11",
-     "endsAt": "2026-12-10"
-    },
-    {
-     "company": "Arndt Heating and Cooling LLC",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 350,
-     "requested": "2026-11-10",
-     "endsAt": "2026-12-10"
-    },
     {
      "company": "Carpet Cleaning Bros",
      "am": "Zeus Acosta",
@@ -423,6 +470,15 @@
      "endsAt": "2026-12-27"
     },
     {
+     "company": "De Hart Plumbing Heating and Cooling",
+     "am": "Luciana Flores",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-01-29, ends 2026-12-28 mid-term",
+     "mrr": 1100,
+     "requested": "2026-12-11",
+     "endsAt": "2026-12-28"
+    },
+    {
      "company": "Air Dynamics Heating & Cooling",
      "am": "Zeus Acosta",
      "kind": "Early cancellation",
@@ -437,23 +493,23 @@
    "count": 15,
    "mrr": 14294
   },
-  "lostSoFar": 11760,
-  "lostSigma": 6099,
-  "retainedSoFar": 0.984,
-  "retainedIfAllEnd": 0.955,
-  "eomMrr": 721699.74,
+  "lostSoFar": 16910,
+  "lostSigma": 9249,
+  "retainedSoFar": 0.977,
+  "retainedIfAllEnd": 0.947,
+  "eomMrr": 716449.74,
   "trailing": [
    {
     "month": "2026-10",
-    "kept": 0.934,
+    "kept": 0.93,
     "bom": 760881.43,
-    "lost": 50065.51
+    "lost": 53515.49
    },
    {
     "month": "2026-11",
-    "kept": 0.918,
+    "kept": 0.913,
     "bom": 732604.06,
-    "lost": 59928
+    "lost": 63578
    }
   ]
  }
