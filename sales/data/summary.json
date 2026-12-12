@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-12T05:48:06.774Z",
+  "builtAt": "2026-12-12T06:47:59.549Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -596,8 +596,8 @@
     "dlcAmount": 3312
    },
    "prev30": {
-    "dealsWon": 21,
-    "bookedMrr": 28566.65,
+    "dealsWon": 19,
+    "bookedMrr": 25366.65,
     "dlcPaid": 11,
     "dlcAmount": 132
    }
