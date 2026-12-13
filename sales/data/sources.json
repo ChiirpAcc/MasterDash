@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-13T14:48:04.536Z",
+  "builtAt": "2026-12-13T15:48:35.430Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -38,12 +38,12 @@
  "sources": {
   "month": "2026-12",
   "thisMonth": {
-   "total": 18079.5,
+   "total": 16879.5,
    "mediums": [
     {
      "medium": "Events",
-     "credited": 1000,
-     "deals": 1
+     "credited": 0,
+     "deals": 0
     },
     {
      "medium": "Partners and referrals",
@@ -52,13 +52,13 @@
     },
     {
      "medium": "Webinars",
-     "credited": 1500,
-     "deals": 1
+     "credited": 3100,
+     "deals": 2
     },
     {
      "medium": "Digital",
-     "credited": 5300,
-     "deals": 4
+     "credited": 3500,
+     "deals": 3
     },
     {
      "medium": "Account Manager",
@@ -79,15 +79,15 @@
      "deals": 8
     },
     {
-     "source": "Website",
-     "medium": "Digital",
-     "credited": 2550,
-     "deals": 2
-    },
-    {
      "source": "Leap Marketing",
      "medium": "Partners and referrals",
      "credited": 2250,
+     "deals": 1
+    },
+    {
+     "source": "Webinar - KickCharge",
+     "medium": "Webinars",
+     "credited": 1600,
      "deals": 1
     },
     {
@@ -109,40 +109,40 @@
      "deals": 1
     },
     {
-     "source": "Events/Trade Shows",
-     "medium": "Events",
-     "credited": 1000,
+     "source": "Website",
+     "medium": "Digital",
+     "credited": 750,
      "deals": 1
     }
    ]
   },
   "ytd": {
-   "total": 354532.44,
+   "total": 402035.01,
    "mediums": [
     {
      "medium": "Events",
-     "credited": 91491.71,
-     "deals": 85
+     "credited": 98219.32,
+     "deals": 89
     },
     {
      "medium": "Partners and referrals",
-     "credited": 154051.75,
-     "deals": 170
+     "credited": 169784.75,
+     "deals": 182
     },
     {
      "medium": "Webinars",
-     "credited": 4700,
-     "deals": 5
+     "credited": 8100,
+     "deals": 8
     },
     {
      "medium": "Digital",
-     "credited": 102422.33,
-     "deals": 99
+     "credited": 123264.33,
+     "deals": 119
     },
     {
      "medium": "Account Manager",
-     "credited": 1216.65,
-     "deals": 3
+     "credited": 2016.61,
+     "deals": 5
     },
     {
      "medium": "Untagged",
@@ -154,26 +154,26 @@
     {
      "source": "Website",
      "medium": "Digital",
-     "credited": 40199,
-     "deals": 38
+     "credited": 50299,
+     "deals": 47
     },
     {
      "source": "Facebook",
      "medium": "Digital",
-     "credited": 24650,
-     "deals": 24
-    },
-    {
-     "source": "FieldEdge",
-     "medium": "Partners and referrals",
-     "credited": 20246.5,
-     "deals": 19
+     "credited": 28750,
+     "deals": 29
     },
     {
      "source": "Partnerships",
      "medium": "Partners and referrals",
-     "credited": 19647,
-     "deals": 24
+     "credited": 23347,
+     "deals": 26
+    },
+    {
+     "source": "FieldEdge",
+     "medium": "Partners and referrals",
+     "credited": 19579.5,
+     "deals": 19
     },
     {
      "source": "LAB",
@@ -182,22 +182,22 @@
      "deals": 19
     },
     {
-     "source": "2026 - Tommy Mello Podcast",
-     "medium": "Events",
-     "credited": 11375,
-     "deals": 9
-    },
-    {
      "source": "Referrals",
      "medium": "Partners and referrals",
-     "credited": 10630,
-     "deals": 12
+     "credited": 11980,
+     "deals": 13
     },
     {
      "source": "Events/Trade Shows",
      "medium": "Events",
-     "credited": 10186.5,
-     "deals": 11
+     "credited": 11686.5,
+     "deals": 12
+    },
+    {
+     "source": "Meta",
+     "medium": "Digital",
+     "credited": 11630.33,
+     "deals": 13
     }
    ]
   },
@@ -208,15 +208,11 @@
    },
    {
     "day": "2026-12-02",
-    "amount": 4750
+    "amount": 3750
    },
    {
     "day": "2026-12-04",
     "amount": 750
-   },
-   {
-    "day": "2026-12-07",
-    "amount": 1800
    },
    {
     "day": "2026-12-08",
@@ -228,7 +224,7 @@
    },
    {
     "day": "2026-12-11",
-    "amount": 600
+    "amount": 2200
    }
   ]
  }
