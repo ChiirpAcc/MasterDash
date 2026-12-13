@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-13T12:47:59.170Z",
+  "builtAt": "2026-12-13T13:48:12.421Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,25 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 738136.74,
-  "dataThrough": "2026-12-11",
+  "current": 742806.74,
+  "dataThrough": "2026-12-12",
   "churned": {
-   "count": 18,
-   "mrr": 16910,
+   "count": 19,
+   "mrr": 17240,
    "rows": [
+    {
+     "company": "Carpet Cleaning Bros",
+     "am": "Zeus Acosta",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2026-03-03, ends 2026-12-12 mid-term",
+     "mrr": 330,
+     "requested": "2026-12-04",
+     "ended": "2026-12-12",
+     "unexpected": false,
+     "customers": [
+      "cus_LflruV6eiuXkaO"
+     ]
+    },
     {
      "company": "Home Design and Repair",
      "am": "Zeus Acosta",
@@ -287,17 +300,8 @@
   },
   "endingThisMonth": {
    "count": 22,
-   "mrr": 21687,
+   "mrr": 22457,
    "rows": [
-    {
-     "company": "Carpet Cleaning Bros",
-     "am": "Zeus Acosta",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2026-03-03, ends 2026-12-12 mid-term",
-     "mrr": 330,
-     "requested": "2026-12-04",
-     "endsAt": "2026-12-12"
-    },
     {
      "company": "Austin Meek",
      "am": "Adonis Cermeno",
@@ -425,6 +429,15 @@
      "endsAt": "2026-12-19"
     },
     {
+     "company": "Pipes & Plugs",
+     "am": "Adonis Cermeno",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-04-21, ends 2026-12-20 mid-term",
+     "mrr": 1100,
+     "requested": "2026-12-12",
+     "endsAt": "2026-12-20"
+    },
+    {
      "company": "All County Plumbing and Leak",
      "am": "",
      "kind": "",
@@ -490,26 +503,26 @@
    ]
   },
   "endingLater": {
-   "count": 15,
-   "mrr": 14294
+   "count": 16,
+   "mrr": 14994
   },
-  "lostSoFar": 16910,
-  "lostSigma": 9249,
+  "lostSoFar": 17240,
+  "lostSigma": 9579,
   "retainedSoFar": 0.977,
-  "retainedIfAllEnd": 0.947,
-  "eomMrr": 716449.74,
+  "retainedIfAllEnd": 0.946,
+  "eomMrr": 720349.74,
   "trailing": [
    {
     "month": "2026-10",
-    "kept": 0.93,
+    "kept": 0.934,
     "bom": 760881.43,
-    "lost": 53515.49
+    "lost": 50065.51
    },
    {
     "month": "2026-11",
-    "kept": 0.913,
+    "kept": 0.919,
     "bom": 732604.06,
-    "lost": 63578
+    "lost": 59078
    }
   ]
  }
