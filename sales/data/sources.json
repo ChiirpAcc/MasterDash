@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-13T05:48:00.853Z",
+  "builtAt": "2026-12-13T06:48:07.407Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -117,7 +117,7 @@
    ]
   },
   "ytd": {
-   "total": 355232.44,
+   "total": 354532.44,
    "mediums": [
     {
      "medium": "Events",
@@ -141,8 +141,8 @@
     },
     {
      "medium": "Account Manager",
-     "credited": 1916.65,
-     "deals": 4
+     "credited": 1216.65,
+     "deals": 3
     },
     {
      "medium": "Untagged",

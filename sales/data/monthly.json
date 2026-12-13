@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-13T05:48:00.853Z",
+  "builtAt": "2026-12-13T06:48:07.407Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -557,10 +557,10 @@
    "month": "2026-11",
    "won": 10,
    "booked": 11766.65,
-   "collectedDeals": 23,
-   "credited": 22237.48,
+   "collectedDeals": 22,
+   "credited": 21537.48,
    "newCredited": 20787.48,
-   "expCredited": 1450,
+   "expCredited": 750,
    "dlcCredited": 0,
    "dlcCount": 0
   },
