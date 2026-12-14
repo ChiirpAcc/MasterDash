@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-14T21:47:44.842Z",
+  "builtAt": "2026-12-14T22:48:00.075Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -38,12 +38,12 @@
  "sources": {
   "month": "2026-12",
   "thisMonth": {
-   "total": 19754.5,
+   "total": 21754.5,
    "mediums": [
     {
      "medium": "Events",
-     "credited": 0,
-     "deals": 0
+     "credited": 2000,
+     "deals": 1
     },
     {
      "medium": "Partners and referrals",
@@ -91,6 +91,12 @@
      "deals": 1
     },
     {
+     "source": "2026 - Pantheon",
+     "medium": "Events",
+     "credited": 2000,
+     "deals": 1
+    },
+    {
      "source": "Webinar - KickCharge",
      "medium": "Webinars",
      "credited": 1600,
@@ -117,12 +123,12 @@
    ]
   },
   "ytd": {
-   "total": 404910.01,
+   "total": 406910.01,
    "mediums": [
     {
      "medium": "Events",
-     "credited": 98219.32,
-     "deals": 89
+     "credited": 100219.32,
+     "deals": 90
     },
     {
      "medium": "Partners and referrals",
@@ -232,7 +238,7 @@
    },
    {
     "day": "2026-12-14",
-    "amount": 375
+    "amount": 2375
    }
   ]
  }
