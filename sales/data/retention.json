@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-14T12:48:43.419Z",
+  "builtAt": "2026-12-14T13:48:00.723Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,38 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 742806.74,
-  "dataThrough": "2026-12-12",
+  "current": 741657.74,
+  "dataThrough": "2026-12-13",
   "churned": {
-   "count": 19,
-   "mrr": 17240,
+   "count": 21,
+   "mrr": 18389,
    "rows": [
+    {
+     "company": "Austin Meek",
+     "am": "Adonis Cermeno",
+     "kind": "Opt-out",
+     "kindWhy": "asked 2026-11-17, within the 12-month opt-out from 2026-05-08",
+     "mrr": 500,
+     "requested": "2026-11-17",
+     "ended": "2026-12-13",
+     "unexpected": false,
+     "customers": [
+      "cus_UVlfYXTzu9kH70"
+     ]
+    },
+    {
+     "company": "Guardian Plumbing and Heating LTD.",
+     "am": "Zeus Acosta",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-10-13, ends 2026-12-13 mid-term",
+     "mrr": 649,
+     "requested": "2026-11-10",
+     "ended": "2026-12-13",
+     "unexpected": false,
+     "customers": [
+      "cus_TEFsfPRCjusrI8"
+     ]
+    },
     {
      "company": "Carpet Cleaning Bros",
      "am": "Zeus Acosta",
@@ -299,27 +325,9 @@
    "mrr": 5860
   },
   "endingThisMonth": {
-   "count": 22,
-   "mrr": 22457,
+   "count": 20,
+   "mrr": 21308,
    "rows": [
-    {
-     "company": "Austin Meek",
-     "am": "Adonis Cermeno",
-     "kind": "Opt-out",
-     "kindWhy": "asked 2026-11-17, within the 12-month opt-out from 2026-05-08",
-     "mrr": 500,
-     "requested": "2026-11-17",
-     "endsAt": "2026-12-12"
-    },
-    {
-     "company": "Guardian Plumbing and Heating LTD.",
-     "am": "Zeus Acosta",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2025-10-13, ends 2026-12-13 mid-term",
-     "mrr": 649,
-     "requested": "2026-11-10",
-     "endsAt": "2026-12-13"
-    },
     {
      "company": "Jake’s heating air and plumbing",
      "am": "Zeus Acosta",
@@ -506,9 +514,9 @@
    "count": 16,
    "mrr": 14994
   },
-  "lostSoFar": 17240,
-  "lostSigma": 9579,
-  "retainedSoFar": 0.977,
+  "lostSoFar": 18389,
+  "lostSigma": 10728,
+  "retainedSoFar": 0.975,
   "retainedIfAllEnd": 0.946,
   "eomMrr": 720349.74,
   "trailing": [
