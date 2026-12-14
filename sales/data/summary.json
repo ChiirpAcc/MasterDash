@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-14T06:48:01.565Z",
+  "builtAt": "2026-12-14T07:47:51.348Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -96,7 +96,7 @@
    "booked": 62985.54,
    "stale": 49
   },
-  "collectionRate": 0.875,
+  "collectionRate": 0.873,
   "ae": "Team total"
  },
  "reps": [
@@ -161,7 +161,7 @@
     "booked": 11149,
     "stale": 10
    },
-   "collectionRate": 0.88,
+   "collectionRate": 0.881,
    "ae": "Blake Fenn",
    "onRoster": true
   },
@@ -291,7 +291,7 @@
     "booked": 20217.5,
     "stale": 13
    },
-   "collectionRate": 0.861,
+   "collectionRate": 0.853,
    "ae": "colton lingmann",
    "onRoster": true
   },
@@ -574,32 +574,32 @@
    }
   },
   "sales": {
-   "from": "2026-12-07",
-   "to": "2026-12-13",
+   "from": "2026-12-08",
+   "to": "2026-12-14",
    "now": {
-    "dealsWon": 7,
-    "bookedMrr": 7697,
-    "dlcPaid": 55,
-    "dlcAmount": 672
+    "dealsWon": 6,
+    "bookedMrr": 6197,
+    "dlcPaid": 49,
+    "dlcAmount": 600
    },
    "prev": {
-    "dealsWon": 11,
-    "bookedMrr": 13100,
-    "dlcPaid": 74,
-    "dlcAmount": 888
+    "dealsWon": 7,
+    "bookedMrr": 7850,
+    "dlcPaid": 67,
+    "dlcAmount": 804
    },
-   "from30": "2026-11-14",
+   "from30": "2026-11-15",
    "now30": {
     "dealsWon": 41,
     "bookedMrr": 48297,
-    "dlcPaid": 269,
-    "dlcAmount": 3252
+    "dlcPaid": 257,
+    "dlcAmount": 3108
    },
    "prev30": {
     "dealsWon": 18,
     "bookedMrr": 23566.65,
-    "dlcPaid": 18,
-    "dlcAmount": 216
+    "dlcPaid": 30,
+    "dlcAmount": 360
    }
   }
  },
