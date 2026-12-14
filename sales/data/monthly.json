@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-14T17:48:01.756Z",
+  "builtAt": "2026-12-14T18:47:59.939Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -627,8 +627,8 @@
   {
    "ae": "colton lingmann",
    "month": "2026-12",
-   "won": 3,
-   "booked": 3105,
+   "won": 4,
+   "booked": 3480,
    "collectedDeals": 2,
    "credited": 1687.5,
    "newCredited": 1687.5,
