@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-14T15:48:36.813Z",
+  "builtAt": "2026-12-14T16:48:36.985Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7216,6 +7216,27 @@
    "waitWhy": "",
    "expect": null,
    "cash": 600,
+   "failDay": ""
+  },
+  {
+   "id": "380702322364",
+   "ae": "Blake Fenn",
+   "company": "NextGen Aire",
+   "type": "New Business",
+   "close": "2026-12-14",
+   "booked": 2500,
+   "status": "Awaiting first payment",
+   "creditedMonth": "",
+   "collectedDate": "",
+   "credited": 0,
+   "daysToCollect": "",
+   "waitingDays": null,
+   "billsThisMonth": true,
+   "issue": "",
+   "issueDays": null,
+   "waitWhy": "won recently, not set up in Stripe yet",
+   "expect": null,
+   "cash": 0,
    "failDay": ""
   }
  ],
