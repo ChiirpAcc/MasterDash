@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-14T19:48:20.554Z",
+  "builtAt": "2026-12-14T20:48:08.836Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -38,7 +38,7 @@
  "sources": {
   "month": "2026-12",
   "thisMonth": {
-   "total": 16879.5,
+   "total": 19754.5,
    "mediums": [
     {
      "medium": "Events",
@@ -47,8 +47,8 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 10279.5,
-     "deals": 9
+     "credited": 10654.5,
+     "deals": 10
     },
     {
      "medium": "Webinars",
@@ -57,8 +57,8 @@
     },
     {
      "medium": "Digital",
-     "credited": 3500,
-     "deals": 3
+     "credited": 6000,
+     "deals": 4
     },
     {
      "medium": "Account Manager",
@@ -75,8 +75,14 @@
     {
      "source": "FieldEdge",
      "medium": "Partners and referrals",
-     "credited": 8029.5,
-     "deals": 8
+     "credited": 8404.5,
+     "deals": 9
+    },
+    {
+     "source": "Direct Traffic",
+     "medium": "Digital",
+     "credited": 4000,
+     "deals": 2
     },
     {
      "source": "Leap Marketing",
@@ -97,12 +103,6 @@
      "deals": 1
     },
     {
-     "source": "Direct Traffic",
-     "medium": "Digital",
-     "credited": 1500,
-     "deals": 1
-    },
-    {
      "source": "Web Search",
      "medium": "Digital",
      "credited": 1250,
@@ -117,7 +117,7 @@
    ]
   },
   "ytd": {
-   "total": 402035.01,
+   "total": 404910.01,
    "mediums": [
     {
      "medium": "Events",
@@ -126,8 +126,8 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 169784.75,
-     "deals": 182
+     "credited": 170159.75,
+     "deals": 183
     },
     {
      "medium": "Webinars",
@@ -136,8 +136,8 @@
     },
     {
      "medium": "Digital",
-     "credited": 123264.33,
-     "deals": 119
+     "credited": 125764.33,
+     "deals": 120
     },
     {
      "medium": "Account Manager",
@@ -172,8 +172,8 @@
     {
      "source": "FieldEdge",
      "medium": "Partners and referrals",
-     "credited": 19579.5,
-     "deals": 19
+     "credited": 19954.5,
+     "deals": 20
     },
     {
      "source": "LAB",
@@ -225,6 +225,14 @@
    {
     "day": "2026-12-11",
     "amount": 2200
+   },
+   {
+    "day": "2026-12-12",
+    "amount": 2500
+   },
+   {
+    "day": "2026-12-14",
+    "amount": 375
    }
   ]
  }
