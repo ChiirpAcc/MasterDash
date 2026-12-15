@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-15T17:47:46.230Z",
+  "builtAt": "2026-12-15T18:48:30.157Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -127,13 +127,13 @@
    "mediums": [
     {
      "medium": "Events",
-     "credited": 100574.32,
-     "deals": 91
+     "credited": 99699.32,
+     "deals": 90
     },
     {
      "medium": "Partners and referrals",
-     "credited": 172459.75,
-     "deals": 184
+     "credited": 173334.75,
+     "deals": 185
     },
     {
      "medium": "Webinars",
