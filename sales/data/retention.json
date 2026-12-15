@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-15T12:47:56.960Z",
+  "builtAt": "2026-12-15T13:48:31.288Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,25 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 741657.74,
-  "dataThrough": "2026-12-13",
+  "current": 746067.74,
+  "dataThrough": "2026-12-14",
   "churned": {
-   "count": 21,
-   "mrr": 18389,
+   "count": 22,
+   "mrr": 19154,
    "rows": [
+    {
+     "company": "Jake’s heating air and plumbing",
+     "am": "Zeus Acosta",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 765,
+     "requested": "2026-10-29",
+     "ended": "2026-12-14",
+     "unexpected": false,
+     "customers": [
+      "cus_SgAmy8Zowc5rzm"
+     ]
+    },
     {
      "company": "Austin Meek",
      "am": "Adonis Cermeno",
@@ -325,18 +338,9 @@
    "mrr": 5860
   },
   "endingThisMonth": {
-   "count": 20,
-   "mrr": 21308,
+   "count": 19,
+   "mrr": 20543,
    "rows": [
-    {
-     "company": "Jake’s heating air and plumbing",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 765,
-     "requested": "2026-10-29",
-     "endsAt": "2026-12-13"
-    },
     {
      "company": "Safe Electric LLC",
      "am": "Luciana Flores",
@@ -511,14 +515,14 @@
    ]
   },
   "endingLater": {
-   "count": 16,
-   "mrr": 14994
+   "count": 18,
+   "mrr": 15624
   },
-  "lostSoFar": 18389,
-  "lostSigma": 10728,
-  "retainedSoFar": 0.975,
+  "lostSoFar": 19154,
+  "lostSigma": 11493,
+  "retainedSoFar": 0.974,
   "retainedIfAllEnd": 0.946,
-  "eomMrr": 720349.74,
+  "eomMrr": 725524.74,
   "trailing": [
    {
     "month": "2026-10",
