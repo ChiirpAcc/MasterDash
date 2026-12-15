@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-15T16:48:23.105Z",
+  "builtAt": "2026-12-15T17:47:46.230Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -534,11 +534,11 @@
    "won": 0,
    "booked": 0,
    "collectedDeals": 0,
-   "credited": 1944,
+   "credited": 1932,
    "newCredited": 0,
    "expCredited": 0,
-   "dlcCredited": 1944,
-   "dlcCount": 161
+   "dlcCredited": 1932,
+   "dlcCount": 160
   },
   {
    "ae": "Ky Decker",
@@ -594,11 +594,11 @@
    "won": 0,
    "booked": 0,
    "collectedDeals": 0,
-   "credited": 1524,
+   "credited": 1536,
    "newCredited": 0,
    "expCredited": 0,
-   "dlcCredited": 1524,
-   "dlcCount": 126
+   "dlcCredited": 1536,
+   "dlcCount": 127
   },
   {
    "ae": "Ky Decker",
