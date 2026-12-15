@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-15T21:48:57.877Z",
+  "builtAt": "2026-12-15T22:48:11.239Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -984,7 +984,7 @@
   {
    "id": "302709065405",
    "ae": "colton lingmann",
-   "company": "Famously Clean ",
+   "company": "Famously Clean",
    "type": "New Business",
    "close": "2026-02-20",
    "booked": 1000,
