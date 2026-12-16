@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-16T17:47:47.482Z",
+  "builtAt": "2026-12-16T18:48:33.073Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -1236,7 +1236,7 @@
   {
    "id": "298272641748",
    "ae": "colton lingmann",
-   "company": "Wash the Flint Hills",
+   "company": "O & S Cleaning Solutions",
    "type": "New Business",
    "close": "2026-03-02",
    "booked": 1000,
@@ -4680,7 +4680,7 @@
   {
    "id": "340223377144",
    "ae": "colton lingmann",
-   "company": "Wash the Flint Hills",
+   "company": "O & S Cleaning Solutions",
    "type": "New Business",
    "close": "2026-08-04",
    "booked": 1000,
@@ -7301,9 +7301,43 @@
    "expect": null,
    "cash": 2300,
    "failDay": ""
+  },
+  {
+   "id": "364276458211",
+   "ae": "Ky Decker",
+   "company": "Rusty's Air Conditioning And Heating",
+   "type": "New Business",
+   "close": "2026-12-16",
+   "booked": 750,
+   "status": "Collected",
+   "creditedMonth": "2026-12",
+   "collectedDate": "2026-12-16",
+   "credited": 750,
+   "daysToCollect": 0,
+   "waitingDays": null,
+   "billsThisMonth": false,
+   "issue": "",
+   "issueDays": null,
+   "waitWhy": "",
+   "expect": null,
+   "cash": 750,
+   "failDay": ""
   }
  ],
  "failedFirst": [
+  {
+   "ae": "colton lingmann",
+   "company": "Davis Heating & Air LLC ",
+   "type": "New Business",
+   "booked": 1500,
+   "close": "2026-10-05",
+   "kind": "refund",
+   "failDay": "2026-12-16",
+   "lastFail": "2026-12-16",
+   "tries": 1,
+   "amount": 3017,
+   "reason": "refunded"
+  },
   {
    "ae": "Ky Decker",
    "company": "Vanguard Plumbing Solutions",
