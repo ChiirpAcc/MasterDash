@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-16T10:47:48.431Z",
+  "builtAt": "2026-12-16T11:48:21.439Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -46,7 +46,7 @@
    "dealsWon": 17,
    "inPeriodCredited": 19309.5,
    "booked": 21222,
-   "avgDaysToCollect": 10
+   "avgDaysToCollect": 11
   },
   "lastMonth": {
    "credited": 43094.15,
@@ -241,7 +241,7 @@
     "dealsWon": 4,
     "inPeriodCredited": 2417.5,
     "booked": 3480,
-    "avgDaysToCollect": 22
+    "avgDaysToCollect": 24
    },
    "lastMonth": {
     "credited": 8204.15,
