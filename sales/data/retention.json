@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-16T12:47:51.242Z",
+  "builtAt": "2026-12-16T14:47:46.542Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,8 +39,8 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 746067.74,
-  "dataThrough": "2026-12-14",
+  "current": 750367.74,
+  "dataThrough": "2026-12-15",
   "churned": {
    "count": 22,
    "mrr": 19154,
@@ -338,8 +338,8 @@
    "mrr": 5860
   },
   "endingThisMonth": {
-   "count": 19,
-   "mrr": 20543,
+   "count": 20,
+   "mrr": 21193,
    "rows": [
     {
      "company": "Safe Electric LLC",
@@ -477,6 +477,15 @@
      "endsAt": "2026-12-21"
     },
     {
+     "company": "Service Wizard",
+     "am": "Korth Rushdi",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 650,
+     "requested": "2026-12-15",
+     "endsAt": "2026-12-26"
+    },
+    {
      "company": "Gillette Services",
      "am": "Luciana Flores",
      "kind": "",
@@ -515,14 +524,14 @@
    ]
   },
   "endingLater": {
-   "count": 18,
-   "mrr": 15624
+   "count": 20,
+   "mrr": 16674
   },
   "lostSoFar": 19154,
   "lostSigma": 11493,
   "retainedSoFar": 0.974,
-  "retainedIfAllEnd": 0.946,
-  "eomMrr": 725524.74,
+  "retainedIfAllEnd": 0.945,
+  "eomMrr": 729174.74,
   "trailing": [
    {
     "month": "2026-10",
