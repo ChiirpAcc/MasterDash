@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-17T01:48:42.834Z",
+  "builtAt": "2026-12-17T02:48:06.195Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -5835,7 +5835,7 @@
   {
    "id": "349791818428",
    "ae": "Blake Fenn",
-   "company": "George Plumbing, Heating and Air Conditioning",
+   "company": "George Plumbing Heating and Air",
    "type": "Expansion",
    "close": "2026-09-30",
    "booked": 2000,
