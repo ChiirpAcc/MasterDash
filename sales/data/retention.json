@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-17T12:48:08.862Z",
+  "builtAt": "2026-12-17T13:48:34.527Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,26 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 750367.74,
-  "dataThrough": "2026-12-15",
+  "current": 749422.74,
+  "dataThrough": "2026-12-16",
   "churned": {
-   "count": 22,
-   "mrr": 19154,
+   "count": 23,
+   "mrr": 21204,
    "rows": [
+    {
+     "company": "WireNut Home Services",
+     "am": "Chandria Fairbanks",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 2050,
+     "requested": "2026-10-15",
+     "ended": "2026-12-16",
+     "unexpected": false,
+     "customers": [
+      "cus_PZiruVsCbrv90T",
+      "cus_UVJXPSj2Vdmf4J"
+     ]
+    },
     {
      "company": "Jake’s heating air and plumbing",
      "am": "Zeus Acosta",
@@ -339,17 +353,8 @@
   },
   "endingThisMonth": {
    "count": 20,
-   "mrr": 21193,
+   "mrr": 20997,
    "rows": [
-    {
-     "company": "Safe Electric LLC",
-     "am": "Luciana Flores",
-     "kind": "Opt-out",
-     "kindWhy": "asked 2026-12-10, within the 3-month opt-out from 2026-12-10",
-     "mrr": 945,
-     "requested": "2026-12-10",
-     "endsAt": "2026-12-15"
-    },
     {
      "company": "ProSeal Asphalt Maintenance Inc.",
      "am": "Zeus Acosta",
@@ -385,6 +390,15 @@
      "mrr": 1100,
      "requested": "2026-11-12",
      "endsAt": "2026-12-17"
+    },
+    {
+     "company": "PlumbingPro North Atlanta",
+     "am": "Zeus Acosta",
+     "kind": "Non-renewal",
+     "kindWhy": "ends 2026-12-18, renewal date 2026-11-18",
+     "mrr": 749,
+     "requested": "2026-12-16",
+     "endsAt": "2026-12-18"
     },
     {
      "company": "ABC Plumbing, Sewer, Heating, Cooling & Electric",
@@ -524,14 +538,14 @@
    ]
   },
   "endingLater": {
-   "count": 20,
-   "mrr": 16674
+   "count": 22,
+   "mrr": 18395.88
   },
-  "lostSoFar": 19154,
+  "lostSoFar": 21204,
   "lostSigma": 11493,
-  "retainedSoFar": 0.974,
-  "retainedIfAllEnd": 0.945,
-  "eomMrr": 729174.74,
+  "retainedSoFar": 0.971,
+  "retainedIfAllEnd": 0.943,
+  "eomMrr": 728425.74,
   "trailing": [
    {
     "month": "2026-10",
@@ -541,9 +555,9 @@
    },
    {
     "month": "2026-11",
-    "kept": 0.919,
+    "kept": 0.928,
     "bom": 732604.06,
-    "lost": 59078
+    "lost": 52655
    }
   ]
  }
