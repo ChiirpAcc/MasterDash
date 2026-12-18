@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-18T12:47:59.336Z",
+  "builtAt": "2026-12-18T13:47:59.745Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,25 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 749422.74,
-  "dataThrough": "2026-12-16",
+  "current": 754259.74,
+  "dataThrough": "2026-12-17",
   "churned": {
-   "count": 23,
-   "mrr": 21204,
+   "count": 24,
+   "mrr": 22054,
    "rows": [
+    {
+     "company": "ProSeal Asphalt Maintenance Inc.",
+     "am": "Zeus Acosta",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-02-17, ends 2026-12-17 mid-term",
+     "mrr": 850,
+     "requested": "2026-11-19",
+     "ended": "2026-12-17",
+     "unexpected": false,
+     "customers": [
+      "cus_Rn7Fy7mqtLHmPM"
+     ]
+    },
     {
      "company": "WireNut Home Services",
      "am": "Chandria Fairbanks",
@@ -352,36 +365,9 @@
    "mrr": 5860
   },
   "endingThisMonth": {
-   "count": 20,
-   "mrr": 20997,
+   "count": 17,
+   "mrr": 17647,
    "rows": [
-    {
-     "company": "ProSeal Asphalt Maintenance Inc.",
-     "am": "Zeus Acosta",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2025-02-17, ends 2026-12-16 mid-term",
-     "mrr": 850,
-     "requested": "2026-11-19",
-     "endsAt": "2026-12-16"
-    },
-    {
-     "company": "OK HVAC",
-     "am": "Adonis Cermeno",
-     "kind": "Month-to-month",
-     "kindWhy": "contract term 1 month",
-     "mrr": 1500,
-     "requested": "2026-12-09",
-     "endsAt": "2026-12-17"
-    },
-    {
-     "company": "shwash",
-     "am": "Adonis Cermeno",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 1000,
-     "requested": "2026-12-09",
-     "endsAt": "2026-12-17"
-    },
     {
      "company": "Pioneer Heating, Cooling, Electrical, and Plumbing (Knoxville)",
      "am": "Korth Rushdi",
@@ -541,11 +527,11 @@
    "count": 22,
    "mrr": 18395.88
   },
-  "lostSoFar": 21204,
+  "lostSoFar": 22054,
   "lostSigma": 11493,
-  "retainedSoFar": 0.971,
-  "retainedIfAllEnd": 0.943,
-  "eomMrr": 728425.74,
+  "retainedSoFar": 0.97,
+  "retainedIfAllEnd": 0.946,
+  "eomMrr": 736612.74,
   "trailing": [
    {
     "month": "2026-10",
