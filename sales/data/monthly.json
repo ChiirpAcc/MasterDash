@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-18T17:48:01.767Z",
+  "builtAt": "2026-12-18T18:49:30.842Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -603,8 +603,8 @@
   {
    "ae": "Ky Decker",
    "month": "2026-12",
-   "won": 8,
-   "booked": 9742,
+   "won": 9,
+   "booked": 13492,
    "collectedDeals": 8,
    "credited": 10742,
    "newCredited": 9142,
@@ -627,8 +627,8 @@
   {
    "ae": "colton lingmann",
    "month": "2026-12",
-   "won": 4,
-   "booked": 3480,
+   "won": 6,
+   "booked": 4830,
    "collectedDeals": 5,
    "credited": 4667.5,
    "newCredited": 4312.5,
