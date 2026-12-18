@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-18T13:47:59.745Z",
+  "builtAt": "2026-12-18T14:47:52.292Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -1717,6 +1717,27 @@
    "failDay": ""
   },
   {
+   "id": "316929548999",
+   "ae": "Ky Decker",
+   "company": "Garage Doors Parts & More",
+   "type": "New Business",
+   "close": "2026-03-19",
+   "booked": 700,
+   "status": "Not paid after 60 days",
+   "creditedMonth": "",
+   "collectedDate": "",
+   "credited": 0,
+   "daysToCollect": "",
+   "waitingDays": 274,
+   "billsThisMonth": false,
+   "issue": "",
+   "issueDays": null,
+   "waitWhy": "",
+   "expect": null,
+   "cash": 0,
+   "failDay": ""
+  },
+  {
    "id": "283785769711",
    "ae": "Ky Decker",
    "company": "Prostar Services",
@@ -2914,6 +2935,27 @@
    "failDay": ""
   },
   {
+   "id": "323240429294",
+   "ae": "colton lingmann",
+   "company": "Roof Savers",
+   "type": "New Business",
+   "close": "2026-04-30",
+   "booked": 750,
+   "status": "Not paid after 60 days",
+   "creditedMonth": "",
+   "collectedDate": "",
+   "credited": 0,
+   "daysToCollect": "",
+   "waitingDays": 232,
+   "billsThisMonth": false,
+   "issue": "",
+   "issueDays": null,
+   "waitWhy": "",
+   "expect": null,
+   "cash": 0,
+   "failDay": ""
+  },
+  {
    "id": "323231810279",
    "ae": "Blake Fenn",
    "company": "Sierra Pacific Home and Comfort",
@@ -3646,6 +3688,27 @@
    "waitWhy": "",
    "expect": null,
    "cash": 7650,
+   "failDay": ""
+  },
+  {
+   "id": "328510312142",
+   "ae": "Ky Decker",
+   "company": "Redhammer Roof Group",
+   "type": "New Business",
+   "close": "2026-06-08",
+   "booked": 2250,
+   "status": "Not paid after 60 days",
+   "creditedMonth": "",
+   "collectedDate": "",
+   "credited": 0,
+   "daysToCollect": "",
+   "waitingDays": 193,
+   "billsThisMonth": false,
+   "issue": "",
+   "issueDays": null,
+   "waitWhy": "",
+   "expect": null,
+   "cash": 0,
    "failDay": ""
   },
   {
