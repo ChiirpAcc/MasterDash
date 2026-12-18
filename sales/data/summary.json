@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-18T19:48:01.293Z",
+  "builtAt": "2026-12-18T20:49:28.416Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -37,16 +37,16 @@
  },
  "team": {
   "thisMonth": {
-   "credited": 31305.5,
-   "newCredited": 27454.5,
+   "credited": 32305.5,
+   "newCredited": 28454.5,
    "dlcCredited": 1896,
    "dlcCount": 157,
    "expCredited": 1955,
-   "dealsCollected": 22,
+   "dealsCollected": 23,
    "dealsWon": 22,
-   "inPeriodCredited": 22059.5,
+   "inPeriodCredited": 23059.5,
    "booked": 29072,
-   "avgDaysToCollect": 10
+   "avgDaysToCollect": 9
   },
   "lastMonth": {
    "credited": 42806.15,
@@ -61,26 +61,26 @@
    "avgDaysToCollect": 15
   },
   "qtd": {
-   "credited": 98182.94,
-   "newCredited": 84104.98,
+   "credited": 99182.94,
+   "newCredited": 85104.98,
    "dlcCredited": 3468,
    "dlcCount": 287,
    "expCredited": 10609.96,
-   "dealsCollected": 82,
+   "dealsCollected": 83,
    "dealsWon": 77,
-   "inPeriodCredited": 79114.98,
+   "inPeriodCredited": 80114.98,
    "booked": 103188.65,
-   "avgDaysToCollect": 17
+   "avgDaysToCollect": 16
   },
   "ytd": {
-   "credited": 418033.01,
-   "newCredited": 392412.55,
+   "credited": 419033.01,
+   "newCredited": 393412.55,
    "dlcCredited": 3468,
    "dlcCount": 287,
    "expCredited": 22152.46,
-   "dealsCollected": 412,
+   "dealsCollected": 413,
    "dealsWon": 472,
-   "inPeriodCredited": 414565.01,
+   "inPeriodCredited": 415565.01,
    "booked": 577806.94,
    "avgDaysToCollect": 8
   },
@@ -92,8 +92,8 @@
    "amount": 786
   },
   "awaiting": {
-   "deals": 54,
-   "booked": 60730.54,
+   "deals": 55,
+   "booked": 64480.54,
    "stale": 48
   },
   "collectionRate": 0.876,
@@ -222,8 +222,8 @@
     "amount": 400
    },
    "awaiting": {
-    "deals": 20,
-    "booked": 23893.04,
+    "deals": 21,
+    "booked": 27643.04,
     "stale": 17
    },
    "collectionRate": 0.838,
@@ -232,16 +232,16 @@
   },
   {
    "thisMonth": {
-    "credited": 4667.5,
-    "newCredited": 4312.5,
+    "credited": 5667.5,
+    "newCredited": 5312.5,
     "dlcCredited": 0,
     "dlcCount": 0,
     "expCredited": 355,
-    "dealsCollected": 5,
+    "dealsCollected": 6,
     "dealsWon": 6,
-    "inPeriodCredited": 2417.5,
+    "inPeriodCredited": 3417.5,
     "booked": 4830,
-    "avgDaysToCollect": 24
+    "avgDaysToCollect": 20
    },
    "lastMonth": {
     "credited": 8204.15,
@@ -256,26 +256,26 @@
     "avgDaysToCollect": 0
    },
    "qtd": {
-    "credited": 16804.98,
-    "newCredited": 15099.98,
+    "credited": 17804.98,
+    "newCredited": 16099.98,
     "dlcCredited": 0,
     "dlcCount": 0,
     "expCredited": 1705,
-    "dealsCollected": 19,
+    "dealsCollected": 20,
     "dealsWon": 23,
-    "inPeriodCredited": 14554.98,
+    "inPeriodCredited": 15554.98,
     "booked": 24796.65,
     "avgDaysToCollect": 6
    },
    "ytd": {
-    "credited": 78045.23,
-    "newCredited": 71861.73,
+    "credited": 79045.23,
+    "newCredited": 72861.73,
     "dlcCredited": 0,
     "dlcCount": 0,
     "expCredited": 6183.5,
-    "dealsCollected": 102,
+    "dealsCollected": 103,
     "dealsWon": 119,
-    "inPeriodCredited": 78045.23,
+    "inPeriodCredited": 79045.23,
     "booked": 125537.9,
     "avgDaysToCollect": 8
    },
@@ -606,21 +606,21 @@
  "netMrr": {
   "month": "2026-12",
   "totals": {
-   "New": 21304.46,
+   "New": 22304.46,
    "Reactivation": 2500,
    "Upgrade": 14927,
    "Downgrade": 6458.04,
    "Cancellation": 15454,
-   "Pending cancellation": 13257,
-   "Lapsed": 34330
+   "Pending cancellation": 12508,
+   "Lapsed": 35079
   },
   "counts": {
-   "Pending cancellation": 16,
+   "Pending cancellation": 15,
    "Upgrade": 22,
    "Cancellation": 20,
-   "Lapsed": 33,
+   "Lapsed": 34,
    "Downgrade": 14,
-   "New": 19,
+   "New": 20,
    "Reactivation": 2
   }
  }
