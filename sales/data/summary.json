@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-19T06:48:07.056Z",
+  "builtAt": "2026-12-19T07:47:48.747Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -94,7 +94,7 @@
   "awaiting": {
    "deals": 55,
    "booked": 64480.54,
-   "stale": 48
+   "stale": 50
   },
   "collectionRate": 0.876,
   "ae": "Team total"
@@ -161,7 +161,7 @@
     "booked": 11149,
     "stale": 10
    },
-   "collectionRate": 0.884,
+   "collectionRate": 0.885,
    "ae": "Blake Fenn",
    "onRoster": true
   },
@@ -224,7 +224,7 @@
    "awaiting": {
     "deals": 21,
     "booked": 27643.04,
-    "stale": 17
+    "stale": 18
    },
    "collectionRate": 0.838,
    "ae": "Ky Decker",
@@ -289,7 +289,7 @@
    "awaiting": {
     "deals": 15,
     "booked": 17962.5,
-    "stale": 12
+    "stale": 13
    },
    "collectionRate": 0.863,
    "ae": "colton lingmann",
@@ -505,7 +505,7 @@
    "churnedAccounts": 10,
    "atRisk": 16326,
    "pending": 32742.88,
-   "stale": 23769.5,
+   "stale": 24894.5,
    "active": 754259.74,
    "reactivations": 0
   },
@@ -574,32 +574,32 @@
    }
   },
   "sales": {
-   "from": "2026-12-12",
-   "to": "2026-12-18",
+   "from": "2026-12-13",
+   "to": "2026-12-19",
    "now": {
     "dealsWon": 9,
     "bookedMrr": 15025,
-    "dlcPaid": 55,
-    "dlcAmount": 660
+    "dlcPaid": 51,
+    "dlcAmount": 612
    },
    "prev": {
     "dealsWon": 7,
     "bookedMrr": 7697,
-    "dlcPaid": 60,
-    "dlcAmount": 732
+    "dlcPaid": 57,
+    "dlcAmount": 696
    },
-   "from30": "2026-11-19",
+   "from30": "2026-11-20",
    "now30": {
-    "dealsWon": 41,
-    "bookedMrr": 54222,
-    "dlcPaid": 254,
-    "dlcAmount": 3072
+    "dealsWon": 40,
+    "bookedMrr": 53472,
+    "dlcPaid": 247,
+    "dlcAmount": 2988
    },
    "prev30": {
-    "dealsWon": 25,
-    "bookedMrr": 30916.65,
-    "dlcPaid": 33,
-    "dlcAmount": 396
+    "dealsWon": 26,
+    "bookedMrr": 31666.65,
+    "dlcPaid": 40,
+    "dlcAmount": 480
    }
   }
  },
@@ -611,14 +611,14 @@
    "Upgrade": 14927,
    "Downgrade": 6458.04,
    "Cancellation": 15454,
-   "Pending cancellation": 12508,
-   "Lapsed": 35079
+   "Pending cancellation": 10908,
+   "Lapsed": 36679
   },
   "counts": {
-   "Pending cancellation": 15,
+   "Pending cancellation": 13,
    "Upgrade": 22,
    "Cancellation": 20,
-   "Lapsed": 34,
+   "Lapsed": 36,
    "Downgrade": 14,
    "New": 20,
    "Reactivation": 2
