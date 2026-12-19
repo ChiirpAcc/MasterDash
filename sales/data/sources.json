@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-19T22:47:57.124Z",
+  "builtAt": "2026-12-19T23:47:48.425Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -38,7 +38,7 @@
  "sources": {
   "month": "2026-12",
   "thisMonth": {
-   "total": 30409.5,
+   "total": 32909.5,
    "mediums": [
     {
      "medium": "Events",
@@ -47,8 +47,8 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 14704.5,
-     "deals": 13
+     "credited": 17204.5,
+     "deals": 14
     },
     {
      "medium": "Webinars",
@@ -91,6 +91,12 @@
      "deals": 2
     },
     {
+     "source": "Podium",
+     "medium": "Partners and referrals",
+     "credited": 2500,
+     "deals": 1
+    },
+    {
      "source": "Leap Marketing",
      "medium": "Partners and referrals",
      "credited": 2250,
@@ -113,17 +119,11 @@
      "medium": "Webinars",
      "credited": 1600,
      "deals": 1
-    },
-    {
-     "source": "Webinar - Chris Crew",
-     "medium": "Webinars",
-     "credited": 1500,
-     "deals": 1
     }
    ]
   },
   "ytd": {
-   "total": 415565.01,
+   "total": 418065.01,
    "mediums": [
     {
      "medium": "Events",
@@ -132,8 +132,8 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 175084.75,
-     "deals": 187
+     "credited": 177584.75,
+     "deals": 188
     },
     {
      "medium": "Webinars",
@@ -255,6 +255,10 @@
    {
     "day": "2026-12-18",
     "amount": 1000
+   },
+   {
+    "day": "2026-12-19",
+    "amount": 2500
    }
   ]
  }
