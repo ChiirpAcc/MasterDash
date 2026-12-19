@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-19T16:47:59.054Z",
+  "builtAt": "2026-12-19T17:48:10.701Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7463,12 +7463,12 @@
    "daysToCollect": "",
    "waitingDays": 1,
    "billsThisMonth": true,
-   "issue": "Card failed, Stripe retrying",
-   "issueDays": 1,
-   "waitWhy": "Stripe charge before month end",
+   "issue": "",
+   "issueDays": null,
+   "waitWhy": "won recently, not set up in Stripe yet",
    "expect": null,
    "cash": 0,
-   "failDay": "2026-12-18"
+   "failDay": ""
   }
  ],
  "failedFirst": [
@@ -7478,12 +7478,12 @@
    "type": "New Business",
    "booked": 3750,
    "close": "2026-12-18",
-   "kind": "declined",
-   "failDay": "2026-12-18",
-   "lastFail": "2026-12-18",
+   "kind": "expired",
+   "failDay": "2026-12-19",
+   "lastFail": "2026-12-19",
    "tries": 1,
-   "amount": 7517,
-   "reason": "card declined"
+   "amount": 0,
+   "reason": ""
   },
   {
    "ae": "Blake Fenn",
@@ -7518,9 +7518,9 @@
    "booked": 650,
    "close": "2026-08-06",
    "kind": "declined",
-   "failDay": "2026-11-19",
+   "failDay": "2026-11-23",
    "lastFail": "2026-12-10",
-   "tries": 7,
+   "tries": 6,
    "amount": 1412,
    "reason": "insufficient funds"
   },
