@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-19T12:47:57.630Z",
+  "builtAt": "2026-12-19T13:48:08.974Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,77 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 754259.74,
-  "dataThrough": "2026-12-17",
+  "current": 746411.74,
+  "dataThrough": "2026-12-18",
   "churned": {
-   "count": 24,
-   "mrr": 22054,
+   "count": 29,
+   "mrr": 29153,
    "rows": [
+    {
+     "company": "PlumbingPro North Atlanta",
+     "am": "Zeus Acosta",
+     "kind": "Non-renewal",
+     "kindWhy": "ends 2026-12-18, renewal date 2026-11-18",
+     "mrr": 749,
+     "requested": "2026-12-16",
+     "ended": "2026-12-18",
+     "unexpected": false,
+     "customers": [
+      "cus_TRosqZ2YRN8Ull"
+     ]
+    },
+    {
+     "company": "Premier Plumbing of Florida LLC",
+     "am": "Logun Williamson",
+     "kind": "Month-to-month",
+     "kindWhy": "contract term 1 month",
+     "mrr": 1000,
+     "requested": "2026-12-18",
+     "ended": "2026-12-18",
+     "unexpected": true,
+     "customers": [
+      "cus_UoQjW3xO5jnPF9"
+     ]
+    },
+    {
+     "company": "Pioneer Heating, Cooling, Electrical, and Plumbing (Knoxville)",
+     "am": "Korth Rushdi",
+     "kind": "Non-renewal",
+     "kindWhy": "ends 2026-12-18, renewal date 2026-12-18",
+     "mrr": 1100,
+     "requested": "2026-11-12",
+     "ended": "2026-12-18",
+     "unexpected": false,
+     "customers": [
+      "cus_RQGFs7zBv8bcih"
+     ]
+    },
+    {
+     "company": "Mr. Electric of Clark County",
+     "am": "Logun Williamson",
+     "kind": "Non-renewal",
+     "kindWhy": "ends 2026-12-18, renewal date 2027-01-17",
+     "mrr": 2000,
+     "requested": "2026-12-18",
+     "ended": "2026-12-18",
+     "unexpected": true,
+     "customers": [
+      "cus_Uu3afDdolK0Fcj"
+     ]
+    },
+    {
+     "company": "Definition Services",
+     "am": "Chandria Fairbanks",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2026-09-17, ends 2026-12-18 mid-term",
+     "mrr": 2250,
+     "requested": "2026-12-18",
+     "ended": "2026-12-18",
+     "unexpected": true,
+     "customers": [
+      "cus_VHGJV2EdfDKONX"
+     ]
+    },
     {
      "company": "ProSeal Asphalt Maintenance Inc.",
      "am": "Zeus Acosta",
@@ -64,12 +129,11 @@
      "kind": "",
      "kindWhy": "",
      "mrr": 2050,
-     "requested": "2026-10-15",
+     "requested": "2026-12-16",
      "ended": "2026-12-16",
-     "unexpected": false,
+     "unexpected": true,
      "customers": [
-      "cus_PZiruVsCbrv90T",
-      "cus_UVJXPSj2Vdmf4J"
+      "cus_PZiruVsCbrv90T"
      ]
     },
     {
@@ -361,40 +425,13 @@
    ]
   },
   "unexpected": {
-   "count": 5,
-   "mrr": 5860
+   "count": 9,
+   "mrr": 13160
   },
   "endingThisMonth": {
-   "count": 17,
-   "mrr": 17647,
+   "count": 16,
+   "mrr": 16298,
    "rows": [
-    {
-     "company": "Pioneer Heating, Cooling, Electrical, and Plumbing (Knoxville)",
-     "am": "Korth Rushdi",
-     "kind": "Non-renewal",
-     "kindWhy": "ends 2026-12-17, renewal date 2026-12-18",
-     "mrr": 1100,
-     "requested": "2026-11-12",
-     "endsAt": "2026-12-17"
-    },
-    {
-     "company": "PlumbingPro North Atlanta",
-     "am": "Zeus Acosta",
-     "kind": "Non-renewal",
-     "kindWhy": "ends 2026-12-18, renewal date 2026-11-18",
-     "mrr": 749,
-     "requested": "2026-12-16",
-     "endsAt": "2026-12-18"
-    },
-    {
-     "company": "ABC Plumbing, Sewer, Heating, Cooling & Electric",
-     "am": "Adonis Cermeno",
-     "kind": "Non-renewal",
-     "kindWhy": "ends 2026-12-18, renewal date 2026-12-18",
-     "mrr": 1999,
-     "requested": "2026-10-27",
-     "endsAt": "2026-12-18"
-    },
     {
      "company": "Resicon Heating and Air, Plumbing & Electrical",
      "am": "Adonis Cermeno",
@@ -477,6 +514,15 @@
      "endsAt": "2026-12-21"
     },
     {
+     "company": "Certified Clean Care",
+     "am": "Luciana Flores",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2026-12-18, ends 2026-12-25 mid-term",
+     "mrr": 1150,
+     "requested": "2026-12-18",
+     "endsAt": "2026-12-25"
+    },
+    {
      "company": "Service Wizard",
      "am": "Korth Rushdi",
      "kind": "",
@@ -520,6 +566,15 @@
      "mrr": 850,
      "requested": "2026-12-07",
      "endsAt": "2026-12-30"
+    },
+    {
+     "company": "Titan Roofing and Exteriors",
+     "am": "Luciana Flores",
+     "kind": "Non-renewal",
+     "kindWhy": "ends 2026-12-31, renewal date 2026-12-31",
+     "mrr": 1349,
+     "requested": "2026-12-18",
+     "endsAt": "2026-12-31"
     }
    ]
   },
@@ -527,11 +582,11 @@
    "count": 22,
    "mrr": 18395.88
   },
-  "lostSoFar": 22054,
-  "lostSigma": 11493,
-  "retainedSoFar": 0.97,
-  "retainedIfAllEnd": 0.946,
-  "eomMrr": 736612.74,
+  "lostSoFar": 29153,
+  "lostSigma": 12593,
+  "retainedSoFar": 0.96,
+  "retainedIfAllEnd": 0.938,
+  "eomMrr": 730113.74,
   "trailing": [
    {
     "month": "2026-10",
