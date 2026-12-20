@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-20T05:47:46.085Z",
+  "builtAt": "2026-12-20T06:48:05.640Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -37,10 +37,10 @@
  },
  "team": {
   "thisMonth": {
-   "credited": 34877.5,
+   "credited": 34889.5,
    "newCredited": 30954.5,
-   "dlcCredited": 1968,
-   "dlcCount": 163,
+   "dlcCredited": 1980,
+   "dlcCount": 164,
    "expCredited": 1955,
    "dealsCollected": 24,
    "dealsWon": 22,
@@ -49,10 +49,10 @@
    "avgDaysToCollect": 13
   },
   "lastMonth": {
-   "credited": 42734.15,
+   "credited": 42722.15,
    "newCredited": 33779.15,
-   "dlcCredited": 1500,
-   "dlcCount": 124,
+   "dlcCredited": 1488,
+   "dlcCount": 123,
    "expCredited": 7455,
    "dealsCollected": 43,
    "dealsWon": 37,
@@ -297,10 +297,10 @@
   },
   {
    "thisMonth": {
-    "credited": 1968,
+    "credited": 1980,
     "newCredited": 0,
-    "dlcCredited": 1968,
-    "dlcCount": 163,
+    "dlcCredited": 1980,
+    "dlcCount": 164,
     "expCredited": 0,
     "dealsCollected": 0,
     "dealsWon": 0,
@@ -309,10 +309,10 @@
     "avgDaysToCollect": null
    },
    "lastMonth": {
-    "credited": 1500,
+    "credited": 1488,
     "newCredited": 0,
-    "dlcCredited": 1500,
-    "dlcCount": 124,
+    "dlcCredited": 1488,
+    "dlcCount": 123,
     "expCredited": 0,
     "dealsCollected": 0,
     "dealsWon": 0,
@@ -579,8 +579,8 @@
    "now": {
     "dealsWon": 9,
     "bookedMrr": 15025,
-    "dlcPaid": 54,
-    "dlcAmount": 648
+    "dlcPaid": 55,
+    "dlcAmount": 660
    },
    "prev": {
     "dealsWon": 7,
@@ -592,14 +592,14 @@
    "now30": {
     "dealsWon": 40,
     "bookedMrr": 53472,
-    "dlcPaid": 250,
-    "dlcAmount": 3024
+    "dlcPaid": 251,
+    "dlcAmount": 3036
    },
    "prev30": {
     "dealsWon": 26,
     "bookedMrr": 31666.65,
-    "dlcPaid": 37,
-    "dlcAmount": 444
+    "dlcPaid": 36,
+    "dlcAmount": 432
    }
   }
  },
@@ -611,14 +611,14 @@
    "Upgrade": 14927,
    "Downgrade": 6458.04,
    "Cancellation": 19553,
-   "Pending cancellation": 10159,
-   "Lapsed": 33329
+   "Pending cancellation": 7759,
+   "Lapsed": 35729
   },
   "counts": {
-   "Pending cancellation": 12,
+   "Pending cancellation": 10,
    "Upgrade": 22,
    "Cancellation": 23,
-   "Lapsed": 34,
+   "Lapsed": 36,
    "Downgrade": 14,
    "New": 20,
    "Reactivation": 2
