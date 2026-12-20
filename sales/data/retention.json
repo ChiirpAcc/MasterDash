@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-20T12:47:58.198Z",
+  "builtAt": "2026-12-20T13:47:56.913Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,51 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 746411.74,
-  "dataThrough": "2026-12-18",
+  "current": 745562.74,
+  "dataThrough": "2026-12-19",
   "churned": {
-   "count": 29,
-   "mrr": 29153,
+   "count": 32,
+   "mrr": 31502,
    "rows": [
+    {
+     "company": "Discount Plumbing Rooter Inc.",
+     "am": "Adonis Cermeno",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 700,
+     "requested": "2026-10-29",
+     "ended": "2026-12-19",
+     "unexpected": false,
+     "customers": [
+      "cus_PDdCtUvaKMNaO8"
+     ]
+    },
+    {
+     "company": "Zen Air",
+     "am": "Zeus Acosta",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-09-19, ends 2026-12-19 mid-term",
+     "mrr": 749,
+     "requested": "2026-11-10",
+     "ended": "2026-12-19",
+     "unexpected": false,
+     "customers": [
+      "cus_T5Kta6XDaehd2H"
+     ]
+    },
+    {
+     "company": "Resicon Heating and Air, Plumbing & Electrical",
+     "am": "Adonis Cermeno",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-02-19, ends 2026-12-19 mid-term",
+     "mrr": 900,
+     "requested": "2026-12-10",
+     "ended": "2026-12-19",
+     "unexpected": false,
+     "customers": [
+      "cus_Rnw7HX3v4qu8js"
+     ]
+    },
     {
      "company": "PlumbingPro North Atlanta",
      "am": "Zeus Acosta",
@@ -429,18 +468,9 @@
    "mrr": 13160
   },
   "endingThisMonth": {
-   "count": 16,
-   "mrr": 16298,
+   "count": 13,
+   "mrr": 13949,
    "rows": [
-    {
-     "company": "Resicon Heating and Air, Plumbing & Electrical",
-     "am": "Adonis Cermeno",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2025-02-19, ends 2026-12-19 mid-term",
-     "mrr": 900,
-     "requested": "2026-12-10",
-     "endsAt": "2026-12-19"
-    },
     {
      "company": "Captain Cool Cooling & Heating",
      "am": "Zeus Acosta",
@@ -457,24 +487,6 @@
      "kindWhy": "",
      "mrr": 1700,
      "requested": "2026-12-01",
-     "endsAt": "2026-12-19"
-    },
-    {
-     "company": "Zen Air",
-     "am": "Zeus Acosta",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2025-09-19, ends 2026-12-19 mid-term",
-     "mrr": 749,
-     "requested": "2026-11-10",
-     "endsAt": "2026-12-19"
-    },
-    {
-     "company": "Discount Plumbing Rooter Inc.",
-     "am": "Adonis Cermeno",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 700,
-     "requested": "2026-10-29",
      "endsAt": "2026-12-19"
     },
     {
@@ -582,11 +594,11 @@
    "count": 22,
    "mrr": 18395.88
   },
-  "lostSoFar": 29153,
-  "lostSigma": 12593,
-  "retainedSoFar": 0.96,
+  "lostSoFar": 31502,
+  "lostSigma": 15482,
+  "retainedSoFar": 0.957,
   "retainedIfAllEnd": 0.938,
-  "eomMrr": 730113.74,
+  "eomMrr": 731613.74,
   "trailing": [
    {
     "month": "2026-10",

@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-20T12:47:58.198Z",
+  "builtAt": "2026-12-20T13:47:56.913Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -123,7 +123,7 @@
    ]
   },
   "ytd": {
-   "total": 418065.01,
+   "total": 419015.01,
    "mediums": [
     {
      "medium": "Events",
@@ -132,7 +132,7 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 177584.75,
+     "credited": 178434.75,
      "deals": 188
     },
     {
@@ -147,7 +147,7 @@
     },
     {
      "medium": "Account Manager",
-     "credited": 2016.61,
+     "credited": 2116.61,
      "deals": 5
     },
     {
