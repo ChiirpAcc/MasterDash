@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-21T22:48:12.250Z",
+  "builtAt": "2026-12-21T23:47:56.900Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -603,7 +603,7 @@
    "mrr": 18395.88
   },
   "lostSoFar": 33902,
-  "lostSigma": 16182,
+  "lostSigma": 15642,
   "retainedSoFar": 0.954,
   "retainedIfAllEnd": 0.938,
   "eomMrr": 731613.74,

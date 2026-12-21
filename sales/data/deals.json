@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-21T22:48:12.250Z",
+  "builtAt": "2026-12-21T23:47:56.900Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -4204,7 +4204,7 @@
    "status": "Collected",
    "creditedMonth": "2026-07",
    "collectedDate": "",
-   "credited": 1500,
+   "credited": 650,
    "daysToCollect": 0,
    "waitingDays": null,
    "billsThisMonth": false,
@@ -4212,7 +4212,7 @@
    "issueDays": null,
    "waitWhy": "",
    "expect": null,
-   "cash": 2350,
+   "cash": 1500,
    "failDay": ""
   },
   {
@@ -6031,7 +6031,7 @@
    "status": "Collected",
    "creditedMonth": "2026-10",
    "collectedDate": "",
-   "credited": 700,
+   "credited": 600,
    "daysToCollect": 0,
    "waitingDays": null,
    "billsThisMonth": false,
@@ -6039,7 +6039,7 @@
    "issueDays": null,
    "waitWhy": "",
    "expect": null,
-   "cash": 800,
+   "cash": 700,
    "failDay": ""
   },
   {

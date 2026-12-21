@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-21T22:48:12.250Z",
+  "builtAt": "2026-12-21T23:47:56.900Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -37,10 +37,10 @@
  },
  "team": {
   "thisMonth": {
-   "credited": 34997.5,
+   "credited": 35009.5,
    "newCredited": 30954.5,
-   "dlcCredited": 2088,
-   "dlcCount": 173,
+   "dlcCredited": 2100,
+   "dlcCount": 174,
    "expCredited": 1955,
    "dealsCollected": 24,
    "dealsWon": 22,
@@ -61,26 +61,26 @@
    "avgDaysToCollect": 15
   },
   "qtd": {
-   "credited": 101770.94,
+   "credited": 101682.94,
    "newCredited": 87604.98,
-   "dlcCredited": 3456,
-   "dlcCount": 286,
-   "expCredited": 10709.96,
+   "dlcCredited": 3468,
+   "dlcCount": 287,
+   "expCredited": 10609.96,
    "dealsCollected": 84,
    "dealsWon": 77,
-   "inPeriodCredited": 80214.98,
+   "inPeriodCredited": 80114.98,
    "booked": 103188.65,
    "avgDaysToCollect": 18
   },
   "ytd": {
-   "credited": 422471.01,
-   "newCredited": 396762.55,
-   "dlcCredited": 3456,
-   "dlcCount": 286,
-   "expCredited": 22252.46,
+   "credited": 421533.01,
+   "newCredited": 395912.55,
+   "dlcCredited": 3468,
+   "dlcCount": 287,
+   "expCredited": 22152.46,
    "dealsCollected": 414,
    "dealsWon": 472,
-   "inPeriodCredited": 419015.01,
+   "inPeriodCredited": 418065.01,
    "booked": 577806.94,
    "avgDaysToCollect": 8
   },
@@ -203,14 +203,14 @@
     "avgDaysToCollect": 3
    },
    "ytd": {
-    "credited": 107527,
-    "newCredited": 105527,
+    "credited": 106677,
+    "newCredited": 104677,
     "dlcCredited": 0,
     "dlcCount": 0,
     "expCredited": 2000,
     "dealsCollected": 92,
     "dealsWon": 102,
-    "inPeriodCredited": 107527,
+    "inPeriodCredited": 106677,
     "booked": 142948,
     "avgDaysToCollect": 3
    },
@@ -256,26 +256,26 @@
     "avgDaysToCollect": 0
    },
    "qtd": {
-    "credited": 17904.98,
+    "credited": 17804.98,
     "newCredited": 16099.98,
     "dlcCredited": 0,
     "dlcCount": 0,
-    "expCredited": 1805,
+    "expCredited": 1705,
     "dealsCollected": 20,
     "dealsWon": 23,
-    "inPeriodCredited": 15654.98,
+    "inPeriodCredited": 15554.98,
     "booked": 24796.65,
     "avgDaysToCollect": 6
    },
    "ytd": {
-    "credited": 79145.23,
+    "credited": 79045.23,
     "newCredited": 72861.73,
     "dlcCredited": 0,
     "dlcCount": 0,
-    "expCredited": 6283.5,
+    "expCredited": 6183.5,
     "dealsCollected": 103,
     "dealsWon": 119,
-    "inPeriodCredited": 79145.23,
+    "inPeriodCredited": 79045.23,
     "booked": 125537.9,
     "avgDaysToCollect": 8
    },
@@ -297,10 +297,10 @@
   },
   {
    "thisMonth": {
-    "credited": 2088,
+    "credited": 2100,
     "newCredited": 0,
-    "dlcCredited": 2088,
-    "dlcCount": 173,
+    "dlcCredited": 2100,
+    "dlcCount": 174,
     "expCredited": 0,
     "dealsCollected": 0,
     "dealsWon": 0,
@@ -321,10 +321,10 @@
     "avgDaysToCollect": null
    },
    "qtd": {
-    "credited": 3456,
+    "credited": 3468,
     "newCredited": 0,
-    "dlcCredited": 3456,
-    "dlcCount": 286,
+    "dlcCredited": 3468,
+    "dlcCount": 287,
     "expCredited": 0,
     "dealsCollected": 0,
     "dealsWon": 0,
@@ -333,10 +333,10 @@
     "avgDaysToCollect": null
    },
    "ytd": {
-    "credited": 3456,
+    "credited": 3468,
     "newCredited": 0,
-    "dlcCredited": 3456,
-    "dlcCount": 286,
+    "dlcCredited": 3468,
+    "dlcCount": 287,
     "expCredited": 0,
     "dealsCollected": 0,
     "dealsWon": 0,
@@ -567,9 +567,9 @@
     "newLogos": 21,
     "reactivated": 0,
     "reactivations": 0,
-    "churned": 37761.25,
-    "churnedAccounts": 40,
-    "net": -14324.25,
+    "churned": 36371.25,
+    "churnedAccounts": 38,
+    "net": -12934.25,
     "atRisk": 36180.5
    }
   },
@@ -579,8 +579,8 @@
    "now": {
     "dealsWon": 6,
     "bookedMrr": 10150,
-    "dlcPaid": 48,
-    "dlcAmount": 576
+    "dlcPaid": 49,
+    "dlcAmount": 588
    },
    "prev": {
     "dealsWon": 9,
@@ -592,8 +592,8 @@
    "now30": {
     "dealsWon": 35,
     "bookedMrr": 45072,
-    "dlcPaid": 243,
-    "dlcAmount": 2940
+    "dlcPaid": 244,
+    "dlcAmount": 2952
    },
    "prev30": {
     "dealsWon": 30,
