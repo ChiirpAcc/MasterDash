@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-21T12:47:47.186Z",
+  "builtAt": "2026-12-21T13:48:23.228Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,38 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 745562.74,
-  "dataThrough": "2026-12-19",
+  "current": 743162.74,
+  "dataThrough": "2026-12-20",
   "churned": {
-   "count": 32,
-   "mrr": 31502,
+   "count": 34,
+   "mrr": 33902,
    "rows": [
+    {
+     "company": "Captain Cool Cooling & Heating",
+     "am": "Zeus Acosta",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 700,
+     "requested": "2026-12-02",
+     "ended": "2026-12-20",
+     "unexpected": false,
+     "customers": [
+      "cus_Or7KfKCPcOADI4"
+     ]
+    },
+    {
+     "company": "Mechanical Technologies",
+     "am": "Luciana Flores",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 1700,
+     "requested": "2026-12-01",
+     "ended": "2026-12-20",
+     "unexpected": false,
+     "customers": [
+      "cus_PlzM7ylPzj7vF3"
+     ]
+    },
     {
      "company": "Discount Plumbing Rooter Inc.",
      "am": "Adonis Cermeno",
@@ -468,27 +494,9 @@
    "mrr": 13160
   },
   "endingThisMonth": {
-   "count": 13,
-   "mrr": 13949,
+   "count": 11,
+   "mrr": 11549,
    "rows": [
-    {
-     "company": "Captain Cool Cooling & Heating",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 700,
-     "requested": "2026-12-02",
-     "endsAt": "2026-12-19"
-    },
-    {
-     "company": "Mechanical Technologies",
-     "am": "Luciana Flores",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 1700,
-     "requested": "2026-12-01",
-     "endsAt": "2026-12-19"
-    },
     {
      "company": "Pipes & Plugs",
      "am": "Adonis Cermeno",
@@ -594,9 +602,9 @@
    "count": 22,
    "mrr": 18395.88
   },
-  "lostSoFar": 31502,
-  "lostSigma": 15482,
-  "retainedSoFar": 0.957,
+  "lostSoFar": 33902,
+  "lostSigma": 16182,
+  "retainedSoFar": 0.954,
   "retainedIfAllEnd": 0.938,
   "eomMrr": 731613.74,
   "trailing": [
