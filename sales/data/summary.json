@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-22T08:47:51.033Z",
+  "builtAt": "2026-12-22T09:47:59.248Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -349,8 +349,8 @@
     "dealAmount": 0,
     "dlcCount": 2,
     "dlcAmount": 24,
-    "dlcLaterCount": 5,
-    "dlcLaterAmount": 60,
+    "dlcLaterCount": 4,
+    "dlcLaterAmount": 48,
     "amount": 24
    },
    "awaiting": {
