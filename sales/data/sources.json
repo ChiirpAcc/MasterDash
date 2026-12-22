@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-22T13:47:48.857Z",
+  "builtAt": "2026-12-22T14:47:50.173Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -38,12 +38,12 @@
  "sources": {
   "month": "2026-12",
   "thisMonth": {
-   "total": 32909.5,
+   "total": 36659.5,
    "mediums": [
     {
      "medium": "Events",
-     "credited": 4355,
-     "deals": 3
+     "credited": 8105,
+     "deals": 4
     },
     {
      "medium": "Partners and referrals",
@@ -85,6 +85,12 @@
      "deals": 2
     },
     {
+     "source": "2026 - Qualified Remodeler Top 500",
+     "medium": "Events",
+     "credited": 3750,
+     "deals": 1
+    },
+    {
      "source": "Website",
      "medium": "Digital",
      "credited": 3000,
@@ -113,22 +119,16 @@
      "medium": "Events",
      "credited": 2000,
      "deals": 1
-    },
-    {
-     "source": "Webinar - KickCharge",
-     "medium": "Webinars",
-     "credited": 1600,
-     "deals": 1
     }
    ]
   },
   "ytd": {
-   "total": 418065.01,
+   "total": 421815.01,
    "mediums": [
     {
      "medium": "Events",
-     "credited": 101699.32,
-     "deals": 91
+     "credited": 105449.32,
+     "deals": 92
     },
     {
      "medium": "Partners and referrals",
@@ -259,6 +259,10 @@
    {
     "day": "2026-12-19",
     "amount": 2500
+   },
+   {
+    "day": "2026-12-21",
+    "amount": 3750
    }
   ]
  }
