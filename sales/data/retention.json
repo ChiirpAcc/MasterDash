@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v100",
-  "builtAt": "2026-12-22T12:49:11.896Z",
+  "builtAt": "2026-12-22T13:47:48.857Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,64 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 743162.74,
-  "dataThrough": "2026-12-20",
+  "current": 738562.74,
+  "dataThrough": "2026-12-22",
   "churned": {
-   "count": 34,
-   "mrr": 33902,
+   "count": 38,
+   "mrr": 39002,
    "rows": [
+    {
+     "company": "All County Plumbing and Leak",
+     "am": "",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 500,
+     "requested": "2026-12-04",
+     "ended": "2026-12-21",
+     "unexpected": false,
+     "customers": [
+      "cus_UYiOqhuLcrORP1"
+     ]
+    },
+    {
+     "company": "FOREST FRESH HOME SOLUTION",
+     "am": "Logun Williamson",
+     "kind": "Opt-out",
+     "kindWhy": "asked 2026-11-23, within the 3-month opt-out from 2026-08-21",
+     "mrr": 1000,
+     "requested": "2026-11-23",
+     "ended": "2026-12-21",
+     "unexpected": false,
+     "customers": [
+      "cus_V7EmZ7TmVXVSVl"
+     ]
+    },
+    {
+     "company": "Pipes & Plugs",
+     "am": "Adonis Cermeno",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-04-21, ends 2026-12-21 mid-term",
+     "mrr": 1100,
+     "requested": "2026-12-12",
+     "ended": "2026-12-21",
+     "unexpected": false,
+     "customers": [
+      "cus_SAiwUjLzltbv6i"
+     ]
+    },
+    {
+     "company": "Radlee Heating and Cooling",
+     "am": "Chandria Fairbanks",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2026-08-19, ends 2026-12-21 mid-term",
+     "mrr": 2500,
+     "requested": "2026-12-21",
+     "ended": "2026-12-21",
+     "unexpected": true,
+     "customers": [
+      "cus_V6Uhw6my2K0lNX"
+     ]
+    },
     {
      "company": "Captain Cool Cooling & Heating",
      "am": "Zeus Acosta",
@@ -490,40 +542,13 @@
    ]
   },
   "unexpected": {
-   "count": 9,
-   "mrr": 13160
+   "count": 10,
+   "mrr": 15660
   },
   "endingThisMonth": {
-   "count": 11,
-   "mrr": 11549,
+   "count": 9,
+   "mrr": 9949,
    "rows": [
-    {
-     "company": "Pipes & Plugs",
-     "am": "Adonis Cermeno",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2025-04-21, ends 2026-12-20 mid-term",
-     "mrr": 1100,
-     "requested": "2026-12-12",
-     "endsAt": "2026-12-20"
-    },
-    {
-     "company": "All County Plumbing and Leak",
-     "am": "",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 500,
-     "requested": "2026-12-04",
-     "endsAt": "2026-12-21"
-    },
-    {
-     "company": "FOREST FRESH HOME SOLUTION",
-     "am": "Logun Williamson",
-     "kind": "Opt-out",
-     "kindWhy": "asked 2026-11-23, within the 3-month opt-out from 2026-08-21",
-     "mrr": 1000,
-     "requested": "2026-11-23",
-     "endsAt": "2026-12-21"
-    },
     {
      "company": "All-Temp Heating & Cooling LLC",
      "am": "Zeus Acosta",
@@ -550,6 +575,15 @@
      "mrr": 650,
      "requested": "2026-12-15",
      "endsAt": "2026-12-26"
+    },
+    {
+     "company": "Dryer Vent Pro",
+     "am": "Adonis Cermeno",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2026-02-27, ends 2026-12-27 mid-term",
+     "mrr": 1000,
+     "requested": "2026-12-21",
+     "endsAt": "2026-12-27"
     },
     {
      "company": "Gillette Services",
@@ -599,14 +633,14 @@
    ]
   },
   "endingLater": {
-   "count": 22,
-   "mrr": 18395.88
+   "count": 25,
+   "mrr": 20895.88
   },
-  "lostSoFar": 33902,
-  "lostSigma": 15642,
-  "retainedSoFar": 0.954,
-  "retainedIfAllEnd": 0.938,
-  "eomMrr": 731613.74,
+  "lostSoFar": 39002,
+  "lostSigma": 17742,
+  "retainedSoFar": 0.947,
+  "retainedIfAllEnd": 0.933,
+  "eomMrr": 728613.74,
   "trailing": [
    {
     "month": "2026-10",
