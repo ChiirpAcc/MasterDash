@@ -157,7 +157,9 @@
   .feedhead span { color: var(--muted); font-size: calc(var(--u) * .95); }
   .win { position: relative; overflow: hidden; min-height: 0; -webkit-mask-image: linear-gradient(transparent, #000 6%, #000 88%, transparent); mask-image: linear-gradient(transparent, #000 6%, #000 88%, transparent); }
   .list { list-style: none; margin: 0; padding: 0; }
-  .list.moving { animation: feed var(--feedtime, 90s) linear infinite; }
+  /* a rep's list: rest at the top, glide down once to the last row, rest there (timed to that rep's turn) */
+  @keyframes pan { 0%, 14% { transform: translateY(0); } 84%, 100% { transform: translateY(calc(-1 * var(--pan, 0px))); } }
+  .list.moving { animation: pan var(--feedtime, 20s) linear infinite; }
   .list li { display: grid; grid-template-columns: calc(var(--u) * .45) minmax(0, 1fr) auto; gap: calc(var(--u) * .2) calc(var(--u) * 1); padding: calc(var(--u) * .95) calc(var(--u) * 1.6); border-top: 1px solid var(--rule); align-items: center; }
   .list .tick { width: calc(var(--u) * .45); height: calc(var(--u) * 2.1); border-radius: 99px; grid-row: 1 / span 2; }
   .list .co { font-weight: 600; font-size: calc(var(--u) * 1.1); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -232,7 +234,7 @@
 
   /* ---------- screen 2: retention */
   .s2main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.5fr); gap: calc(var(--u) * 2.2); min-height: 0; }
-  .s2right { display: grid; grid-template-rows: auto minmax(0, 1fr) auto minmax(0, 1.35fr); gap: calc(var(--u) * .8); min-height: 0; border-left: 1px solid var(--rule); padding-left: calc(var(--u) * 2.2); }
+  .s2right { display: grid; grid-template-rows: auto auto minmax(0, 1fr) auto minmax(0, 1.35fr); gap: calc(var(--u) * .8); min-height: 0; border-left: 1px solid var(--rule); padding-left: calc(var(--u) * 2.2); }
   .rhead { display: flex; align-items: baseline; gap: calc(var(--u) * .9); padding-bottom: calc(var(--u) * .45); border-bottom: 1px solid var(--rule); }
   .rhead::before { content: ''; align-self: center; width: calc(var(--u) * .45); height: calc(var(--u) * 1.6); border-radius: 99px; background: var(--soft); }
   .rhead.lost::before { background: var(--late); } .rhead.soon::before { background: var(--dlc); }
@@ -244,11 +246,20 @@
   .cards.moving { animation: feed var(--feedtime, 90s) linear infinite; }
   .cards li { background: var(--raised); border-left: calc(var(--u) * .3) solid var(--soft); border-radius: calc(var(--u) * .45); padding: calc(var(--u) * .65) calc(var(--u) * 1); min-width: 0; }
   .cards li.pad { visibility: hidden; }
-  .cards li.lost { border-left-color: var(--late); } .cards li.sudden { border-left-color: var(--dlc); } .cards li.near { border-left-color: var(--dlc); }
+  .cards li.lost { border-left-color: var(--deal); } .cards li.sudden { border-left-color: var(--late); } .cards li.near { border-left-color: var(--dlc); }
   .cards .co { display: block; font-weight: 600; font-size: calc(var(--u) * 1.1); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .cards .ln { display: flex; justify-content: space-between; align-items: baseline; gap: .6em; margin-top: calc(var(--u) * .2); }
   .cards .dt { color: var(--muted); font-size: calc(var(--u) * .92); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .cards li.near .dt, .cards li.sudden .dt { color: var(--dlc); }
+  .cards li.near .dt { color: var(--dlc); } .cards li.sudden .dt { color: var(--late); }
+  /* churned this month, split: scheduled (gave notice) and unscheduled (off the same day they asked) */
+  .split { display: grid; gap: calc(var(--u) * .5); }
+  .split .sbar { display: flex; gap: calc(var(--u) * .2); height: calc(var(--u) * .8); }
+  .split .sbar i { display: block; border-radius: calc(var(--u) * .2); min-width: 0; }
+  .split .sleg { display: flex; justify-content: space-between; gap: 1.5em; font-size: calc(var(--u) * 1.05); color: var(--muted); white-space: nowrap; }
+  .split .sleg span i { display: inline-block; width: .75em; height: .75em; border-radius: .2em; margin-right: .5em; }
+  .split .sleg b { color: var(--text); font-weight: 720; font-size: 1.45em; margin: 0 .35em; }
+  .split .sleg em { font-style: normal; color: var(--soft); font-weight: 650; }
+  .split .sch { background: var(--deal); } .split .uns { background: var(--late); }
   .cards .dt .am { color: var(--soft); }
   .paynote { margin-top: calc(var(--u) * .6); color: var(--soft); font-size: calc(var(--u) * 1.15); }
   .cards li { position: relative; }
@@ -440,6 +451,7 @@
     <section class="kept" aria-label="MRR kept this month" id="r-kept"></section>
     <section class="s2right" aria-label="Churned and pending cancellations">
       <div class="rhead lost" id="r-lostsum"></div>
+      <div class="split" id="r-split"></div>
       <div class="win"><ul class="cards" id="r-lost"></ul></div>
       <div class="rhead soon" id="r-soonsum"></div>
       <div class="win"><ul class="cards" id="r-soon"></ul></div>
@@ -472,7 +484,7 @@
     });
   }
   // Scrolling: 20% faster than the original pace, and a data refresh never restarts a scroll.
-  var SPEED = 0.7;   // scroll speed for the banner and every scrolling list (1 = base; was 1.2, people found it too fast)
+  var SPEED = 0.7;   // scroll speed for the banner and the retention cards (1 = base; was 1.2, people found it too fast)
   function loopPos(el) {            // how far through its loop a scroll is (0 to 1), or null
     var a = el.getAnimations && el.getAnimations()[0];
     if (!a || a.currentTime == null) return null;
@@ -483,22 +495,31 @@
     requestAnimationFrame(function () { var a = el.getAnimations && el.getAnimations()[0];
       if (a) a.currentTime = pos * a.effect.getTiming().duration; });
   }
-  // Returns the seconds one full pass of the scroll takes (0 when the list fits and does not scroll).
-  // restart: start the scroll from the top (a new rep in the spotlight) instead of where it was.
-  function fillList(ul, rows, make, empty, secsPerRow, restart) {
-    var pos = restart ? null : loopPos(ul);
+  // One rep's list. Returns how far it has to glide to show its last row (0 when everything fits).
+  // Every row is on screen once per turn; timeLists() then sets the pace.
+  // restart: start from the top (a new rep in the spotlight) instead of where it was.
+  function fillList(ul, rows, make, empty, restart) {
+    var pos = restart ? null : loopPos(ul), box = ul.parentNode;
     ul.replaceChildren(); ul.classList.remove('moving');
-    if (!rows.length) { ul.appendChild(el('li', 'empty', empty)); return 0; }
-    var box = ul.parentNode;
+    if (!rows.length) { ul.appendChild(el('li', 'empty', empty)); return { ul: ul, dist: 0 }; }
     rows.forEach(function (r) { ul.appendChild(make(r)); });
-    if (ul.scrollHeight > box.clientHeight + 4) {              // scroll only when it doesn't fit
-      rows.forEach(function (r) { ul.appendChild(make(r)); });
-      var secs = Math.max(40, rows.length * (secsPerRow || 8)) / SPEED;
-      ul.style.setProperty('--feedtime', secs.toFixed(1) + 's'); ul.classList.add('moving');
-      if (restart) { void ul.offsetWidth; } else resumeAt(ul, pos);
-      return secs;
-    }
-    return 0;
+    var over = ul.scrollHeight - box.clientHeight;
+    // the bottom of the box fades out, so go a little past the end to bring the last row clear of the fade
+    return { ul: ul, pos: pos, dist: over > 4 ? Math.ceil(over + box.clientHeight * 0.12) : 0 };
+  }
+  // How long this rep stays up, in seconds, with all three lists timed to that turn.
+  // Long lists get more time, up to REP_MAX; past that they move faster, so every rep still gets a turn.
+  var REP_MIN = 14, REP_MAX = 26, REP_PACE = 2;   // REP_PACE = glide speed (screen units a second; higher = faster)
+  function timeLists(lists, most) {
+    var far = Math.max.apply(null, lists.map(function (l) { return l.dist; }));
+    var u = Math.min(window.innerWidth / 100, window.innerHeight * 0.0175);
+    var secs = far ? Math.ceil(Math.max(REP_MIN, Math.min(REP_MAX, far / (u * REP_PACE) / 0.7))) : Math.min(REP_MIN, 8 + 2 * most);
+    lists.forEach(function (l) {
+      if (!l.dist) return;
+      l.ul.style.setProperty('--pan', l.dist + 'px'); l.ul.style.setProperty('--feedtime', (secs + 1.5) + 's');
+      void l.ul.offsetWidth; l.ul.classList.add('moving'); resumeAt(l.ul, l.pos);
+    });
+    return secs;
   }
 
 
@@ -596,13 +617,13 @@
     var foot = $('foot'); foot.replaceChildren();
     var fl = el('div', 'foot narrow');
     fl.appendChild(el('span', null, 'Revenue counts in the month it\u2019s collected: a deal\u2019s first month of MRR when the customer first pays. 10DLC fees are not MRR. ' +
-      'Each rep stays up until their lists scroll through.' + (orphanIssues ? ' ' + plural(orphanIssues, 'first-payment issue is', 'first-payment issues are') + ' on deals with no rep: see the Data Issues tab.' : '')));
+      'Every rep gets a turn each time this screen comes up.' + (orphanIssues ? ' ' + plural(orphanIssues, 'first-payment issue is', 'first-payment issues are') + ' on deals with no rep: see the Data Issues tab.' : '')));
     var key = el('span', 'key'); var k1 = el('span'); k1.appendChild(el('i')); k1.appendChild(document.createTextNode('Collected'));
     var k2 = el('span'); k2.appendChild(el('i', 'hatch')); k2.appendChild(document.createTextNode('Expected this month')); key.appendChild(k1); key.appendChild(k2);
     fl.appendChild(key); foot.appendChild(fl);
   }
 
-  // ======================================================= spotlight: one rep at a time, 20 seconds each
+  // ======================================================= spotlight: one rep at a time (see timeLists for how long)
   var spot = { order: [], data: {}, idx: 0, current: null, mk: '', dwell: 20, elapsed: 0 };
   // Every time the sales screen comes round it starts at the first rep and shows every rep in turn
   // (see the slide clock below), so no rep is ever skipped and nothing needs remembering across reloads.
@@ -635,23 +656,20 @@
         li.appendChild(el('span', 'co', d.company || 'Unnamed company')); li.appendChild(el('span', 'v wide', money.format(d.credited)));
         li.appendChild(el('span', 'why', (d.type === 'Expansion' ? 'Expansion, ' : '') + (d.collectedDate ? 'paid ' + day(d.collectedDate) : 'paid in ' + monthOf(spot.mk))));
         li.appendChild(el('span', 'side', '')); return li;
-      }, 'Nothing paid yet this month.', 7, fresh));
+      }, 'Nothing paid yet this month.', fresh));
       passes.push(fillList($('sp-due'), S2.due, function (d) {
         var li = el('li'); var tk = el('span', 'tick hatch'); tk.style.backgroundColor = C.deal; li.appendChild(tk);
         var exp = d.expect != null ? d.expect : (d.booked || 0);
         li.appendChild(el('span', 'co', d.company || 'Unnamed company')); li.appendChild(el('span', 'v wide', money.format(exp)));
         li.appendChild(el('span', 'why', 'won ' + day(d.close) + (d.expect != null && d.expect !== d.booked ? ', increase on ' + money.format(d.booked) + ' deal' : ''))); li.appendChild(el('span', 'side', '')); return li;
-      }, 'Nothing else due this month.', 7, fresh));
+      }, 'Nothing else due this month.', fresh));
       passes.push(fillList($('sp-iss'), S2.issues, function (d) {
         var bad = /failed|stuck/i.test(d.issue);
         var li = el('li'); var tk = el('span', 'tick'); tk.style.background = bad ? 'var(--late)' : 'var(--dlc)'; li.appendChild(tk);
         li.appendChild(el('span', 'co', d.company || 'Unnamed company')); li.appendChild(el('span', 'v wide', money.format(d.booked || 0)));
         li.appendChild(el('span', 'why' + (bad ? ' bad' : ''), d.issue + (d.issueDays != null ? ', ' + d.issueDays + 'd' : ''))); li.appendChild(el('span', 'side', '')); return li;
-      }, 'No first-payment problems.', 7, fresh));
-      // How long this rep stays up: until the longest scrolling list has gone all the way round once;
-      // when nothing scrolls, 8 s plus 2 s per row on the longest list (at most 20 s).
-      var longest = Math.max.apply(null, passes);
-      spot.dwell = longest > 0 ? longest : Math.min(20, 8 + 2 * most);
+      }, 'No first-payment problems.', fresh));
+      spot.dwell = timeLists(passes, most);
       if (fresh) spot.elapsed = 0;
       // dots and the race highlight
       var dots = $('spotdots'); dots.replaceChildren(); spot.order.forEach(function (n, i) { dots.appendChild(el('i', i === spot.idx ? 'on' : '')); });
@@ -820,10 +838,25 @@
     }
     var lk = kinds(Rt.churned.rows || []), sk = kinds(Rt.endingThisMonth.rows || []);
     head('r-lostsum', 'Churned this month', Rt.churned.mrr,
-         plural(Rt.churned.count, 'account', 'accounts') + (lk ? ': ' + lk : (Rt.unexpected.count ? ', ' + money.format(Rt.unexpected.mrr) + ' without notice' : '')));
+         plural(Rt.churned.count, 'account', 'accounts') + (lk ? ': ' + lk : ''));
+    // Scheduled = asked to cancel before the day billing ended. Unscheduled = turned off the day they
+    // asked, or with no request on record.
+    var unsched = function (r) { return !r.requested || !r.ended || r.requested >= r.ended; };
+    var split = $('r-split'), part = { sch: { n: 0, mrr: 0 }, uns: { n: 0, mrr: 0 } }; split.replaceChildren();
+    (Rt.churned.rows || []).forEach(function (r) { var p = part[unsched(r) ? 'uns' : 'sch']; p.n++; p.mrr += r.mrr || 0; });
+    var both = part.sch.mrr + part.uns.mrr;
+    if (both > 0) {
+      var sb = el('div', 'sbar'), sl = el('div', 'sleg'), schPct = Math.round(100 * part.sch.mrr / both);
+      [['sch', 'Scheduled', schPct], ['uns', 'Unscheduled', 100 - schPct]].forEach(function (x) {
+        var p = part[x[0]], seg = el('i', x[0]), it = el('span'); seg.style.flex = p.mrr + ' 1 0'; if (p.mrr) sb.appendChild(seg);
+        it.appendChild(el('i', x[0])); it.appendChild(document.createTextNode(x[1])); it.appendChild(el('b', 'wide', money.format(p.mrr)));
+        it.appendChild(el('em', null, x[2] + '%')); it.appendChild(document.createTextNode(', ' + plural(p.n, 'account', 'accounts'))); sl.appendChild(it);
+      });
+      split.appendChild(sb); split.appendChild(sl);
+    }
     var lost = (Rt.churned.rows || []).slice().sort(function (a, b) { return (b.ended || '') < (a.ended || '') ? -1 : (b.ended || '') > (a.ended || '') ? 1 : (b.mrr || 0) - (a.mrr || 0); });
     fillCards($('r-lost'), lost, function (r) {
-      return card(r.unexpected ? 'sudden' : 'lost', r.company, 'Ended ' + day(r.ended) + (r.unexpected ? ', no notice' : ''), r.mrr, amOf(r), r.kind);
+      return card(unsched(r) ? 'sudden' : 'lost', r.company, (unsched(r) ? 'Unscheduled ' : 'Ended ') + day(r.ended), r.mrr, amOf(r), r.kind);
     }, 'No accounts lost this month.');
     head('r-soonsum', 'Pending cancellation', Rt.endingThisMonth.mrr, plural(Rt.endingThisMonth.count, 'account', 'accounts') + (sk ? ': ' + sk : ' set to end by month end, soonest first'));
     var soonCut = (function () { var d = new Date(); d.setDate(d.getDate() + 3); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); })();
@@ -844,7 +877,7 @@
         l3.appendChild(document.createTextNode(' = ' + money.format(Rt.current) + ' MRR now \u2212 ' + money.format(Rt.endingThisMonth.mrr) + ' set to end = ')); l3.appendChild(el('b', null, money.format(Rt.eomMrr))); }
       f.appendChild(l1); f.appendChild(l2); f.appendChild(l3); note.appendChild(f);
     }
-    note.appendChild(el('div', null, 'From the Weekly Revenue Report. MRR lost = the churned list. 10DLC fees are not MRR. Without notice = turned off the same day it was asked. Pending dates are the cancellation dates in Stripe.'));
+    note.appendChild(el('div', null, 'From the Weekly Revenue Report. MRR lost = the churned list. 10DLC fees are not MRR. Scheduled = asked to cancel before the end date. Unscheduled = turned off the same day they asked. Pending dates are the cancellation dates in Stripe.'));
   }
 
   // ======================================================= fitting text to any screen
@@ -958,7 +991,7 @@
   }
   // ---- slide clock (one tick a second)
   // The other screens stay up 40 s each. The sales screen stays up until EVERY rep has had a full turn
-  // (each rep stays until their lists scroll through once), always starting from the first rep, and only
+  // (14 to 26 s each, long enough for their lists to glide through once), always starting from the first rep, and only
   // then moves on. Before, the screens switched every 40 s no matter what, so a visit to the sales screen
   // often showed only one rep. The lists only scroll while the sales screen is up.
   // The bar along the bottom fills over the time the current slide (or, on the sales screen, the current rep) stays up.
