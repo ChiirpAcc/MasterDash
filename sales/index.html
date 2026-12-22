@@ -322,6 +322,10 @@
   .srow .yr { grid-column: 1 / -1; color: var(--muted); font-size: calc(var(--u) * .88); }
   .s2note { color: var(--muted); font-size: calc(var(--u) * .75); border-top: 1px solid var(--rule); padding-top: calc(var(--u) * .6); }
   .s2note .formula { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: calc(var(--u) * 1.6); color: var(--soft); font-size: calc(var(--u) * .78); line-height: 1.4; margin-bottom: calc(var(--u) * .35); }
+  .s2note .defs { display: flex; flex-wrap: wrap; gap: calc(var(--u) * .3) calc(var(--u) * 2.4); color: var(--soft); font-size: calc(var(--u) * 1.05); margin-bottom: calc(var(--u) * .6); }
+  .s2note .defs i { display: inline-block; width: .75em; height: .75em; border-radius: .2em; margin-right: .5em; }
+  .s2note .defs .sch { background: var(--deal); } .s2note .defs .uns { background: var(--late); }
+  .s2note .defs b { color: var(--text); font-weight: 680; }
   .s2note .formula b { color: var(--text); font-weight: 650; }
 
   /* ---------- new sale celebration: "gold rush" (both screens) */
@@ -867,6 +871,12 @@
 
     // The retention arithmetic with this month's values, then the general notes.
     var note = $('r-note'); note.replaceChildren();
+    var defs = el('div', 'defs');
+    [['sch', 'Scheduled', ' = asked to cancel before their last day, so we had notice.'],
+     ['uns', 'Unscheduled', ' = turned off the same day they asked, or no request on record.']].forEach(function (x) {
+      var d = el('span'); d.appendChild(el('i', x[0])); d.appendChild(el('b', null, x[1])); d.appendChild(document.createTextNode(x[2])); defs.appendChild(d);
+    });
+    note.appendChild(defs);
     if (Rt.bom) {
       var f = el('div', 'formula'), lostV = Rt.lostSoFar != null ? Rt.lostSoFar : Rt.churned.mrr;
       var l1 = el('div'); l1.appendChild(el('b', null, 'MRR kept'));
@@ -877,7 +887,7 @@
         l3.appendChild(document.createTextNode(' = ' + money.format(Rt.current) + ' MRR now \u2212 ' + money.format(Rt.endingThisMonth.mrr) + ' set to end = ')); l3.appendChild(el('b', null, money.format(Rt.eomMrr))); }
       f.appendChild(l1); f.appendChild(l2); f.appendChild(l3); note.appendChild(f);
     }
-    note.appendChild(el('div', null, 'From the Weekly Revenue Report. MRR lost = the churned list. 10DLC fees are not MRR. Scheduled = asked to cancel before the end date. Unscheduled = turned off the same day they asked. Pending dates are the cancellation dates in Stripe.'));
+    note.appendChild(el('div', null, 'From the Weekly Revenue Report. MRR lost = the churned list. 10DLC fees are not MRR. Pending dates are the cancellation dates in Stripe.'));
   }
 
   // ======================================================= fitting text to any screen
