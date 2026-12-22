@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "sk-v103",
-  "builtAt": "2026-12-22T22:11:49.645Z",
+  "version": "sk-v104",
+  "builtAt": "2026-12-22T22:17:03.632Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -5293,7 +5293,7 @@
    "type": "New Business",
    "close": "2026-08-24",
    "booked": 1750,
-   "status": "Not paid after 60 days",
+   "status": "Awaiting first payment",
    "creditedMonth": "",
    "collectedDate": "",
    "credited": 0,
@@ -5302,7 +5302,7 @@
    "billsThisMonth": false,
    "issue": "",
    "issueDays": null,
-   "waitWhy": "",
+   "waitWhy": "fee waived in Stripe until 2027-02-04",
    "expect": null,
    "cash": 0,
    "failDay": ""
