@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v105",
-  "builtAt": "2026-12-23T12:47:48.270Z",
+  "builtAt": "2026-12-23T13:48:11.894Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -499,14 +499,14 @@
   "metrics": {
    "newMrr": 2750,
    "reactivated": 0,
-   "churned": 19848,
-   "net": -17098,
+   "churned": 20398,
+   "net": -17648,
    "newLogos": 2,
-   "churnedAccounts": 16,
-   "atRisk": 12288,
-   "pending": 27044.88,
+   "churnedAccounts": 17,
+   "atRisk": 13776,
+   "pending": 28524.88,
    "stale": 24894.5,
-   "active": 738562.74,
+   "active": 735563.74,
    "reactivations": 0
   },
   "prev": {
@@ -530,10 +530,10 @@
     "newLogos": 2,
     "reactivated": 0,
     "reactivations": 0,
-    "churned": 19848,
-    "churnedAccounts": 16,
-    "net": -17098,
-    "atRisk": 12288
+    "churned": 20398,
+    "churnedAccounts": 17,
+    "net": -17648,
+    "atRisk": 13776
    },
    "through": "2026-12-22",
    "p7": {
@@ -555,10 +555,10 @@
     "newLogos": 32,
     "reactivated": 0,
     "reactivations": 0,
-    "churned": 51335,
-    "churnedAccounts": 50,
-    "net": -11514.5,
-    "atRisk": 48759.5
+    "churned": 51885,
+    "churnedAccounts": 51,
+    "net": -12064.5,
+    "atRisk": 50247.5
    },
    "p30": {
     "from": "2026-10-24",
@@ -610,16 +610,16 @@
    "Reactivation": 2500,
    "Upgrade": 15177,
    "Downgrade": 6608.04,
-   "Cancellation": 26902,
+   "Cancellation": 27452,
    "Pending cancellation": 6709,
-   "Lapsed": 32530
+   "Lapsed": 31980
   },
   "counts": {
    "Pending cancellation": 8,
    "Upgrade": 23,
-   "Cancellation": 31,
-   "Lapsed": 33,
+   "Cancellation": 32,
    "Downgrade": 15,
+   "Lapsed": 32,
    "New": 21,
    "Reactivation": 2
   }

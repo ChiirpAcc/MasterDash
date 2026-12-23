@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v105",
-  "builtAt": "2026-12-23T12:47:48.270Z",
+  "builtAt": "2026-12-23T13:48:11.894Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,25 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 738562.74,
+  "current": 735563.74,
   "dataThrough": "2026-12-22",
   "churned": {
-   "count": 38,
-   "mrr": 39002,
+   "count": 39,
+   "mrr": 39552,
    "rows": [
+    {
+     "company": "All-Temp Heating & Cooling LLC",
+     "am": "Zeus Acosta",
+     "kind": "Month-to-month",
+     "kindWhy": "contract term 1 month",
+     "mrr": 550,
+     "requested": "2026-11-03",
+     "ended": "2026-12-22",
+     "unexpected": false,
+     "customers": [
+      "cus_LMsiaoEuTPrP2R"
+     ]
+    },
     {
      "company": "All County Plumbing and Leak",
      "am": "",
@@ -547,17 +560,8 @@
   },
   "endingThisMonth": {
    "count": 9,
-   "mrr": 9949,
+   "mrr": 10499,
    "rows": [
-    {
-     "company": "All-Temp Heating & Cooling LLC",
-     "am": "Zeus Acosta",
-     "kind": "Month-to-month",
-     "kindWhy": "contract term 1 month",
-     "mrr": 550,
-     "requested": "2026-11-03",
-     "endsAt": "2026-12-21"
-    },
     {
      "company": "Certified Clean Care",
      "am": "Luciana Flores",
@@ -575,6 +579,15 @@
      "mrr": 650,
      "requested": "2026-12-15",
      "endsAt": "2026-12-26"
+    },
+    {
+     "company": "Integrity Heating & Air",
+     "am": "Adonis Cermeno",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-04-28, ends 2026-12-27 mid-term",
+     "mrr": 1100,
+     "requested": "2026-12-22",
+     "endsAt": "2026-12-27"
     },
     {
      "company": "Dryer Vent Pro",
@@ -633,14 +646,14 @@
    ]
   },
   "endingLater": {
-   "count": 25,
-   "mrr": 20895.88
+   "count": 27,
+   "mrr": 21825.88
   },
-  "lostSoFar": 39002,
-  "lostSigma": 17742,
-  "retainedSoFar": 0.947,
-  "retainedIfAllEnd": 0.933,
-  "eomMrr": 728613.74,
+  "lostSoFar": 39552,
+  "lostSigma": 18292,
+  "retainedSoFar": 0.946,
+  "retainedIfAllEnd": 0.932,
+  "eomMrr": 725064.74,
   "trailing": [
    {
     "month": "2026-10",
