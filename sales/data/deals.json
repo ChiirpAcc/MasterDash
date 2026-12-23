@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "sk-v105",
-  "builtAt": "2026-12-23T16:49:40.200Z",
+  "version": "sk-v106",
+  "builtAt": "2026-12-23T17:47:46.734Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7179,7 +7179,7 @@
   {
    "id": "373056562903",
    "ae": "Ky Decker",
-   "company": "Ryan F. Murphy Heating & Cooling LLC",
+   "company": "Murphy Heating & Cooling LLC",
    "type": "New Business",
    "close": "2026-12-08",
    "booked": 1492,
