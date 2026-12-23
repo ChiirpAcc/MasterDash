@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v105",
-  "builtAt": "2026-12-23T14:47:48.620Z",
+  "builtAt": "2026-12-23T15:48:24.538Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -5701,7 +5701,7 @@
    "billsThisMonth": false,
    "issue": "",
    "issueDays": null,
-   "waitWhy": "fee waived in Stripe until 2027-01-23",
+   "waitWhy": "Stripe shows the first charge after month end",
    "expect": null,
    "cash": 0,
    "failDay": ""
