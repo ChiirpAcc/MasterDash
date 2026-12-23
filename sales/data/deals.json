@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-23T20:48:36.694Z",
+  "builtAt": "2026-12-23T21:50:40.525Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -6354,7 +6354,7 @@
    "issueDays": null,
    "waitWhy": "",
    "expect": null,
-   "cash": 1355,
+   "cash": 850,
    "failDay": ""
   },
   {
@@ -6480,7 +6480,7 @@
    "issueDays": null,
    "waitWhy": "",
    "expect": null,
-   "cash": 1280,
+   "cash": 425,
    "failDay": ""
   },
   {
@@ -6648,7 +6648,7 @@
    "issueDays": null,
    "waitWhy": "",
    "expect": null,
-   "cash": 1505,
+   "cash": 750,
    "failDay": ""
   },
   {
@@ -6732,7 +6732,7 @@
    "issueDays": null,
    "waitWhy": "",
    "expect": null,
-   "cash": 1750,
+   "cash": 900,
    "failDay": ""
   },
   {
@@ -6816,7 +6816,7 @@
    "issueDays": null,
    "waitWhy": "",
    "expect": null,
-   "cash": 2005,
+   "cash": 1000,
    "failDay": ""
   },
   {
@@ -6984,7 +6984,7 @@
    "issueDays": null,
    "waitWhy": "",
    "expect": null,
-   "cash": 750,
+   "cash": 747,
    "failDay": ""
   },
   {
@@ -7005,7 +7005,7 @@
    "issueDays": null,
    "waitWhy": "",
    "expect": null,
-   "cash": 750,
+   "cash": 747,
    "failDay": ""
   },
   {
@@ -7173,7 +7173,7 @@
    "issueDays": null,
    "waitWhy": "",
    "expect": null,
-   "cash": 937.5,
+   "cash": 934.5,
    "failDay": ""
   },
   {
@@ -7299,7 +7299,7 @@
    "issueDays": null,
    "waitWhy": "",
    "expect": null,
-   "cash": 3755,
+   "cash": 2500,
    "failDay": ""
   },
   {
