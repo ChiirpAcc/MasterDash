@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-24T06:48:06.150Z",
+  "builtAt": "2026-12-24T07:47:57.309Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -37,10 +37,10 @@
  },
  "team": {
   "thisMonth": {
-   "credited": 40676.5,
+   "credited": 40688.5,
    "newCredited": 34704.5,
-   "dlcCredited": 2292,
-   "dlcCount": 190,
+   "dlcCredited": 2304,
+   "dlcCount": 191,
    "expCredited": 3680,
    "dealsCollected": 28,
    "dealsWon": 22,
@@ -49,10 +49,10 @@
    "avgDaysToCollect": 14
   },
   "lastMonth": {
-   "credited": 43485.15,
+   "credited": 43473.15,
    "newCredited": 33354.15,
-   "dlcCredited": 1176,
-   "dlcCount": 97,
+   "dlcCredited": 1164,
+   "dlcCount": 96,
    "expCredited": 8955,
    "dealsCollected": 46,
    "dealsWon": 37,
@@ -96,7 +96,7 @@
    "booked": 58230.54,
    "stale": 49
   },
-  "collectionRate": 0.877,
+  "collectionRate": 0.878,
   "ae": "Team total"
  },
  "reps": [
@@ -226,7 +226,7 @@
     "booked": 11149,
     "stale": 10
    },
-   "collectionRate": 0.885,
+   "collectionRate": 0.886,
    "ae": "Blake Fenn",
    "onRoster": true
   },
@@ -291,16 +291,16 @@
     "booked": 17962.5,
     "stale": 13
    },
-   "collectionRate": 0.856,
+   "collectionRate": 0.857,
    "ae": "colton lingmann",
    "onRoster": true
   },
   {
    "thisMonth": {
-    "credited": 2292,
+    "credited": 2304,
     "newCredited": 0,
-    "dlcCredited": 2292,
-    "dlcCount": 190,
+    "dlcCredited": 2304,
+    "dlcCount": 191,
     "expCredited": 0,
     "dealsCollected": 0,
     "dealsWon": 0,
@@ -309,10 +309,10 @@
     "avgDaysToCollect": null
    },
    "lastMonth": {
-    "credited": 1176,
+    "credited": 1164,
     "newCredited": 0,
-    "dlcCredited": 1176,
-    "dlcCount": 97,
+    "dlcCredited": 1164,
+    "dlcCount": 96,
     "expCredited": 0,
     "dealsCollected": 0,
     "dealsWon": 0,
@@ -349,8 +349,8 @@
     "dealAmount": 0,
     "dlcCount": 2,
     "dlcAmount": 24,
-    "dlcLaterCount": 4,
-    "dlcLaterAmount": 48,
+    "dlcLaterCount": 2,
+    "dlcLaterAmount": 24,
     "amount": 24
    },
    "awaiting": {
@@ -574,32 +574,32 @@
    }
   },
   "sales": {
-   "from": "2026-12-17",
-   "to": "2026-12-23",
+   "from": "2026-12-18",
+   "to": "2026-12-24",
    "now": {
-    "dealsWon": 4,
-    "bookedMrr": 7100,
-    "dlcPaid": 46,
-    "dlcAmount": 552
+    "dealsWon": 3,
+    "bookedMrr": 5100,
+    "dlcPaid": 36,
+    "dlcAmount": 432
    },
    "prev": {
-    "dealsWon": 9,
-    "bookedMrr": 11380,
-    "dlcPaid": 64,
-    "dlcAmount": 768
+    "dealsWon": 7,
+    "bookedMrr": 10525,
+    "dlcPaid": 62,
+    "dlcAmount": 744
    },
-   "from30": "2026-11-24",
+   "from30": "2026-11-25",
    "now30": {
-    "dealsWon": 31,
-    "bookedMrr": 39822,
-    "dlcPaid": 241,
-    "dlcAmount": 2916
+    "dealsWon": 29,
+    "bookedMrr": 38072,
+    "dlcPaid": 233,
+    "dlcAmount": 2820
    },
    "prev30": {
-    "dealsWon": 33,
-    "bookedMrr": 42566.65,
-    "dlcPaid": 46,
-    "dlcAmount": 552
+    "dealsWon": 35,
+    "bookedMrr": 44316.65,
+    "dlcPaid": 54,
+    "dlcAmount": 648
    }
   }
  },
