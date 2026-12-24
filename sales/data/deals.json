@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-24T03:48:08.787Z",
+  "builtAt": "2026-12-24T04:47:50.458Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7468,6 +7468,27 @@
    "waitWhy": "",
    "expect": null,
    "cash": 3750,
+   "failDay": ""
+  },
+  {
+   "id": "up-2026-12-376177121013",
+   "ae": "Ky Decker",
+   "company": "Kern Heating and Cooling",
+   "type": "Expansion",
+   "close": "",
+   "booked": 0,
+   "status": "Collected",
+   "creditedMonth": "2026-12",
+   "collectedDate": "2026-12-23",
+   "credited": 875,
+   "daysToCollect": "",
+   "waitingDays": null,
+   "billsThisMonth": false,
+   "issue": "",
+   "issueDays": null,
+   "waitWhy": "",
+   "expect": null,
+   "cash": 1750,
    "failDay": ""
   },
   {
