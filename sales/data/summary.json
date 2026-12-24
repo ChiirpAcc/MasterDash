@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-24T12:48:21.580Z",
+  "builtAt": "2026-12-24T13:48:15.395Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -37,16 +37,16 @@
  },
  "team": {
   "thisMonth": {
-   "credited": 40688.5,
+   "credited": 41088.5,
    "newCredited": 34704.5,
    "dlcCredited": 2304,
    "dlcCount": 191,
-   "expCredited": 3680,
-   "dealsCollected": 28,
+   "expCredited": 4080,
+   "dealsCollected": 29,
    "dealsWon": 22,
-   "inPeriodCredited": 26859.5,
+   "inPeriodCredited": 27259.5,
    "booked": 29072,
-   "avgDaysToCollect": 14
+   "avgDaysToCollect": 13
   },
   "lastMonth": {
    "credited": 43473.15,
@@ -61,26 +61,26 @@
    "avgDaysToCollect": 15
   },
   "qtd": {
-   "credited": 106732.94,
+   "credited": 107132.94,
    "newCredited": 89429.98,
    "dlcCredited": 3468,
    "dlcCount": 287,
-   "expCredited": 13834.96,
-   "dealsCollected": 90,
+   "expCredited": 14234.96,
+   "dealsCollected": 91,
    "dealsWon": 77,
-   "inPeriodCredited": 81989.98,
+   "inPeriodCredited": 82389.98,
    "booked": 103188.65,
-   "avgDaysToCollect": 18
+   "avgDaysToCollect": 17
   },
   "ytd": {
-   "credited": 427433.01,
+   "credited": 427833.01,
    "newCredited": 398587.55,
    "dlcCredited": 3468,
    "dlcCount": 287,
-   "expCredited": 25377.46,
-   "dealsCollected": 420,
+   "expCredited": 25777.46,
+   "dealsCollected": 421,
    "dealsWon": 472,
-   "inPeriodCredited": 420790.01,
+   "inPeriodCredited": 421190.01,
    "booked": 577806.94,
    "avgDaysToCollect": 8
   },
@@ -92,8 +92,8 @@
    "amount": 4274
   },
   "awaiting": {
-   "deals": 53,
-   "booked": 58230.54,
+   "deals": 52,
+   "booked": 57630.54,
    "stale": 49
   },
   "collectionRate": 0.878,
@@ -102,16 +102,16 @@
  "reps": [
   {
    "thisMonth": {
-    "credited": 18292,
+    "credited": 18692,
     "newCredited": 15392,
     "dlcCredited": 0,
     "dlcCount": 0,
-    "expCredited": 2900,
-    "dealsCollected": 12,
+    "expCredited": 3300,
+    "dealsCollected": 13,
     "dealsWon": 9,
-    "inPeriodCredited": 12892,
+    "inPeriodCredited": 13292,
     "booked": 13492,
-    "avgDaysToCollect": 19
+    "avgDaysToCollect": 18
    },
    "lastMonth": {
     "credited": 18305,
@@ -126,26 +126,26 @@
     "avgDaysToCollect": 27
    },
    "qtd": {
-    "credited": 49897,
+    "credited": 50297,
     "newCredited": 42042,
     "dlcCredited": 0,
     "dlcCount": 0,
-    "expCredited": 7855,
-    "dealsCollected": 39,
+    "expCredited": 8255,
+    "dealsCollected": 40,
     "dealsWon": 30,
-    "inPeriodCredited": 36397,
+    "inPeriodCredited": 36797,
     "booked": 45292,
-    "avgDaysToCollect": 27
+    "avgDaysToCollect": 26
    },
    "ytd": {
-    "credited": 143386.82,
+    "credited": 143786.82,
     "newCredited": 135531.82,
     "dlcCredited": 0,
     "dlcCount": 0,
-    "expCredited": 7855,
-    "dealsCollected": 118,
+    "expCredited": 8255,
+    "dealsCollected": 119,
     "dealsWon": 134,
-    "inPeriodCredited": 141086.82,
+    "inPeriodCredited": 141486.82,
     "booked": 186061.04,
     "avgDaysToCollect": 14
    },
@@ -157,8 +157,8 @@
     "amount": 1650
    },
    "awaiting": {
-    "deals": 19,
-    "booked": 21393.04,
+    "deals": 18,
+    "booked": 20793.04,
     "stale": 17
    },
    "collectionRate": 0.847,
@@ -349,8 +349,8 @@
     "dealAmount": 0,
     "dlcCount": 2,
     "dlcAmount": 24,
-    "dlcLaterCount": 2,
-    "dlcLaterAmount": 24,
+    "dlcLaterCount": 1,
+    "dlcLaterAmount": 12,
     "amount": 24
    },
    "awaiting": {
@@ -494,83 +494,83 @@
   }
  ],
  "week": {
-  "start": "2026-12-16",
-  "end": "2026-12-22",
+  "start": "2026-12-17",
+  "end": "2026-12-23",
   "metrics": {
-   "newMrr": 2750,
+   "newMrr": 4840.75,
    "reactivated": 0,
-   "churned": 20398,
-   "net": -17648,
-   "newLogos": 2,
-   "churnedAccounts": 17,
-   "atRisk": 13776,
-   "pending": 28524.88,
+   "churned": 18348,
+   "net": -13507.25,
+   "newLogos": 4,
+   "churnedAccounts": 16,
+   "atRisk": 16964.33,
+   "pending": 29294.88,
    "stale": 24894.5,
-   "active": 735563.74,
+   "active": 734174.49,
    "reactivations": 0
   },
   "prev": {
-   "newMrr": 9275,
+   "newMrr": 10025,
    "reactivated": 0,
-   "churned": 6894,
-   "net": 2381,
-   "newLogos": 6,
+   "churned": 8394,
+   "net": 1631,
+   "newLogos": 7,
    "churnedAccounts": 8,
    "atRisk": 12515,
-   "pending": 31843.88,
-   "stale": 22769.5,
-   "active": 750367.74,
+   "pending": 33592.88,
+   "stale": 21341.5,
+   "active": 749422.74,
    "reactivations": 0
   },
   "rolling": {
    "d7": {
-    "from": "2026-12-16",
-    "to": "2026-12-22",
-    "newMrr": 2750,
-    "newLogos": 2,
+    "from": "2026-12-17",
+    "to": "2026-12-23",
+    "newMrr": 4840.75,
+    "newLogos": 4,
     "reactivated": 0,
     "reactivations": 0,
-    "churned": 20398,
-    "churnedAccounts": 17,
-    "net": -17648,
-    "atRisk": 13776
+    "churned": 18348,
+    "churnedAccounts": 16,
+    "net": -13507.25,
+    "atRisk": 16964.33
    },
-   "through": "2026-12-22",
+   "through": "2026-12-23",
    "p7": {
-    "from": "2026-12-09",
-    "to": "2026-12-15",
-    "newMrr": 9275,
-    "newLogos": 6,
+    "from": "2026-12-10",
+    "to": "2026-12-16",
+    "newMrr": 10025,
+    "newLogos": 7,
     "reactivated": 0,
     "reactivations": 0,
-    "churned": 6894,
+    "churned": 8394,
     "churnedAccounts": 8,
-    "net": 2381,
+    "net": 1631,
     "atRisk": 12515
    },
    "d30": {
-    "from": "2026-11-23",
-    "to": "2026-12-22",
-    "newMrr": 39820.5,
-    "newLogos": 32,
+    "from": "2026-11-24",
+    "to": "2026-12-23",
+    "newMrr": 39661.25,
+    "newLogos": 33,
     "reactivated": 0,
     "reactivations": 0,
-    "churned": 51885,
-    "churnedAccounts": 51,
-    "net": -12064.5,
-    "atRisk": 50247.5
+    "churned": 49176,
+    "churnedAccounts": 46,
+    "net": -9514.75,
+    "atRisk": 52677.83
    },
    "p30": {
-    "from": "2026-10-24",
-    "to": "2026-11-22",
-    "newMrr": 23437,
-    "newLogos": 21,
+    "from": "2026-10-25",
+    "to": "2026-11-23",
+    "newMrr": 26437,
+    "newLogos": 23,
     "reactivated": 0,
     "reactivations": 0,
-    "churned": 34121.25,
-    "churnedAccounts": 37,
-    "net": -10684.25,
-    "atRisk": 37918.5
+    "churned": 36220.25,
+    "churnedAccounts": 40,
+    "net": -9783.25,
+    "atRisk": 33962.5
    }
   },
   "sales": {

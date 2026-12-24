@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-24T12:48:21.580Z",
+  "builtAt": "2026-12-24T13:48:15.395Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,11 +39,11 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 735563.74,
-  "dataThrough": "2026-12-22",
+  "current": 734174.49,
+  "dataThrough": "2026-12-23",
   "churned": {
-   "count": 39,
-   "mrr": 39552,
+   "count": 37,
+   "mrr": 38942,
    "rows": [
     {
      "company": "All-Temp Heating & Cooling LLC",
@@ -345,19 +345,6 @@
      ]
     },
     {
-     "company": "Tried & True Solutions LLC",
-     "am": "Adonis Cermeno",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2025-07-17, ends 2026-12-11 mid-term",
-     "mrr": 550,
-     "requested": "2026-12-11",
-     "ended": "2026-12-11",
-     "unexpected": true,
-     "customers": [
-      "cus_ShH2ZWSX1G2go5"
-     ]
-    },
-    {
      "company": "Powerful Electrical LLC",
      "am": "Logun Williamson",
      "kind": "Early cancellation",
@@ -488,19 +475,6 @@
      ]
     },
     {
-     "company": "Denver Pros Cleaning Services",
-     "am": "Zeus Acosta",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 60,
-     "requested": "2026-12-03",
-     "ended": "2026-12-03",
-     "unexpected": true,
-     "customers": [
-      "cus_JwZOu6f1cg3Ujt"
-     ]
-    },
-    {
      "company": "Innovative Air Solutions Inc.",
      "am": "Adonis Cermeno",
      "kind": "Early cancellation",
@@ -555,8 +529,8 @@
    ]
   },
   "unexpected": {
-   "count": 10,
-   "mrr": 15660
+   "count": 8,
+   "mrr": 15050
   },
   "endingThisMonth": {
    "count": 9,
@@ -647,13 +621,13 @@
   },
   "endingLater": {
    "count": 27,
-   "mrr": 21825.88
+   "mrr": 22595.88
   },
-  "lostSoFar": 39552,
-  "lostSigma": 18292,
-  "retainedSoFar": 0.946,
-  "retainedIfAllEnd": 0.932,
-  "eomMrr": 725064.74,
+  "lostSoFar": 38942,
+  "lostSigma": 17742,
+  "retainedSoFar": 0.947,
+  "retainedIfAllEnd": 0.933,
+  "eomMrr": 723675.49,
   "trailing": [
    {
     "month": "2026-10",

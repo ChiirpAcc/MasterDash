@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-24T12:48:21.580Z",
+  "builtAt": "2026-12-24T13:48:15.395Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7099,18 +7099,18 @@
    "type": "Expansion",
    "close": "2026-12-02",
    "booked": 600,
-   "status": "Awaiting first payment",
-   "creditedMonth": "",
-   "collectedDate": "",
-   "credited": 0,
-   "daysToCollect": "",
-   "waitingDays": 22,
+   "status": "Collected",
+   "creditedMonth": "2026-12",
+   "collectedDate": "2026-12-24",
+   "credited": 400,
+   "daysToCollect": 0,
+   "waitingDays": null,
    "billsThisMonth": false,
    "issue": "",
    "issueDays": null,
-   "waitWhy": "Stripe shows the first charge after month end",
+   "waitWhy": "",
    "expect": null,
-   "cash": 0,
+   "cash": 1250,
    "failDay": ""
   },
   {
