@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-25T07:48:13.270Z",
+  "builtAt": "2026-12-25T08:48:24.923Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7489,6 +7489,27 @@
    "waitWhy": "",
    "expect": null,
    "cash": 1750,
+   "failDay": ""
+  },
+  {
+   "id": "up-2026-12-333335330549",
+   "ae": "colton lingmann",
+   "company": "Midwest Heating and Cooling",
+   "type": "Expansion",
+   "close": "",
+   "booked": 0,
+   "status": "Collected",
+   "creditedMonth": "2026-12",
+   "collectedDate": "2026-12-25",
+   "credited": 500,
+   "daysToCollect": "",
+   "waitingDays": null,
+   "billsThisMonth": false,
+   "issue": "",
+   "issueDays": null,
+   "waitWhy": "",
+   "expect": null,
+   "cash": 1199,
    "failDay": ""
   },
   {
