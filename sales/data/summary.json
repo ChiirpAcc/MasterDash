@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-25T19:48:13.666Z",
+  "builtAt": "2026-12-25T20:47:51.259Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -37,12 +37,12 @@
  },
  "team": {
   "thisMonth": {
-   "credited": 42034.5,
+   "credited": 42659.5,
    "newCredited": 34704.5,
    "dlcCredited": 2400,
    "dlcCount": 199,
-   "expCredited": 4930,
-   "dealsCollected": 31,
+   "expCredited": 5555,
+   "dealsCollected": 32,
    "dealsWon": 22,
    "inPeriodCredited": 27609.5,
    "booked": 29072,
@@ -61,24 +61,24 @@
    "avgDaysToCollect": 15
   },
   "qtd": {
-   "credited": 107982.94,
+   "credited": 108607.94,
    "newCredited": 89429.98,
    "dlcCredited": 3468,
    "dlcCount": 287,
-   "expCredited": 15084.96,
-   "dealsCollected": 93,
+   "expCredited": 15709.96,
+   "dealsCollected": 94,
    "dealsWon": 77,
    "inPeriodCredited": 82739.98,
    "booked": 103188.65,
    "avgDaysToCollect": 17
   },
   "ytd": {
-   "credited": 428683.01,
+   "credited": 429308.01,
    "newCredited": 398587.55,
    "dlcCredited": 3468,
    "dlcCount": 287,
-   "expCredited": 26627.46,
-   "dealsCollected": 423,
+   "expCredited": 27252.46,
+   "dealsCollected": 424,
    "dealsWon": 472,
    "inPeriodCredited": 421540.01,
    "booked": 577806.94,
@@ -102,12 +102,12 @@
  "reps": [
   {
    "thisMonth": {
-    "credited": 18692,
+    "credited": 19317,
     "newCredited": 15392,
     "dlcCredited": 0,
     "dlcCount": 0,
-    "expCredited": 3300,
-    "dealsCollected": 13,
+    "expCredited": 3925,
+    "dealsCollected": 14,
     "dealsWon": 9,
     "inPeriodCredited": 13292,
     "booked": 13492,
@@ -126,24 +126,24 @@
     "avgDaysToCollect": 27
    },
    "qtd": {
-    "credited": 50297,
+    "credited": 50922,
     "newCredited": 42042,
     "dlcCredited": 0,
     "dlcCount": 0,
-    "expCredited": 8255,
-    "dealsCollected": 40,
+    "expCredited": 8880,
+    "dealsCollected": 41,
     "dealsWon": 30,
     "inPeriodCredited": 36797,
     "booked": 45292,
     "avgDaysToCollect": 26
    },
    "ytd": {
-    "credited": 143786.82,
+    "credited": 144411.82,
     "newCredited": 135531.82,
     "dlcCredited": 0,
     "dlcCount": 0,
-    "expCredited": 8255,
-    "dealsCollected": 119,
+    "expCredited": 8880,
+    "dealsCollected": 120,
     "dealsWon": 134,
     "inPeriodCredited": 141486.82,
     "booked": 186061.04,

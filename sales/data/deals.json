@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-25T19:48:13.666Z",
+  "builtAt": "2026-12-25T20:47:51.259Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7489,6 +7489,27 @@
    "waitWhy": "",
    "expect": null,
    "cash": 1750,
+   "failDay": ""
+  },
+  {
+   "id": "up-2026-12-348867674813",
+   "ae": "Ky Decker",
+   "company": "Bradberry Service Company, Inc",
+   "type": "Expansion",
+   "close": "",
+   "booked": 0,
+   "status": "Collected",
+   "creditedMonth": "2026-12",
+   "collectedDate": "2026-12-25",
+   "credited": 625,
+   "daysToCollect": "",
+   "waitingDays": null,
+   "billsThisMonth": false,
+   "issue": "",
+   "issueDays": null,
+   "waitWhy": "",
+   "expect": null,
+   "cash": 1250,
    "failDay": ""
   },
   {
