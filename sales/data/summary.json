@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-25T13:47:47.679Z",
+  "builtAt": "2026-12-25T14:47:49.388Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -610,16 +610,16 @@
    "Reactivation": 2500,
    "Upgrade": 14967,
    "Downgrade": 7108.06,
-   "Cancellation": 26842,
+   "Cancellation": 27492,
    "Pending cancellation": 6059,
-   "Lapsed": 35280
+   "Lapsed": 34630
   },
   "counts": {
    "Pending cancellation": 7,
    "Upgrade": 22,
    "Downgrade": 16,
-   "Lapsed": 36,
-   "Cancellation": 30,
+   "Cancellation": 31,
+   "Lapsed": 35,
    "New": 21,
    "Reactivation": 2
   }
