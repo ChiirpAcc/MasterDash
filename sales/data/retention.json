@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-25T12:49:39.052Z",
+  "builtAt": "2026-12-25T13:47:47.679Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,26 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 734174.49,
-  "dataThrough": "2026-12-23",
+  "current": 735649.49,
+  "dataThrough": "2026-12-24",
   "churned": {
-   "count": 37,
-   "mrr": 38942,
+   "count": 38,
+   "mrr": 39592,
    "rows": [
+    {
+     "company": "ABC Plumbing, Sewer, Heating, Cooling & Electric",
+     "am": "Adonis Cermeno",
+     "kind": "Non-renewal",
+     "kindWhy": "ends 2026-12-24, renewal date 2026-12-18",
+     "mrr": 650,
+     "requested": "2026-10-27",
+     "ended": "2026-12-24",
+     "unexpected": false,
+     "customers": [
+      "cus_Td1DMJpA9pFo3s",
+      "cus_TezonKxcv6a2a3"
+     ]
+    },
     {
      "company": "All-Temp Heating & Cooling LLC",
      "am": "Zeus Acosta",
@@ -623,11 +637,11 @@
    "count": 27,
    "mrr": 22595.88
   },
-  "lostSoFar": 38942,
-  "lostSigma": 17742,
-  "retainedSoFar": 0.947,
-  "retainedIfAllEnd": 0.933,
-  "eomMrr": 723675.49,
+  "lostSoFar": 39592,
+  "lostSigma": 19741,
+  "retainedSoFar": 0.946,
+  "retainedIfAllEnd": 0.932,
+  "eomMrr": 725150.49,
   "trailing": [
    {
     "month": "2026-10",
