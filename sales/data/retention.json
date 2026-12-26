@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-26T12:49:42.107Z",
+  "builtAt": "2026-12-26T13:47:51.134Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,24 +39,24 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 735649.49,
-  "dataThrough": "2026-12-24",
+  "current": 738973.49,
+  "dataThrough": "2026-12-25",
   "churned": {
    "count": 38,
    "mrr": 39592,
    "rows": [
     {
-     "company": "ABC Plumbing, Sewer, Heating, Cooling & Electric",
-     "am": "Adonis Cermeno",
+     "company": "ABC Plumbing, Sewer, Heating, Cooling & Electric Tampa",
+     "am": "Zeus Acosta",
      "kind": "Non-renewal",
-     "kindWhy": "ends 2026-12-24, renewal date 2026-12-18",
+     "kindWhy": "ends 2026-12-24, renewal date 2026-12-24",
      "mrr": 650,
      "requested": "2026-10-27",
      "ended": "2026-12-24",
      "unexpected": false,
      "customers": [
-      "cus_Td1DMJpA9pFo3s",
-      "cus_TezonKxcv6a2a3"
+      "cus_TezonKxcv6a2a3",
+      "cus_Td1DMJpA9pFo3s"
      ]
     },
     {
@@ -641,7 +641,7 @@
   "lostSigma": 19741,
   "retainedSoFar": 0.946,
   "retainedIfAllEnd": 0.932,
-  "eomMrr": 725150.49,
+  "eomMrr": 728474.49,
   "trailing": [
    {
     "month": "2026-10",
