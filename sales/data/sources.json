@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-26T16:47:47.724Z",
+  "builtAt": "2026-12-26T17:47:57.329Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -38,7 +38,7 @@
  "sources": {
   "month": "2026-12",
   "thisMonth": {
-   "total": 40009.5,
+   "total": 42259.5,
    "mediums": [
     {
      "medium": "Events",
@@ -47,8 +47,8 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 18704.5,
-     "deals": 16
+     "credited": 20954.5,
+     "deals": 17
     },
     {
      "medium": "Webinars",
@@ -109,21 +109,21 @@
      "deals": 2
     },
     {
-     "source": "Leap Marketing",
+     "source": "Nexstar",
      "medium": "Partners and referrals",
      "credited": 2250,
      "deals": 1
     },
     {
-     "source": "2026 - HSF Freedom",
-     "medium": "Events",
-     "credited": 2000,
+     "source": "Leap Marketing",
+     "medium": "Partners and referrals",
+     "credited": 2250,
      "deals": 1
     }
    ]
   },
   "ytd": {
-   "total": 425590.01,
+   "total": 427840.01,
    "mediums": [
     {
      "medium": "Events",
@@ -132,8 +132,8 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 181184.75,
-     "deals": 192
+     "credited": 183434.75,
+     "deals": 193
     },
     {
      "medium": "Webinars",
@@ -275,6 +275,10 @@
    {
     "day": "2026-12-25",
     "amount": 1225
+   },
+   {
+    "day": "2026-12-26",
+    "amount": 2250
    }
   ]
  }
