@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-26T13:47:51.134Z",
+  "builtAt": "2026-12-26T14:47:52.203Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -4279,6 +4279,27 @@
    "failDay": ""
   },
   {
+   "id": "333335330549",
+   "ae": "colton lingmann",
+   "company": "Midwest Heating and Cooling",
+   "type": "Expansion",
+   "close": "2026-07-06",
+   "booked": 500,
+   "status": "Collected",
+   "creditedMonth": "2026-12",
+   "collectedDate": "2026-12-25",
+   "credited": 250,
+   "daysToCollect": 148,
+   "waitingDays": null,
+   "billsThisMonth": false,
+   "issue": "",
+   "issueDays": null,
+   "waitWhy": "",
+   "expect": null,
+   "cash": 1199,
+   "failDay": ""
+  },
+  {
    "id": "333786678987",
    "ae": "Blake Fenn",
    "company": "Remember Me Roofing",
@@ -7510,27 +7531,6 @@
    "waitWhy": "",
    "expect": null,
    "cash": 1250,
-   "failDay": ""
-  },
-  {
-   "id": "up-2026-12-333335330549",
-   "ae": "colton lingmann",
-   "company": "Midwest Heating and Cooling",
-   "type": "Expansion",
-   "close": "",
-   "booked": 0,
-   "status": "Collected",
-   "creditedMonth": "2026-12",
-   "collectedDate": "2026-12-25",
-   "credited": 500,
-   "daysToCollect": "",
-   "waitingDays": null,
-   "billsThisMonth": false,
-   "issue": "",
-   "issueDays": null,
-   "waitWhy": "",
-   "expect": null,
-   "cash": 1199,
    "failDay": ""
   },
   {

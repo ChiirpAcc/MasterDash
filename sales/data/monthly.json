@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-26T13:47:51.134Z",
+  "builtAt": "2026-12-26T14:47:52.203Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -375,8 +375,8 @@
   {
    "ae": "colton lingmann",
    "month": "2026-07",
-   "won": 4,
-   "booked": 3637.5,
+   "won": 5,
+   "booked": 4137.5,
    "collectedDeals": 6,
    "credited": 3837.5,
    "newCredited": 2887.5,
@@ -630,9 +630,9 @@
    "won": 6,
    "booked": 4830,
    "collectedDeals": 9,
-   "credited": 6942.5,
+   "credited": 6692.5,
    "newCredited": 5312.5,
-   "expCredited": 1630,
+   "expCredited": 1380,
    "dlcCredited": 0,
    "dlcCount": 0
   }
