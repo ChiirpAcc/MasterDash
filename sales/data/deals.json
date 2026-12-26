@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-26T01:47:48.351Z",
+  "builtAt": "2026-12-26T02:48:42.661Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -4218,7 +4218,7 @@
   {
    "id": "333774096117",
    "ae": "Blake Fenn",
-   "company": "A clean house by Suzann",
+   "company": "A Clean House by Suzann ",
    "type": "Expansion",
    "close": "2026-07-01",
    "booked": 500,
