@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-26T20:47:46.381Z",
+  "builtAt": "2026-12-26T21:47:54.578Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -5329,27 +5329,6 @@
    "failDay": ""
   },
   {
-   "id": "343268414159",
-   "ae": "colton lingmann",
-   "company": "SoGood Inc.",
-   "type": "New Business",
-   "close": "2026-08-25",
-   "booked": 1500,
-   "status": "Not paid after 60 days",
-   "creditedMonth": "",
-   "collectedDate": "",
-   "credited": 0,
-   "daysToCollect": "",
-   "waitingDays": 123,
-   "billsThisMonth": false,
-   "issue": "",
-   "issueDays": null,
-   "waitWhy": "",
-   "expect": null,
-   "cash": 0,
-   "failDay": ""
-  },
-  {
    "id": "344363319996",
    "ae": "colton lingmann",
    "company": "Air Docs Heating & Cooling ",
@@ -7640,6 +7619,19 @@
   }
  ],
  "failedFirst": [
+  {
+   "ae": "colton lingmann",
+   "company": "SoGood Inc.",
+   "type": "New Business",
+   "booked": 1500,
+   "close": "2026-08-25",
+   "kind": "declined",
+   "failDay": "2026-12-26",
+   "lastFail": "2026-12-26",
+   "tries": 1,
+   "amount": 2267.59,
+   "reason": "card declined"
+  },
   {
    "ae": "Blake Fenn",
    "company": "ATS Heating & Cooling, LLC",
