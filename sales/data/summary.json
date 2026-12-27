@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-27T07:47:50.030Z",
+  "builtAt": "2026-12-27T08:48:53.935Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -87,9 +87,9 @@
   "pending": {
    "deals": 1,
    "dealAmount": 1650,
-   "dlcCount": 2,
-   "dlcAmount": 24,
-   "amount": 1674
+   "dlcCount": 1,
+   "dlcAmount": 12,
+   "amount": 1662
   },
   "awaiting": {
    "deals": 50,
@@ -347,11 +347,11 @@
    "pending": {
     "deals": 0,
     "dealAmount": 0,
-    "dlcCount": 2,
-    "dlcAmount": 24,
-    "dlcLaterCount": 1,
-    "dlcLaterAmount": 12,
-    "amount": 24
+    "dlcCount": 1,
+    "dlcAmount": 12,
+    "dlcLaterCount": 2,
+    "dlcLaterAmount": 24,
+    "amount": 12
    },
    "awaiting": {
     "deals": 0,
@@ -611,13 +611,13 @@
    "Upgrade": 14442,
    "Downgrade": 7108.06,
    "Cancellation": 27492,
-   "Pending cancellation": 5409,
-   "Lapsed": 36030
+   "Pending cancellation": 4409,
+   "Lapsed": 37030
   },
   "counts": {
-   "Pending cancellation": 6,
+   "Pending cancellation": 5,
    "Upgrade": 23,
-   "Lapsed": 37,
+   "Lapsed": 38,
    "Downgrade": 16,
    "Cancellation": 31,
    "New": 21,
