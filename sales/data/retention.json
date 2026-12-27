@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-27T12:47:57.454Z",
+  "builtAt": "2026-12-27T13:48:14.124Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,8 +39,8 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 738973.49,
-  "dataThrough": "2026-12-25",
+  "current": 740073.49,
+  "dataThrough": "2026-12-26",
   "churned": {
    "count": 38,
    "mrr": 39592,
@@ -547,18 +547,9 @@
    "mrr": 15050
   },
   "endingThisMonth": {
-   "count": 9,
-   "mrr": 10499,
+   "count": 8,
+   "mrr": 9349,
    "rows": [
-    {
-     "company": "Certified Clean Care",
-     "am": "Luciana Flores",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2026-12-18, ends 2026-12-25 mid-term",
-     "mrr": 1150,
-     "requested": "2026-12-18",
-     "endsAt": "2026-12-25"
-    },
     {
      "company": "Service Wizard",
      "am": "Korth Rushdi",
@@ -640,8 +631,8 @@
   "lostSoFar": 39592,
   "lostSigma": 19741,
   "retainedSoFar": 0.946,
-  "retainedIfAllEnd": 0.932,
-  "eomMrr": 728474.49,
+  "retainedIfAllEnd": 0.933,
+  "eomMrr": 730724.49,
   "trailing": [
    {
     "month": "2026-10",
