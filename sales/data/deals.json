@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-28T19:47:50.205Z",
+  "builtAt": "2026-12-28T20:47:53.671Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7663,6 +7663,19 @@
  "failedFirst": [
   {
    "ae": "colton lingmann",
+   "company": "Nashville Seamless Gutters LLC ",
+   "type": "New Business",
+   "booked": 562.5,
+   "close": "2026-05-28",
+   "kind": "declined",
+   "failDay": "2026-12-28",
+   "lastFail": "2026-12-28",
+   "tries": 1,
+   "amount": 629.34,
+   "reason": "previously declined do not retry"
+  },
+  {
+   "ae": "colton lingmann",
    "company": "SoGood Inc.",
    "type": "New Business",
    "booked": 1500,
@@ -7712,19 +7725,6 @@
    "tries": 4,
    "amount": 1412,
    "reason": "insufficient funds"
-  },
-  {
-   "ae": "colton lingmann",
-   "company": "Nashville Seamless Gutters LLC ",
-   "type": "New Business",
-   "booked": 562.5,
-   "close": "2026-05-28",
-   "kind": "declined",
-   "failDay": "2026-11-28",
-   "lastFail": "2026-11-28",
-   "tries": 1,
-   "amount": 629.34,
-   "reason": "invalid account"
   }
  ]
 }
