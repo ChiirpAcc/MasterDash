@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-27T23:47:55.083Z",
+  "builtAt": "2026-12-28T00:47:55.618Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7665,9 +7665,9 @@
    "booked": 650,
    "close": "2026-08-06",
    "kind": "declined",
-   "failDay": "2026-11-27",
+   "failDay": "2026-12-02",
    "lastFail": "2026-12-10",
-   "tries": 5,
+   "tries": 4,
    "amount": 1412,
    "reason": "insufficient funds"
   },
