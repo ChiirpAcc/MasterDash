@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-28T06:48:00.233Z",
+  "builtAt": "2026-12-28T07:47:50.647Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -96,7 +96,7 @@
    "booked": 55030.54,
    "stale": 48
   },
-  "collectionRate": 0.88,
+  "collectionRate": 0.881,
   "ae": "Team total"
  },
  "reps": [
@@ -161,7 +161,7 @@
     "booked": 20793.04,
     "stale": 17
    },
-   "collectionRate": 0.847,
+   "collectionRate": 0.848,
    "ae": "Ky Decker",
    "onRoster": true
   },
@@ -574,32 +574,32 @@
    }
   },
   "sales": {
-   "from": "2026-12-21",
-   "to": "2026-12-27",
+   "from": "2026-12-22",
+   "to": "2026-12-28",
    "now": {
     "dealsWon": 0,
     "bookedMrr": 0,
-    "dlcPaid": 38,
-    "dlcAmount": 456
+    "dlcPaid": 31,
+    "dlcAmount": 372
    },
    "prev": {
-    "dealsWon": 9,
-    "bookedMrr": 15025,
-    "dlcPaid": 51,
-    "dlcAmount": 612
+    "dealsWon": 6,
+    "bookedMrr": 10150,
+    "dlcPaid": 49,
+    "dlcAmount": 588
    },
-   "from30": "2026-11-28",
+   "from30": "2026-11-29",
    "now30": {
     "dealsWon": 27,
     "bookedMrr": 35822,
-    "dlcPaid": 230,
-    "dlcAmount": 2784
+    "dlcPaid": 225,
+    "dlcAmount": 2712
    },
    "prev30": {
     "dealsWon": 34,
     "bookedMrr": 42066.65,
-    "dlcPaid": 57,
-    "dlcAmount": 684
+    "dlcPaid": 62,
+    "dlcAmount": 756
    }
   }
  },
