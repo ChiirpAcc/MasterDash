@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-28T12:47:53.407Z",
+  "builtAt": "2026-12-28T13:48:05.859Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,38 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 740073.49,
-  "dataThrough": "2026-12-26",
+  "current": 737323.49,
+  "dataThrough": "2026-12-27",
   "churned": {
-   "count": 38,
-   "mrr": 39592,
+   "count": 40,
+   "mrr": 41242,
    "rows": [
+    {
+     "company": "Service Wizard",
+     "am": "Korth Rushdi",
+     "kind": "",
+     "kindWhy": "",
+     "mrr": 650,
+     "requested": "2026-12-15",
+     "ended": "2026-12-27",
+     "unexpected": false,
+     "customers": [
+      "cus_QN8w6WAxtaUWpV"
+     ]
+    },
+    {
+     "company": "Dryer Vent Pro",
+     "am": "Adonis Cermeno",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2026-02-27, ends 2026-12-27 mid-term",
+     "mrr": 1000,
+     "requested": "2026-12-21",
+     "ended": "2026-12-27",
+     "unexpected": false,
+     "customers": [
+      "cus_U3bSiIctKokWsb"
+     ]
+    },
     {
      "company": "ABC Plumbing, Sewer, Heating, Cooling & Electric Tampa",
      "am": "Zeus Acosta",
@@ -547,18 +573,9 @@
    "mrr": 15050
   },
   "endingThisMonth": {
-   "count": 8,
-   "mrr": 9349,
+   "count": 4,
+   "mrr": 4399,
    "rows": [
-    {
-     "company": "Service Wizard",
-     "am": "Korth Rushdi",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 650,
-     "requested": "2026-12-15",
-     "endsAt": "2026-12-26"
-    },
     {
      "company": "Integrity Heating & Air",
      "am": "Adonis Cermeno",
@@ -566,33 +583,6 @@
      "kindWhy": "12-month term from 2025-04-28, ends 2026-12-27 mid-term",
      "mrr": 1100,
      "requested": "2026-12-22",
-     "endsAt": "2026-12-27"
-    },
-    {
-     "company": "Dryer Vent Pro",
-     "am": "Adonis Cermeno",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2026-02-27, ends 2026-12-27 mid-term",
-     "mrr": 1000,
-     "requested": "2026-12-21",
-     "endsAt": "2026-12-27"
-    },
-    {
-     "company": "Gillette Services",
-     "am": "Luciana Flores",
-     "kind": "",
-     "kindWhy": "",
-     "mrr": 2000,
-     "requested": "2026-12-03",
-     "endsAt": "2026-12-27"
-    },
-    {
-     "company": "Straight Shooters",
-     "am": "Luciana Flores",
-     "kind": "Early cancellation",
-     "kindWhy": "13-month term from 2026-02-26, ends 2026-12-27 mid-term",
-     "mrr": 1300,
-     "requested": "2026-12-03",
      "endsAt": "2026-12-27"
     },
     {
@@ -628,11 +618,11 @@
    "count": 27,
    "mrr": 22595.88
   },
-  "lostSoFar": 39592,
-  "lostSigma": 19741,
-  "retainedSoFar": 0.946,
-  "retainedIfAllEnd": 0.933,
-  "eomMrr": 730724.49,
+  "lostSoFar": 41242,
+  "lostSigma": 21391,
+  "retainedSoFar": 0.944,
+  "retainedIfAllEnd": 0.938,
+  "eomMrr": 732924.49,
   "trailing": [
    {
     "month": "2026-10",
