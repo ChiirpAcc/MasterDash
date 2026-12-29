@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-29T17:48:13.905Z",
+  "builtAt": "2026-12-29T18:48:02.855Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -38,7 +38,7 @@
  "sources": {
   "month": "2026-12",
   "thisMonth": {
-   "total": 44228.25,
+   "total": 44478.25,
    "mediums": [
     {
      "medium": "Events",
@@ -47,8 +47,8 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 22923.25,
-     "deals": 19
+     "credited": 23173.25,
+     "deals": 20
     },
     {
      "medium": "Webinars",
@@ -123,7 +123,7 @@
    ]
   },
   "ytd": {
-   "total": 429808.76,
+   "total": 430058.76,
    "mediums": [
     {
      "medium": "Events",
@@ -132,8 +132,8 @@
     },
     {
      "medium": "Partners and referrals",
-     "credited": 185403.5,
-     "deals": 195
+     "credited": 185653.5,
+     "deals": 196
     },
     {
      "medium": "Webinars",
@@ -282,7 +282,7 @@
    },
    {
     "day": "2026-12-28",
-    "amount": 1125
+    "amount": 1375
    }
   ]
  }

@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-29T17:48:13.905Z",
+  "builtAt": "2026-12-29T18:48:02.855Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -581,9 +581,9 @@
    "month": "2026-12",
    "won": 7,
    "booked": 10750,
-   "collectedDeals": 8,
-   "credited": 12500,
-   "newCredited": 12500,
+   "collectedDeals": 9,
+   "credited": 12750,
+   "newCredited": 12750,
    "expCredited": 0,
    "dlcCredited": 0,
    "dlcCount": 0
