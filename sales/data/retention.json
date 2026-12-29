@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-29T12:48:06.581Z",
+  "builtAt": "2026-12-29T13:47:58.660Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,25 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 737323.49,
-  "dataThrough": "2026-12-27",
+  "current": 738845.49,
+  "dataThrough": "2026-12-28",
   "churned": {
-   "count": 40,
-   "mrr": 41242,
+   "count": 41,
+   "mrr": 42342,
    "rows": [
+    {
+     "company": "Integrity Heating & Air",
+     "am": "Adonis Cermeno",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-04-28, ends 2026-12-28 mid-term",
+     "mrr": 1100,
+     "requested": "2026-12-22",
+     "ended": "2026-12-28",
+     "unexpected": false,
+     "customers": [
+      "cus_SDJgLu0bdYEnhG"
+     ]
+    },
     {
      "company": "Service Wizard",
      "am": "Korth Rushdi",
@@ -573,18 +586,9 @@
    "mrr": 15050
   },
   "endingThisMonth": {
-   "count": 4,
-   "mrr": 4399,
+   "count": 3,
+   "mrr": 3299,
    "rows": [
-    {
-     "company": "Integrity Heating & Air",
-     "am": "Adonis Cermeno",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2025-04-28, ends 2026-12-27 mid-term",
-     "mrr": 1100,
-     "requested": "2026-12-22",
-     "endsAt": "2026-12-27"
-    },
     {
      "company": "De Hart Plumbing Heating and Cooling",
      "am": "Luciana Flores",
@@ -615,20 +619,20 @@
    ]
   },
   "endingLater": {
-   "count": 27,
-   "mrr": 22595.88
+   "count": 28,
+   "mrr": 24195.88
   },
-  "lostSoFar": 41242,
-  "lostSigma": 21391,
-  "retainedSoFar": 0.944,
+  "lostSoFar": 42342,
+  "lostSigma": 22491,
+  "retainedSoFar": 0.942,
   "retainedIfAllEnd": 0.938,
-  "eomMrr": 732924.49,
+  "eomMrr": 735546.49,
   "trailing": [
    {
     "month": "2026-10",
-    "kept": 0.934,
+    "kept": 0.936,
     "bom": 760881.43,
-    "lost": 50065.51
+    "lost": 48815.51
    },
    {
     "month": "2026-11",
