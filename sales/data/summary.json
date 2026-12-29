@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v107",
-  "builtAt": "2026-12-29T00:48:00.535Z",
+  "builtAt": "2026-12-29T01:48:10.725Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -608,7 +608,7 @@
   "totals": {
    "New": 29473.23,
    "Reactivation": 2500,
-   "Upgrade": 11142,
+   "Upgrade": 14192,
    "Downgrade": 7108.06,
    "Cancellation": 29142,
    "Pending cancellation": 3309,
@@ -617,7 +617,7 @@
   "counts": {
    "Pending cancellation": 4,
    "Lapsed": 38,
-   "Upgrade": 21,
+   "Upgrade": 23,
    "Cancellation": 33,
    "Downgrade": 16,
    "New": 23,
