@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "sk-v107",
-  "builtAt": "2026-12-29T22:47:51.756Z",
+  "version": "sk-v108",
+  "builtAt": "2026-12-29T23:22:44.147Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -5408,7 +5408,7 @@
    "issue": "",
    "issueDays": null,
    "waitWhy": "Stripe charge before month end",
-   "expect": 1650,
+   "expect": null,
    "cash": 0,
    "failDay": ""
   },
@@ -7522,7 +7522,7 @@
    "status": "Collected",
    "creditedMonth": "2026-12",
    "collectedDate": "2026-12-28",
-   "credited": 250,
+   "credited": 1500,
    "daysToCollect": 0,
    "waitingDays": null,
    "billsThisMonth": false,
