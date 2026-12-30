@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2026-12-30T08:47:54.534Z",
+  "builtAt": "2026-12-30T09:47:50.900Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7704,7 +7704,7 @@
    "kind": "declined",
    "failDay": "2026-12-26",
    "lastFail": "2026-12-26",
-   "tries": 1,
+   "tries": 2,
    "amount": 2267.59,
    "reason": "card declined"
   },
