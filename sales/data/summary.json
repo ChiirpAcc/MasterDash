@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2026-12-30T06:48:11.487Z",
+  "builtAt": "2026-12-30T07:47:49.341Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -37,10 +37,10 @@
  },
  "team": {
   "thisMonth": {
-   "credited": 48308.25,
+   "credited": 48320.25,
    "newCredited": 40423.25,
-   "dlcCredited": 2580,
-   "dlcCount": 213,
+   "dlcCredited": 2592,
+   "dlcCount": 214,
    "expCredited": 5305,
    "dealsCollected": 36,
    "dealsWon": 25,
@@ -49,10 +49,10 @@
    "avgDaysToCollect": 15
   },
   "lastMonth": {
-   "credited": 43197.15,
+   "credited": 43185.15,
    "newCredited": 33354.15,
-   "dlcCredited": 888,
-   "dlcCount": 74,
+   "dlcCredited": 876,
+   "dlcCount": 73,
    "expCredited": 8955,
    "dealsCollected": 46,
    "dealsWon": 37,
@@ -94,7 +94,7 @@
   "awaiting": {
    "deals": 50,
    "booked": 55030.54,
-   "stale": 48
+   "stale": 49
   },
   "collectionRate": 0.881,
   "ae": "Team total"
@@ -289,7 +289,7 @@
    "awaiting": {
     "deals": 13,
     "booked": 15362.5,
-    "stale": 12
+    "stale": 13
    },
    "collectionRate": 0.868,
    "ae": "colton lingmann",
@@ -297,10 +297,10 @@
   },
   {
    "thisMonth": {
-    "credited": 2580,
+    "credited": 2592,
     "newCredited": 0,
-    "dlcCredited": 2580,
-    "dlcCount": 213,
+    "dlcCredited": 2592,
+    "dlcCount": 214,
     "expCredited": 0,
     "dealsCollected": 0,
     "dealsWon": 0,
@@ -309,10 +309,10 @@
     "avgDaysToCollect": null
    },
    "lastMonth": {
-    "credited": 888,
+    "credited": 876,
     "newCredited": 0,
-    "dlcCredited": 888,
-    "dlcCount": 74,
+    "dlcCredited": 876,
+    "dlcCount": 73,
     "expCredited": 0,
     "dealsCollected": 0,
     "dealsWon": 0,
@@ -574,32 +574,32 @@
    }
   },
   "sales": {
-   "from": "2026-12-23",
-   "to": "2026-12-29",
+   "from": "2026-12-24",
+   "to": "2026-12-30",
    "now": {
     "dealsWon": 3,
     "bookedMrr": 4125,
-    "dlcPaid": 30,
-    "dlcAmount": 372
+    "dlcPaid": 24,
+    "dlcAmount": 300
    },
    "prev": {
-    "dealsWon": 5,
-    "bookedMrr": 7850,
-    "dlcPaid": 51,
-    "dlcAmount": 612
+    "dealsWon": 4,
+    "bookedMrr": 7100,
+    "dlcPaid": 46,
+    "dlcAmount": 552
    },
-   "from30": "2026-11-30",
+   "from30": "2026-12-01",
    "now30": {
-    "dealsWon": 30,
-    "bookedMrr": 39947,
-    "dlcPaid": 226,
-    "dlcAmount": 2736
+    "dealsWon": 25,
+    "bookedMrr": 33197,
+    "dlcPaid": 214,
+    "dlcAmount": 2592
    },
    "prev30": {
-    "dealsWon": 32,
-    "bookedMrr": 40316.65,
-    "dlcPaid": 61,
-    "dlcAmount": 732
+    "dealsWon": 37,
+    "bookedMrr": 47066.65,
+    "dlcPaid": 73,
+    "dlcAmount": 876
    }
   }
  },
@@ -611,12 +611,12 @@
    "Upgrade": 12892,
    "Downgrade": 7163.06,
    "Cancellation": 30242,
-   "Pending cancellation": 2209,
-   "Lapsed": 38380
+   "Pending cancellation": 1359,
+   "Lapsed": 39230
   },
   "counts": {
-   "Pending cancellation": 3,
-   "Lapsed": 39,
+   "Pending cancellation": 2,
+   "Lapsed": 40,
    "Cancellation": 34,
    "Upgrade": 22,
    "Downgrade": 16,
