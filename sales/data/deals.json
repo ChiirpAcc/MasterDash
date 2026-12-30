@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2026-12-30T15:48:10.647Z",
+  "builtAt": "2026-12-30T16:47:54.579Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7690,10 +7690,10 @@
    "close": "2026-05-28",
    "kind": "declined",
    "failDay": "2026-12-28",
-   "lastFail": "2026-12-28",
-   "tries": 1,
+   "lastFail": "2026-12-30",
+   "tries": 2,
    "amount": 629.34,
-   "reason": "previously declined do not retry"
+   "reason": "invalid account"
   },
   {
    "ae": "colton lingmann",
