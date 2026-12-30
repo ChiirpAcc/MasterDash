@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2026-12-30T16:47:54.579Z",
+  "builtAt": "2026-12-30T17:48:33.731Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -43,9 +43,9 @@
    "dlcCount": 215,
    "expCredited": 5305,
    "dealsCollected": 36,
-   "dealsWon": 25,
+   "dealsWon": 26,
    "inPeriodCredited": 31078.25,
-   "booked": 33197,
+   "booked": 33947,
    "avgDaysToCollect": 15
   },
   "lastMonth": {
@@ -67,9 +67,9 @@
    "dlcCount": 287,
    "expCredited": 15459.96,
    "dealsCollected": 98,
-   "dealsWon": 80,
+   "dealsWon": 81,
    "inPeriodCredited": 86208.73,
-   "booked": 107313.65,
+   "booked": 108063.65,
    "avgDaysToCollect": 18
   },
   "ytd": {
@@ -79,17 +79,17 @@
    "dlcCount": 287,
    "expCredited": 27002.46,
    "dealsCollected": 428,
-   "dealsWon": 476,
+   "dealsWon": 477,
    "inPeriodCredited": 427508.76,
-   "booked": 582431.94,
+   "booked": 583181.94,
    "avgDaysToCollect": 9
   },
   "pending": {
    "deals": 1,
    "dealAmount": 2500,
-   "dlcCount": 1,
-   "dlcAmount": 12,
-   "amount": 2512
+   "dlcCount": 0,
+   "dlcAmount": 0,
+   "amount": 2500
   },
   "awaiting": {
    "deals": 50,
@@ -108,9 +108,9 @@
     "dlcCount": 0,
     "expCredited": 3925,
     "dealsCollected": 14,
-    "dealsWon": 9,
+    "dealsWon": 10,
     "inPeriodCredited": 13292,
-    "booked": 13492,
+    "booked": 14242,
     "avgDaysToCollect": 18
    },
    "lastMonth": {
@@ -132,9 +132,9 @@
     "dlcCount": 0,
     "expCredited": 8880,
     "dealsCollected": 41,
-    "dealsWon": 30,
+    "dealsWon": 31,
     "inPeriodCredited": 36797,
-    "booked": 45292,
+    "booked": 46042,
     "avgDaysToCollect": 26
    },
    "ytd": {
@@ -144,9 +144,9 @@
     "dlcCount": 0,
     "expCredited": 8880,
     "dealsCollected": 120,
-    "dealsWon": 134,
+    "dealsWon": 135,
     "inPeriodCredited": 141486.82,
-    "booked": 186061.04,
+    "booked": 186811.04,
     "avgDaysToCollect": 14
    },
    "pending": {
@@ -347,11 +347,11 @@
    "pending": {
     "deals": 0,
     "dealAmount": 0,
-    "dlcCount": 1,
-    "dlcAmount": 12,
-    "dlcLaterCount": 2,
-    "dlcLaterAmount": 24,
-    "amount": 12
+    "dlcCount": 0,
+    "dlcAmount": 0,
+    "dlcLaterCount": 3,
+    "dlcLaterAmount": 36,
+    "amount": 0
    },
    "awaiting": {
     "deals": 0,
@@ -577,8 +577,8 @@
    "from": "2026-12-24",
    "to": "2026-12-30",
    "now": {
-    "dealsWon": 3,
-    "bookedMrr": 4125,
+    "dealsWon": 4,
+    "bookedMrr": 4875,
     "dlcPaid": 25,
     "dlcAmount": 312
    },
@@ -590,8 +590,8 @@
    },
    "from30": "2026-12-01",
    "now30": {
-    "dealsWon": 25,
-    "bookedMrr": 33197,
+    "dealsWon": 26,
+    "bookedMrr": 33947,
     "dlcPaid": 215,
     "dlcAmount": 2604
    },
@@ -606,10 +606,10 @@
  "netMrr": {
   "month": "2026-12",
   "totals": {
-   "New": 27598.23,
+   "New": 29398.23,
    "Reactivation": 4000,
    "Upgrade": 12892,
-   "Downgrade": 7163.06,
+   "Downgrade": 7363.06,
    "Cancellation": 31342,
    "Pending cancellation": 1359,
    "Lapsed": 37630
@@ -619,8 +619,8 @@
    "Lapsed": 38,
    "Cancellation": 35,
    "Upgrade": 22,
-   "Downgrade": 16,
-   "New": 21,
+   "Downgrade": 17,
+   "New": 22,
    "Reactivation": 3
   }
  }

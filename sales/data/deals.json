@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2026-12-30T16:47:54.579Z",
+  "builtAt": "2026-12-30T17:48:33.731Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7531,6 +7531,27 @@
    "waitWhy": "",
    "expect": null,
    "cash": 1500,
+   "failDay": ""
+  },
+  {
+   "id": "327047998149",
+   "ae": "Ky Decker",
+   "company": "State 48 Garage Doors",
+   "type": "New Business",
+   "close": "2026-12-30",
+   "booked": 750,
+   "status": "No Stripe link",
+   "creditedMonth": "",
+   "collectedDate": "",
+   "credited": 0,
+   "daysToCollect": "",
+   "waitingDays": null,
+   "billsThisMonth": false,
+   "issue": "No Stripe link in HubSpot",
+   "issueDays": 0,
+   "waitWhy": "",
+   "expect": null,
+   "cash": 0,
    "failDay": ""
   },
   {
