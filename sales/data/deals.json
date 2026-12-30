@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2026-12-30T21:47:54.952Z",
+  "builtAt": "2026-12-30T22:48:00.364Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -7552,6 +7552,27 @@
    "waitWhy": "fee waived in Stripe until 2027-02-28",
    "expect": null,
    "cash": 0,
+   "failDay": ""
+  },
+  {
+   "id": "372131685092",
+   "ae": "Blake Fenn",
+   "company": "Air-zona Air Conditioning, Heating, & Ventilation L.L.C.",
+   "type": "New Business",
+   "close": "2026-12-30",
+   "booked": 1800,
+   "status": "Collected",
+   "creditedMonth": "2026-12",
+   "collectedDate": "2026-12-30",
+   "credited": 1800,
+   "daysToCollect": 0,
+   "waitingDays": null,
+   "billsThisMonth": false,
+   "issue": "",
+   "issueDays": null,
+   "waitWhy": "",
+   "expect": null,
+   "cash": 3305,
    "failDay": ""
   },
   {
