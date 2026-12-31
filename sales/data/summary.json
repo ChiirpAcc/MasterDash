@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2026-12-31T17:47:53.611Z",
+  "builtAt": "2026-12-31T18:47:58.418Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -606,7 +606,7 @@
  "netMrr": {
   "month": "2026-12",
   "totals": {
-   "New": 29398.23,
+   "New": 28460.73,
    "Reactivation": 4000,
    "Upgrade": 13542,
    "Downgrade": 7363.06,
@@ -620,7 +620,7 @@
    "Upgrade": 23,
    "Downgrade": 17,
    "Pending cancellation": 1,
-   "New": 22,
+   "New": 21,
    "Reactivation": 3
   }
  }
