@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2026-12-31T20:48:09.964Z",
+  "builtAt": "2026-12-31T21:48:39.769Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -5398,16 +5398,16 @@
    "type": "New Business",
    "close": "2026-08-31",
    "booked": 2500,
-   "status": "Awaiting first payment",
+   "status": "Not paid after 60 days",
    "creditedMonth": "",
    "collectedDate": "",
    "credited": 0,
    "daysToCollect": "",
    "waitingDays": 122,
-   "billsThisMonth": true,
+   "billsThisMonth": false,
    "issue": "",
    "issueDays": null,
-   "waitWhy": "Stripe charge before month end",
+   "waitWhy": "",
    "expect": null,
    "cash": 0,
    "failDay": ""
