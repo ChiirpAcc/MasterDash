@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2026-12-31T12:47:53.402Z",
+  "builtAt": "2026-12-31T13:48:46.757Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -39,12 +39,38 @@
   "month": "2026-12",
   "bomMonth": "2026-11",
   "bom": 734426.04,
-  "current": 736245.49,
-  "dataThrough": "2026-12-30",
+  "current": 736260.49,
+  "dataThrough": "2026-12-31",
   "churned": {
-   "count": 42,
-   "mrr": 43442,
+   "count": 43,
+   "mrr": 44292,
    "rows": [
+    {
+     "company": "Integrity Heating & Air",
+     "am": "Adonis Cermeno",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-04-28, ends 2026-12-31 mid-term",
+     "mrr": 1100,
+     "requested": "2026-12-22",
+     "ended": "2026-12-31",
+     "unexpected": false,
+     "customers": [
+      "cus_SDJgLu0bdYEnhG"
+     ]
+    },
+    {
+     "company": "Air Dynamics Heating & Cooling",
+     "am": "Zeus Acosta",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-08-05, ends 2026-12-30 mid-term",
+     "mrr": 850,
+     "requested": "2026-12-07",
+     "ended": "2026-12-30",
+     "unexpected": false,
+     "customers": [
+      "cus_SuRvHB4yAOBQog"
+     ]
+    },
     {
      "company": "De Hart Plumbing Heating and Cooling",
      "am": "Luciana Flores",
@@ -56,19 +82,6 @@
      "unexpected": false,
      "customers": [
       "cus_Rg5NqqzDV2CZEb"
-     ]
-    },
-    {
-     "company": "Integrity Heating & Air",
-     "am": "Adonis Cermeno",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2025-04-28, ends 2026-12-28 mid-term",
-     "mrr": 1100,
-     "requested": "2026-12-22",
-     "ended": "2026-12-28",
-     "unexpected": false,
-     "customers": [
-      "cus_SDJgLu0bdYEnhG"
      ]
     },
     {
@@ -98,17 +111,17 @@
      ]
     },
     {
-     "company": "ABC Plumbing, Sewer, Heating, Cooling & Electric Tampa",
-     "am": "Zeus Acosta",
+     "company": "ABC Plumbing, Sewer, Heating, Cooling & Electric",
+     "am": "Adonis Cermeno",
      "kind": "Non-renewal",
-     "kindWhy": "ends 2026-12-24, renewal date 2026-12-24",
+     "kindWhy": "ends 2026-12-24, renewal date 2026-12-18",
      "mrr": 650,
      "requested": "2026-10-27",
      "ended": "2026-12-24",
      "unexpected": false,
      "customers": [
-      "cus_TezonKxcv6a2a3",
-      "cus_Td1DMJpA9pFo3s"
+      "cus_Td1DMJpA9pFo3s",
+      "cus_TezonKxcv6a2a3"
      ]
     },
     {
@@ -599,18 +612,9 @@
    "mrr": 15050
   },
   "endingThisMonth": {
-   "count": 2,
-   "mrr": 2199,
+   "count": 1,
+   "mrr": 1349,
    "rows": [
-    {
-     "company": "Air Dynamics Heating & Cooling",
-     "am": "Zeus Acosta",
-     "kind": "Early cancellation",
-     "kindWhy": "12-month term from 2025-08-05, ends 2026-12-30 mid-term",
-     "mrr": 850,
-     "requested": "2026-12-07",
-     "endsAt": "2026-12-30"
-    },
     {
      "company": "Titan Roofing and Exteriors",
      "am": "Luciana Flores",
@@ -623,14 +627,14 @@
    ]
   },
   "endingLater": {
-   "count": 26,
-   "mrr": 20645.88
+   "count": 31,
+   "mrr": 23819.88
   },
-  "lostSoFar": 43442,
+  "lostSoFar": 44292,
   "lostSigma": 23591,
-  "retainedSoFar": 0.941,
+  "retainedSoFar": 0.94,
   "retainedIfAllEnd": 0.938,
-  "eomMrr": 734046.49,
+  "eomMrr": 734911.49,
   "trailing": [
    {
     "month": "2026-10",
@@ -640,9 +644,9 @@
    },
    {
     "month": "2026-11",
-    "kept": 0.928,
+    "kept": 0.929,
     "bom": 732604.06,
-    "lost": 52655
+    "lost": 51755
    }
   ]
  }
