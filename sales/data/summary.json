@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2026-12-30T23:47:55.913Z",
+  "builtAt": "2026-12-31T00:48:03.277Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -37,10 +37,10 @@
  },
  "team": {
   "thisMonth": {
-   "credited": 50132.25,
+   "credited": 50144.25,
    "newCredited": 42223.25,
-   "dlcCredited": 2604,
-   "dlcCount": 215,
+   "dlcCredited": 2616,
+   "dlcCount": 216,
    "expCredited": 5305,
    "dealsCollected": 37,
    "dealsWon": 27,
@@ -49,10 +49,10 @@
    "avgDaysToCollect": 15
   },
   "lastMonth": {
-   "credited": 43173.15,
+   "credited": 43161.15,
    "newCredited": 33354.15,
-   "dlcCredited": 864,
-   "dlcCount": 72,
+   "dlcCredited": 852,
+   "dlcCount": 71,
    "expCredited": 8955,
    "dealsCollected": 46,
    "dealsWon": 37,
@@ -297,10 +297,10 @@
   },
   {
    "thisMonth": {
-    "credited": 2604,
+    "credited": 2616,
     "newCredited": 0,
-    "dlcCredited": 2604,
-    "dlcCount": 215,
+    "dlcCredited": 2616,
+    "dlcCount": 216,
     "expCredited": 0,
     "dealsCollected": 0,
     "dealsWon": 0,
@@ -309,10 +309,10 @@
     "avgDaysToCollect": null
    },
    "lastMonth": {
-    "credited": 864,
+    "credited": 852,
     "newCredited": 0,
-    "dlcCredited": 864,
-    "dlcCount": 72,
+    "dlcCredited": 852,
+    "dlcCount": 71,
     "expCredited": 0,
     "dealsCollected": 0,
     "dealsWon": 0,
@@ -579,8 +579,8 @@
    "now": {
     "dealsWon": 5,
     "bookedMrr": 6675,
-    "dlcPaid": 25,
-    "dlcAmount": 312
+    "dlcPaid": 26,
+    "dlcAmount": 324
    },
    "prev": {
     "dealsWon": 4,
@@ -592,14 +592,14 @@
    "now30": {
     "dealsWon": 27,
     "bookedMrr": 35747,
-    "dlcPaid": 215,
-    "dlcAmount": 2604
+    "dlcPaid": 216,
+    "dlcAmount": 2616
    },
    "prev30": {
     "dealsWon": 37,
     "bookedMrr": 47066.65,
-    "dlcPaid": 72,
-    "dlcAmount": 864
+    "dlcPaid": 71,
+    "dlcAmount": 852
    }
   }
  },
@@ -608,7 +608,7 @@
   "totals": {
    "New": 29398.23,
    "Reactivation": 4000,
-   "Upgrade": 12892,
+   "Upgrade": 13542,
    "Downgrade": 7363.06,
    "Cancellation": 31342,
    "Pending cancellation": 1359,
@@ -617,8 +617,8 @@
   "counts": {
    "Pending cancellation": 2,
    "Lapsed": 38,
+   "Upgrade": 23,
    "Cancellation": 35,
-   "Upgrade": 22,
    "Downgrade": 17,
    "New": 22,
    "Reactivation": 3
