@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2026-12-31T06:48:27.613Z",
+  "builtAt": "2026-12-31T07:47:55.556Z",
   "month": "2026-12",
   "periods": {
    "thisMonth": [
@@ -226,7 +226,7 @@
     "booked": 11149,
     "stale": 10
    },
-   "collectionRate": 0.886,
+   "collectionRate": 0.888,
    "ae": "Blake Fenn",
    "onRoster": true
   },
@@ -574,32 +574,32 @@
    }
   },
   "sales": {
-   "from": "2026-12-24",
-   "to": "2026-12-30",
+   "from": "2026-12-25",
+   "to": "2026-12-31",
    "now": {
     "dealsWon": 5,
     "bookedMrr": 6675,
-    "dlcPaid": 26,
-    "dlcAmount": 324
+    "dlcPaid": 20,
+    "dlcAmount": 252
    },
    "prev": {
-    "dealsWon": 4,
-    "bookedMrr": 7100,
-    "dlcPaid": 46,
-    "dlcAmount": 552
+    "dealsWon": 3,
+    "bookedMrr": 5100,
+    "dlcPaid": 41,
+    "dlcAmount": 492
    },
-   "from30": "2026-12-01",
+   "from30": "2026-12-02",
    "now30": {
-    "dealsWon": 27,
-    "bookedMrr": 35747,
-    "dlcPaid": 216,
-    "dlcAmount": 2616
+    "dealsWon": 25,
+    "bookedMrr": 33497,
+    "dlcPaid": 208,
+    "dlcAmount": 2520
    },
    "prev30": {
-    "dealsWon": 37,
-    "bookedMrr": 47066.65,
-    "dlcPaid": 70,
-    "dlcAmount": 840
+    "dealsWon": 39,
+    "bookedMrr": 49316.65,
+    "dlcPaid": 78,
+    "dlcAmount": 936
    }
   }
  },
