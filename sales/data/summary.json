@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2027-01-01T18:48:24.852Z",
+  "builtAt": "2027-01-01T19:50:59.068Z",
   "month": "2027-01",
   "periods": {
    "thisMonth": [
@@ -49,8 +49,8 @@
    "avgDaysToCollect": null
   },
   "lastMonth": {
-   "credited": 320808.22,
-   "newCredited": 273243.25,
+   "credited": 322808.22,
+   "newCredited": 275243.25,
    "dlcCredited": 2628,
    "dlcCount": 217,
    "expCredited": 44936.97,
@@ -181,8 +181,8 @@
     "avgDaysToCollect": null
    },
    "lastMonth": {
-    "credited": 72581.2,
-    "newCredited": 68531.2,
+    "credited": 73131.2,
+    "newCredited": 69081.2,
     "dlcCredited": 0,
     "dlcCount": 0,
     "expCredited": 4050,
@@ -246,8 +246,8 @@
     "avgDaysToCollect": null
    },
    "lastMonth": {
-    "credited": 104078,
-    "newCredited": 91303,
+    "credited": 104228,
+    "newCredited": 91453,
     "dlcCredited": 0,
     "dlcCount": 0,
     "expCredited": 12775,
@@ -311,8 +311,8 @@
     "avgDaysToCollect": null
    },
    "lastMonth": {
-    "credited": 69206.4,
-    "newCredited": 53657.4,
+    "credited": 69406.4,
+    "newCredited": 53857.4,
     "dlcCredited": 0,
     "dlcCount": 0,
     "expCredited": 15549,
@@ -376,8 +376,8 @@
     "avgDaysToCollect": null
    },
    "lastMonth": {
-    "credited": 72314.62,
-    "newCredited": 59751.65,
+    "credited": 73414.62,
+    "newCredited": 60851.65,
     "dlcCredited": 0,
     "dlcCount": 0,
     "expCredited": 12562.97,

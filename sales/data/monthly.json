@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2027-01-01T18:48:24.852Z",
+  "builtAt": "2027-01-01T19:50:59.068Z",
   "month": "2027-01",
   "periods": {
    "thisMonth": [
@@ -570,8 +570,8 @@
    "won": 8,
    "booked": 12550,
    "collectedDeals": 57,
-   "credited": 72581.2,
-   "newCredited": 68531.2,
+   "credited": 73131.2,
+   "newCredited": 69081.2,
    "expCredited": 4050,
    "dlcCredited": 0,
    "dlcCount": 0
@@ -594,8 +594,8 @@
    "won": 10,
    "booked": 14242,
    "collectedDeals": 74,
-   "credited": 104078,
-   "newCredited": 91303,
+   "credited": 104228,
+   "newCredited": 91453,
    "expCredited": 12775,
    "dlcCredited": 0,
    "dlcCount": 0
@@ -606,8 +606,8 @@
    "won": 1,
    "booked": 1500,
    "collectedDeals": 64,
-   "credited": 72314.62,
-   "newCredited": 59751.65,
+   "credited": 73414.62,
+   "newCredited": 60851.65,
    "expCredited": 12562.97,
    "dlcCredited": 0,
    "dlcCount": 0
@@ -618,8 +618,8 @@
    "won": 8,
    "booked": 7455,
    "collectedDeals": 63,
-   "credited": 69206.4,
-   "newCredited": 53657.4,
+   "credited": 69406.4,
+   "newCredited": 53857.4,
    "expCredited": 15549,
    "dlcCredited": 0,
    "dlcCount": 0
