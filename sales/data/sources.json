@@ -1,24 +1,24 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2027-01-01T06:47:47.203Z",
-  "month": "2026-12",
+  "builtAt": "2027-01-01T07:48:07.934Z",
+  "month": "2027-01",
   "periods": {
    "thisMonth": [
+    "2027-01",
+    "2027-01"
+   ],
+   "lastMonth": [
     "2026-12",
     "2026-12"
    ],
-   "lastMonth": [
-    "2026-11",
-    "2026-11"
-   ],
    "qtd": [
-    "2026-10",
-    "2026-12"
+    "2027-01",
+    "2027-01"
    ],
    "ytd": [
-    "2026-01",
-    "2026-12"
+    "2027-01",
+    "2027-01"
    ]
   },
   "roster": [
@@ -36,29 +36,29 @@
   "rule": "A rep is credited with the first month’s MRR of each New Business or Expansion deal they close, in the month the customer first pays."
  },
  "sources": {
-  "month": "2026-12",
+  "month": "2027-01",
   "thisMonth": {
-   "total": 50028.25,
+   "total": 0,
    "mediums": [
     {
      "medium": "Events",
-     "credited": 9130,
-     "deals": 7
+     "credited": 0,
+     "deals": 0
     },
     {
      "medium": "Partners and referrals",
-     "credited": 26923.25,
-     "deals": 21
+     "credited": 0,
+     "deals": 0
     },
     {
      "medium": "Webinars",
-     "credited": 3100,
-     "deals": 2
+     "credited": 0,
+     "deals": 0
     },
     {
      "medium": "Digital",
-     "credited": 10875,
-     "deals": 8
+     "credited": 0,
+     "deals": 0
     },
     {
      "medium": "Account Manager",
@@ -71,227 +71,44 @@
      "deals": 0
     }
    ],
-   "top": [
-    {
-     "source": "FieldEdge",
-     "medium": "Partners and referrals",
-     "credited": 12673.25,
-     "deals": 12
-    },
-    {
-     "source": "Podium",
-     "medium": "Partners and referrals",
-     "credited": 5625,
-     "deals": 3
-    },
-    {
-     "source": "Direct Traffic",
-     "medium": "Digital",
-     "credited": 4000,
-     "deals": 2
-    },
-    {
-     "source": "2026 - Qualified Remodeler Top 500",
-     "medium": "Events",
-     "credited": 3750,
-     "deals": 1
-    },
-    {
-     "source": "Web Search",
-     "medium": "Digital",
-     "credited": 3050,
-     "deals": 2
-    },
-    {
-     "source": "Website",
-     "medium": "Digital",
-     "credited": 3000,
-     "deals": 2
-    },
-    {
-     "source": "2026 - Pantheon",
-     "medium": "Events",
-     "credited": 2250,
-     "deals": 2
-    },
-    {
-     "source": "Nexstar",
-     "medium": "Partners and referrals",
-     "credited": 2250,
-     "deals": 1
-    }
-   ]
+   "top": []
   },
   "ytd": {
-   "total": 435608.76,
+   "total": 0,
    "mediums": [
     {
      "medium": "Events",
-     "credited": 104974.32,
-     "deals": 94
+     "credited": 0,
+     "deals": 0
     },
     {
      "medium": "Partners and referrals",
-     "credited": 189403.5,
-     "deals": 197
+     "credited": 0,
+     "deals": 0
     },
     {
      "medium": "Webinars",
-     "credited": 8100,
-     "deals": 8
+     "credited": 0,
+     "deals": 0
     },
     {
      "medium": "Digital",
-     "credited": 130464.33,
-     "deals": 125
+     "credited": 0,
+     "deals": 0
     },
     {
      "medium": "Account Manager",
-     "credited": 2016.61,
-     "deals": 5
+     "credited": 0,
+     "deals": 0
     },
     {
      "medium": "Untagged",
-     "credited": 650,
-     "deals": 1
+     "credited": 0,
+     "deals": 0
     }
    ],
-   "top": [
-    {
-     "source": "Website",
-     "medium": "Digital",
-     "credited": 52549,
-     "deals": 48
-    },
-    {
-     "source": "Facebook",
-     "medium": "Digital",
-     "credited": 29150,
-     "deals": 31
-    },
-    {
-     "source": "FieldEdge",
-     "medium": "Partners and referrals",
-     "credited": 25223.25,
-     "deals": 24
-    },
-    {
-     "source": "Partnerships",
-     "medium": "Partners and referrals",
-     "credited": 23347,
-     "deals": 26
-    },
-    {
-     "source": "LAB",
-     "medium": "Partners and referrals",
-     "credited": 13455.25,
-     "deals": 19
-    },
-    {
-     "source": "Referrals",
-     "medium": "Partners and referrals",
-     "credited": 11980,
-     "deals": 13
-    },
-    {
-     "source": "Meta",
-     "medium": "Digital",
-     "credited": 11880.33,
-     "deals": 14
-    },
-    {
-     "source": "Direct Traffic",
-     "medium": "Digital",
-     "credited": 11250,
-     "deals": 7
-    }
-   ]
+   "top": []
   },
-  "daily": [
-   {
-    "day": "2026-12-01",
-    "amount": 1500
-   },
-   {
-    "day": "2026-12-02",
-    "amount": 4125
-   },
-   {
-    "day": "2026-12-04",
-    "amount": 750
-   },
-   {
-    "day": "2026-12-08",
-    "amount": 3929.5
-   },
-   {
-    "day": "2026-12-10",
-    "amount": 4750
-   },
-   {
-    "day": "2026-12-11",
-    "amount": 2200
-   },
-   {
-    "day": "2026-12-12",
-    "amount": 2500
-   },
-   {
-    "day": "2026-12-14",
-    "amount": 4625
-   },
-   {
-    "day": "2026-12-15",
-    "amount": 2705
-   },
-   {
-    "day": "2026-12-16",
-    "amount": 750
-   },
-   {
-    "day": "2026-12-17",
-    "amount": 2425
-   },
-   {
-    "day": "2026-12-18",
-    "amount": 1000
-   },
-   {
-    "day": "2026-12-19",
-    "amount": 2500
-   },
-   {
-    "day": "2026-12-22",
-    "amount": 3750
-   },
-   {
-    "day": "2026-12-23",
-    "amount": 1718.75
-   },
-   {
-    "day": "2026-12-24",
-    "amount": 400
-   },
-   {
-    "day": "2026-12-25",
-    "amount": 1225
-   },
-   {
-    "day": "2026-12-26",
-    "amount": 2250
-   },
-   {
-    "day": "2026-12-28",
-    "amount": 2625
-   },
-   {
-    "day": "2026-12-30",
-    "amount": 1800
-   },
-   {
-    "day": "2026-12-31",
-    "amount": 2500
-   }
-  ]
+  "daily": []
  }
 }
