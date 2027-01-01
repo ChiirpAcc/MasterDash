@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2027-01-01T07:48:07.934Z",
+  "builtAt": "2027-01-01T08:47:50.675Z",
   "month": "2027-01",
   "periods": {
    "thisMonth": [
@@ -7615,27 +7615,6 @@
    "waitWhy": "",
    "expect": null,
    "cash": 1250,
-   "failDay": ""
-  },
-  {
-   "id": "up-2026-12-370412079812",
-   "ae": "Ky Decker",
-   "company": "Seaside Heating and Cooling",
-   "type": "Expansion",
-   "close": "",
-   "booked": 0,
-   "status": "Collected",
-   "creditedMonth": "2026-12",
-   "collectedDate": "2026-12-17",
-   "credited": 425,
-   "daysToCollect": "",
-   "waitingDays": null,
-   "billsThisMonth": false,
-   "issue": "",
-   "issueDays": null,
-   "waitWhy": "",
-   "expect": null,
-   "cash": 850,
    "failDay": ""
   },
   {

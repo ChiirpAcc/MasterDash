@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2027-01-01T07:48:07.934Z",
+  "builtAt": "2027-01-01T08:47:50.675Z",
   "month": "2027-01",
   "periods": {
    "thisMonth": [
@@ -56,25 +56,25 @@
    "rows": [
     {
      "company": "Titan Roofing and Exteriors",
-     "am": "",
-     "kind": "",
-     "kindWhy": "",
+     "am": "Luciana Flores",
+     "kind": "Non-renewal",
+     "kindWhy": "ends 2026-12-31, renewal date 2026-12-31",
      "mrr": 1349,
      "requested": "2026-12-18",
      "endsAt": "2026-12-31"
     },
     {
      "company": "Lavallee Electrical",
-     "am": "",
-     "kind": "",
-     "kindWhy": "",
+     "am": "Zeus Acosta",
+     "kind": "Non-renewal",
+     "kindWhy": "ends 2027-01-01, renewal date 2026-12-02",
      "mrr": 899,
      "requested": "2026-12-08",
      "endsAt": "2027-01-01"
     },
     {
      "company": "TGR1 LLC",
-     "am": "",
+     "am": "Zeus Acosta",
      "kind": "",
      "kindWhy": "",
      "mrr": 10,
@@ -83,7 +83,7 @@
     },
     {
      "company": "R&R Pools",
-     "am": "",
+     "am": "Adonis Cermeno",
      "kind": "",
      "kindWhy": "",
      "mrr": 500,
@@ -92,34 +92,34 @@
     },
     {
      "company": "West Michigan Generator LLC",
-     "am": "",
-     "kind": "",
-     "kindWhy": "",
+     "am": "Zeus Acosta",
+     "kind": "Non-renewal",
+     "kindWhy": "ends 2027-01-03, renewal date 2026-12-03",
      "mrr": 700,
      "requested": "2026-12-12",
      "endsAt": "2027-01-03"
     },
     {
      "company": "S&J Plumbing and Gasfitting",
-     "am": "",
-     "kind": "",
-     "kindWhy": "",
+     "am": "Zeus Acosta",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-11-05, ends 2027-01-04 mid-term",
      "mrr": 700,
      "requested": "2026-12-15",
      "endsAt": "2027-01-04"
     },
     {
      "company": "Metro Builders, Inc",
-     "am": "",
-     "kind": "",
-     "kindWhy": "",
+     "am": "Logun Williamson",
+     "kind": "Non-renewal",
+     "kindWhy": "ends 2027-01-04, renewal date 2027-02-04",
      "mrr": 949,
      "requested": "2026-11-10",
      "endsAt": "2027-01-04"
     },
     {
      "company": "Marathon Plumbing, Heating, & Air",
-     "am": "",
+     "am": "Zeus Acosta",
      "kind": "",
      "kindWhy": "",
      "mrr": 850,
@@ -128,16 +128,16 @@
     },
     {
      "company": "Scottsdale Air",
-     "am": "",
-     "kind": "",
-     "kindWhy": "",
+     "am": "Korth Rushdi",
+     "kind": "Month-to-month",
+     "kindWhy": "contract term 1 month",
      "mrr": 650,
      "requested": "2026-12-21",
      "endsAt": "2027-01-05"
     },
     {
      "company": "Dryer Vent Tech",
-     "am": "",
+     "am": "Zeus Acosta",
      "kind": "",
      "kindWhy": "",
      "mrr": 130,
@@ -146,25 +146,25 @@
     },
     {
      "company": "Concrete Driveway Co.",
-     "am": "",
-     "kind": "",
-     "kindWhy": "",
+     "am": "Adonis Cermeno",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-07-08, ends 2027-01-07 mid-term",
      "mrr": 1000,
      "requested": "2026-12-02",
      "endsAt": "2027-01-07"
     },
     {
      "company": "Routon Enterprises, Inc. DBA American Leak Detection",
-     "am": "",
-     "kind": "",
-     "kindWhy": "",
+     "am": "Zeus Acosta",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-09-09, ends 2027-01-09 mid-term",
      "mrr": 749,
      "requested": "2026-12-10",
      "endsAt": "2027-01-09"
     },
     {
      "company": "Prolift Garage Doors",
-     "am": "",
+     "am": "Zeus Acosta",
      "kind": "",
      "kindWhy": "",
      "mrr": 1000,
@@ -173,25 +173,25 @@
     },
     {
      "company": "Zoom Zoom Air Conditioning",
-     "am": "",
-     "kind": "",
-     "kindWhy": "",
+     "am": "Adonis Cermeno",
+     "kind": "Non-renewal",
+     "kindWhy": "ends 2027-01-13, renewal date 2027-01-13",
      "mrr": 1049,
      "requested": "2026-12-08",
      "endsAt": "2027-01-13"
     },
     {
      "company": "Southern Roofing Solutions",
-     "am": "",
-     "kind": "",
-     "kindWhy": "",
+     "am": "Zeus Acosta",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2026-07-13, ends 2027-01-13 mid-term",
      "mrr": 1500,
      "requested": "2026-11-24",
      "endsAt": "2027-01-13"
     },
     {
      "company": "Bacon Plumbing Heating Air Electric",
-     "am": "",
+     "am": "Luciana Flores",
      "kind": "",
      "kindWhy": "",
      "mrr": 1000,
@@ -200,25 +200,25 @@
     },
     {
      "company": "Avid Turf",
-     "am": "",
-     "kind": "",
-     "kindWhy": "",
+     "am": "Adonis Cermeno",
+     "kind": "Early cancellation",
+     "kindWhy": "6-month term from 2026-05-14, ends 2027-01-20 mid-term",
      "mrr": 1000,
      "requested": "2026-12-21",
      "endsAt": "2027-01-20"
     },
     {
      "company": "Bee Right There Heating and Air",
-     "am": "",
-     "kind": "",
-     "kindWhy": "",
+     "am": "Zeus Acosta",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2024-08-20, ends 2027-01-20 mid-term",
      "mrr": 721.88,
      "requested": "2026-12-16",
      "endsAt": "2027-01-20"
     },
     {
      "company": "Kahuna Comfort",
-     "am": "",
+     "am": "Luciana Flores",
      "kind": "",
      "kindWhy": "",
      "mrr": 1600,
@@ -227,7 +227,7 @@
     },
     {
      "company": "Balanced Group",
-     "am": "",
+     "am": "Zeus Acosta",
      "kind": "",
      "kindWhy": "",
      "mrr": 425,
@@ -236,25 +236,25 @@
     },
     {
      "company": "Baethke Plumbing, Inc",
-     "am": "",
-     "kind": "",
-     "kindWhy": "",
+     "am": "Zeus Acosta",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-05-27, ends 2027-01-26 mid-term",
      "mrr": 650,
      "requested": "2026-12-10",
      "endsAt": "2027-01-26"
     },
     {
      "company": "All Weather Heating and Air Conditioning, LLC.",
-     "am": "",
-     "kind": "",
-     "kindWhy": "",
+     "am": "Zeus Acosta",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-05-28, ends 2027-01-27 mid-term",
      "mrr": 350,
      "requested": "2026-12-15",
      "endsAt": "2027-01-27"
     },
     {
      "company": "TemperaturePro Lowcountry",
-     "am": "",
+     "am": "Zeus Acosta",
      "kind": "",
      "kindWhy": "",
      "mrr": 650,
@@ -263,16 +263,16 @@
     },
     {
      "company": "Franklin Plumbing and Drain Cleaning",
-     "am": "",
-     "kind": "",
-     "kindWhy": "",
+     "am": "Zeus Acosta",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2025-04-30, ends 2027-01-29 mid-term",
      "mrr": 700,
      "requested": "2026-12-11",
      "endsAt": "2027-01-29"
     },
     {
      "company": "Climate Zone",
-     "am": "",
+     "am": "Zeus Acosta",
      "kind": "",
      "kindWhy": "",
      "mrr": 850,
@@ -281,9 +281,9 @@
     },
     {
      "company": "Higdon service",
-     "am": "",
-     "kind": "",
-     "kindWhy": "",
+     "am": "Zeus Acosta",
+     "kind": "Non-renewal",
+     "kindWhy": "ends 2027-01-31, renewal date 2027-01-22",
      "mrr": 500,
      "requested": "2026-12-30",
      "endsAt": "2027-01-31"

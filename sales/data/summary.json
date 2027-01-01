@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2027-01-01T07:48:07.934Z",
+  "builtAt": "2027-01-01T08:47:50.675Z",
   "month": "2027-01",
   "periods": {
    "thisMonth": [
@@ -49,12 +49,12 @@
    "avgDaysToCollect": null
   },
   "lastMonth": {
-   "credited": 54842.25,
+   "credited": 54417.25,
    "newCredited": 45973.25,
    "dlcCredited": 2664,
    "dlcCount": 220,
-   "expCredited": 6205,
-   "dealsCollected": 40,
+   "expCredited": 5780,
+   "dealsCollected": 39,
    "dealsWon": 27,
    "inPeriodCredited": 32878.25,
    "booked": 35747,
@@ -246,12 +246,12 @@
     "avgDaysToCollect": null
    },
    "lastMonth": {
-    "credited": 23967,
+    "credited": 23542,
     "newCredited": 19142,
     "dlcCredited": 0,
     "dlcCount": 0,
-    "expCredited": 4825,
-    "dealsCollected": 17,
+    "expCredited": 4400,
+    "dealsCollected": 16,
     "dealsWon": 10,
     "inPeriodCredited": 13292,
     "booked": 14242,
@@ -603,5 +603,23 @@
    }
   }
  },
- "netMrr": null
+ "netMrr": {
+  "month": "2027-01",
+  "totals": {
+   "New": 0,
+   "Reactivation": 6500,
+   "Upgrade": 6500,
+   "Downgrade": 4896.02,
+   "Cancellation": 0,
+   "Pending cancellation": 20322.88,
+   "Lapsed": 29358
+  },
+  "counts": {
+   "Pending cancellation": 24,
+   "Upgrade": 6,
+   "Downgrade": 9,
+   "Lapsed": 26,
+   "Reactivation": 3
+  }
+ }
 }
