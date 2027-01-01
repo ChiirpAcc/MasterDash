@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2027-01-01T12:47:48.604Z",
+  "builtAt": "2027-01-01T13:48:26.226Z",
   "month": "2027-01",
   "periods": {
    "thisMonth": [
@@ -38,8 +38,8 @@
  "retention": {
   "month": "2027-01",
   "bomMonth": "2026-12",
-  "bom": 736260.49,
-  "current": 736260.49,
+  "bom": 737411.49,
+  "current": 737411.49,
   "dataThrough": "2026-12-31",
   "churned": {
    "count": 0,
@@ -51,18 +51,9 @@
    "mrr": 0
   },
   "endingThisMonth": {
-   "count": 26,
-   "mrr": 20481.88,
+   "count": 27,
+   "mrr": 21117.88,
    "rows": [
-    {
-     "company": "Titan Roofing and Exteriors",
-     "am": "Luciana Flores",
-     "kind": "Non-renewal",
-     "kindWhy": "ends 2026-12-31, renewal date 2026-12-31",
-     "mrr": 1349,
-     "requested": "2026-12-18",
-     "endsAt": "2026-12-31"
-    },
     {
      "company": "Lavallee Electrical",
      "am": "Zeus Acosta",
@@ -80,6 +71,15 @@
      "mrr": 10,
      "requested": "2026-11-30",
      "endsAt": "2027-01-01"
+    },
+    {
+     "company": "Viviano Heating and Air Conditioning LLC",
+     "am": "Adonis Cermeno",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2026-03-02, ends 2027-01-02 mid-term",
+     "mrr": 1250,
+     "requested": "2026-12-31",
+     "endsAt": "2027-01-02"
     },
     {
      "company": "R&R Pools",
@@ -280,6 +280,15 @@
      "endsAt": "2027-01-30"
     },
     {
+     "company": "AiRight Cooling, Heating & Plumbing",
+     "am": "Zeus Acosta",
+     "kind": "Early cancellation",
+     "kindWhy": "12-month term from 2024-10-30, ends 2027-01-30 mid-term",
+     "mrr": 735,
+     "requested": "2026-12-31",
+     "endsAt": "2027-01-30"
+    },
+    {
      "company": "Higdon service",
      "am": "Zeus Acosta",
      "kind": "Non-renewal",
@@ -295,23 +304,10 @@
    "mrr": 4687
   },
   "lostSoFar": 0,
-  "lostSigma": null,
+  "lostSigma": 7249,
   "retainedSoFar": 1,
-  "retainedIfAllEnd": 0.972,
-  "eomMrr": 715778.61,
-  "trailing": [
-   {
-    "month": "2026-11",
-    "kept": 0.929,
-    "bom": 732604.06,
-    "lost": 51755
-   },
-   {
-    "month": "2026-12",
-    "kept": 0.968,
-    "bom": 734426.04,
-    "lost": 23591
-   }
-  ]
+  "retainedIfAllEnd": 0.971,
+  "eomMrr": 716293.61,
+  "trailing": []
  }
 }
