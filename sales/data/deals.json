@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2027-01-02T12:48:31.814Z",
+  "builtAt": "2027-01-02T13:48:24.535Z",
   "month": "2027-01",
   "periods": {
    "thisMonth": [
@@ -526,18 +526,18 @@
    "type": "New Business",
    "close": "2026-02-02",
    "booked": 1000,
-   "status": "Not paid after 60 days",
-   "creditedMonth": "",
-   "collectedDate": "",
-   "credited": 0,
-   "daysToCollect": "",
-   "waitingDays": 334,
+   "status": "Collected",
+   "creditedMonth": "2027-01",
+   "collectedDate": "2027-01-02",
+   "credited": 1750,
+   "daysToCollect": 0,
+   "waitingDays": null,
    "billsThisMonth": false,
    "issue": "",
    "issueDays": null,
    "waitWhy": "",
    "expect": null,
-   "cash": 0,
+   "cash": 1750,
    "failDay": ""
   },
   {
@@ -4840,7 +4840,7 @@
    "billsThisMonth": false,
    "issue": "",
    "issueDays": null,
-   "waitWhy": "fee waived in Stripe until 2027-03-29",
+   "waitWhy": "fee waived in Stripe until 2027-03-26",
    "expect": null,
    "cash": 0,
    "failDay": ""
@@ -6368,7 +6368,7 @@
    "creditedMonth": "2026-12",
    "collectedDate": "2026-12-17",
    "credited": 750,
-   "daysToCollect": 14,
+   "daysToCollect": 0,
    "waitingDays": null,
    "billsThisMonth": false,
    "issue": "",
