@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2027-01-02T13:48:24.535Z",
+  "builtAt": "2027-01-02T14:48:31.263Z",
   "month": "2027-01",
   "periods": {
    "thisMonth": [
@@ -497,11 +497,11 @@
   "start": "2026-12-26",
   "end": "2027-01-01",
   "metrics": {
-   "newMrr": 3300,
+   "newMrr": 4800,
    "reactivated": 0,
    "churned": 6059,
-   "net": -2759,
-   "newLogos": 3,
+   "net": -1259,
+   "newLogos": 4,
    "churnedAccounts": 7,
    "atRisk": 10022.83,
    "pending": 27994.88,
@@ -526,13 +526,13 @@
    "d7": {
     "from": "2026-12-26",
     "to": "2027-01-01",
-    "newMrr": 3300,
-    "newLogos": 3,
+    "newMrr": 4800,
+    "newLogos": 4,
     "reactivated": 0,
     "reactivations": 0,
     "churned": 6059,
     "churnedAccounts": 7,
-    "net": -2759,
+    "net": -1259,
     "atRisk": 10022.83
    },
    "through": "2027-01-01",
@@ -551,13 +551,13 @@
    "d30": {
     "from": "2026-12-03",
     "to": "2027-01-01",
-    "newMrr": 22001.5,
-    "newLogos": 17,
+    "newMrr": 23501.5,
+    "newLogos": 18,
     "reactivated": 0,
     "reactivations": 0,
-    "churned": 44400,
-    "churnedAccounts": 42,
-    "net": -22398.5,
+    "churned": 47860,
+    "churnedAccounts": 48,
+    "net": -24358.5,
     "atRisk": 41155.16
    },
    "p30": {
