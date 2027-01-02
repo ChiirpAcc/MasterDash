@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2027-01-02T06:49:02.904Z",
+  "builtAt": "2027-01-02T07:48:32.505Z",
   "month": "2027-01",
   "periods": {
    "thisMonth": [
@@ -37,10 +37,10 @@
  },
  "team": {
   "thisMonth": {
-   "credited": 96,
+   "credited": 108,
    "newCredited": 0,
-   "dlcCredited": 96,
-   "dlcCount": 8,
+   "dlcCredited": 108,
+   "dlcCount": 9,
    "expCredited": 0,
    "dealsCollected": 0,
    "dealsWon": 0,
@@ -49,10 +49,10 @@
    "avgDaysToCollect": null
   },
   "lastMonth": {
-   "credited": 320760.22,
+   "credited": 320748.22,
    "newCredited": 273243.25,
-   "dlcCredited": 2580,
-   "dlcCount": 213,
+   "dlcCredited": 2568,
+   "dlcCount": 212,
    "expCredited": 44936.97,
    "dealsCollected": 258,
    "dealsWon": 27,
@@ -61,10 +61,10 @@
    "avgDaysToCollect": 37
   },
   "qtd": {
-   "credited": 96,
+   "credited": 108,
    "newCredited": 0,
-   "dlcCredited": 96,
-   "dlcCount": 8,
+   "dlcCredited": 108,
+   "dlcCount": 9,
    "expCredited": 0,
    "dealsCollected": 0,
    "dealsWon": 0,
@@ -73,10 +73,10 @@
    "avgDaysToCollect": null
   },
   "ytd": {
-   "credited": 96,
+   "credited": 108,
    "newCredited": 0,
-   "dlcCredited": 96,
-   "dlcCount": 8,
+   "dlcCredited": 108,
+   "dlcCount": 9,
    "expCredited": 0,
    "dealsCollected": 0,
    "dealsWon": 0,
@@ -96,16 +96,16 @@
    "booked": 255265.79,
    "stale": 203
   },
-  "collectionRate": 0.513,
+  "collectionRate": 0.515,
   "ae": "Team total"
  },
  "reps": [
   {
    "thisMonth": {
-    "credited": 96,
+    "credited": 108,
     "newCredited": 0,
-    "dlcCredited": 96,
-    "dlcCount": 8,
+    "dlcCredited": 108,
+    "dlcCount": 9,
     "expCredited": 0,
     "dealsCollected": 0,
     "dealsWon": 0,
@@ -114,10 +114,10 @@
     "avgDaysToCollect": null
    },
    "lastMonth": {
-    "credited": 2580,
+    "credited": 2568,
     "newCredited": 0,
-    "dlcCredited": 2580,
-    "dlcCount": 213,
+    "dlcCredited": 2568,
+    "dlcCount": 212,
     "expCredited": 0,
     "dealsCollected": 0,
     "dealsWon": 0,
@@ -126,10 +126,10 @@
     "avgDaysToCollect": null
    },
    "qtd": {
-    "credited": 96,
+    "credited": 108,
     "newCredited": 0,
-    "dlcCredited": 96,
-    "dlcCount": 8,
+    "dlcCredited": 108,
+    "dlcCount": 9,
     "expCredited": 0,
     "dealsCollected": 0,
     "dealsWon": 0,
@@ -138,10 +138,10 @@
     "avgDaysToCollect": null
    },
    "ytd": {
-    "credited": 96,
+    "credited": 108,
     "newCredited": 0,
-    "dlcCredited": 96,
-    "dlcCount": 8,
+    "dlcCredited": 108,
+    "dlcCount": 9,
     "expCredited": 0,
     "dealsCollected": 0,
     "dealsWon": 0,
@@ -293,7 +293,7 @@
     "booked": 83713.04,
     "stale": 56
    },
-   "collectionRate": 0.504,
+   "collectionRate": 0.509,
    "ae": "Ky Decker",
    "onRoster": true
   },
@@ -358,7 +358,7 @@
     "booked": 59515.75,
     "stale": 55
    },
-   "collectionRate": 0.467,
+   "collectionRate": 0.472,
    "ae": "colton lingmann",
    "onRoster": true
   },
@@ -574,32 +574,32 @@
    }
   },
   "sales": {
-   "from": "2026-12-26",
-   "to": "2027-01-01",
+   "from": "2026-12-27",
+   "to": "2027-01-02",
    "now": {
     "dealsWon": 5,
     "bookedMrr": 6675,
-    "dlcPaid": 28,
-    "dlcAmount": 348
+    "dlcPaid": 26,
+    "dlcAmount": 324
    },
    "prev": {
     "dealsWon": 0,
     "bookedMrr": 0,
-    "dlcPaid": 41,
-    "dlcAmount": 492
+    "dlcPaid": 40,
+    "dlcAmount": 480
    },
-   "from30": "2026-12-03",
+   "from30": "2026-12-04",
    "now30": {
     "dealsWon": 22,
     "bookedMrr": 30397,
-    "dlcPaid": 200,
-    "dlcAmount": 2424
+    "dlcPaid": 193,
+    "dlcAmount": 2340
    },
    "prev30": {
-    "dealsWon": 41,
-    "bookedMrr": 50116.65,
-    "dlcPaid": 85,
-    "dlcAmount": 1020
+    "dealsWon": 40,
+    "bookedMrr": 48866.65,
+    "dlcPaid": 92,
+    "dlcAmount": 1104
    }
   }
  },
@@ -611,14 +611,14 @@
    "Upgrade": 6500,
    "Downgrade": 4896.02,
    "Cancellation": 0,
-   "Pending cancellation": 20322.88,
-   "Lapsed": 29358
+   "Pending cancellation": 19423.88,
+   "Lapsed": 30257
   },
   "counts": {
-   "Pending cancellation": 24,
+   "Pending cancellation": 23,
    "Upgrade": 6,
    "Downgrade": 9,
-   "Lapsed": 26,
+   "Lapsed": 27,
    "Reactivation": 3
   }
  }
