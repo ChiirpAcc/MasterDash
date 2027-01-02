@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": "sk-v108",
-  "builtAt": "2027-01-02T04:48:36.253Z",
+  "builtAt": "2027-01-02T05:50:58.215Z",
   "month": "2027-01",
   "periods": {
    "thisMonth": [
@@ -49,16 +49,16 @@
    "avgDaysToCollect": null
   },
   "lastMonth": {
-   "credited": 320772.22,
-   "newCredited": 273243.25,
+   "credited": 319941.02,
+   "newCredited": 272812.05,
    "dlcCredited": 2592,
    "dlcCount": 214,
-   "expCredited": 44936.97,
-   "dealsCollected": 258,
+   "expCredited": 44536.97,
+   "dealsCollected": 256,
    "dealsWon": 27,
    "inPeriodCredited": 32073.25,
    "booked": 35747,
-   "avgDaysToCollect": 37
+   "avgDaysToCollect": 36
   },
   "qtd": {
    "credited": 84,
@@ -87,16 +87,16 @@
   "pending": {
    "deals": 7,
    "dealAmount": 11150,
-   "dlcCount": 2,
-   "dlcAmount": 24,
-   "amount": 11174
+   "dlcCount": 1,
+   "dlcAmount": 12,
+   "amount": 11162
   },
   "awaiting": {
-   "deals": 206,
-   "booked": 255265.79,
-   "stale": 203
+   "deals": 208,
+   "booked": 256165.79,
+   "stale": 205
   },
-  "collectionRate": 0.513,
+  "collectionRate": 0.508,
   "ae": "Team total"
  },
  "reps": [
@@ -152,11 +152,11 @@
    "pending": {
     "deals": 0,
     "dealAmount": 0,
-    "dlcCount": 2,
-    "dlcAmount": 24,
-    "dlcLaterCount": 0,
-    "dlcLaterAmount": 0,
-    "amount": 24
+    "dlcCount": 1,
+    "dlcAmount": 12,
+    "dlcLaterCount": 1,
+    "dlcLaterAmount": 12,
+    "amount": 12
    },
    "awaiting": {
     "deals": 0,
@@ -181,16 +181,16 @@
     "avgDaysToCollect": null
    },
    "lastMonth": {
-    "credited": 72581.2,
-    "newCredited": 68531.2,
+    "credited": 71750,
+    "newCredited": 68100,
     "dlcCredited": 0,
     "dlcCount": 0,
-    "expCredited": 4050,
-    "dealsCollected": 57,
+    "expCredited": 3650,
+    "dealsCollected": 55,
     "dealsWon": 8,
     "inPeriodCredited": 12300,
     "booked": 12550,
-    "avgDaysToCollect": 15
+    "avgDaysToCollect": 12
    },
    "qtd": {
     "credited": 0,
@@ -224,11 +224,11 @@
     "amount": 2250
    },
    "awaiting": {
-    "deals": 44,
-    "booked": 60098,
-    "stale": 44
+    "deals": 46,
+    "booked": 60998,
+    "stale": 46
    },
-   "collectionRate": 0.511,
+   "collectionRate": 0.489,
    "ae": "Blake Fenn",
    "onRoster": true
   },
